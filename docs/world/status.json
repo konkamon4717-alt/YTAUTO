@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-27T21:08:01+00:00",
+  "updated_at": "2026-11-28T20:19:38+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "สะพานที่มีชีวิต ถักทอจากรากไม้ ยิ่งเก่าแก่ยิ่งแข็งแกร่งขึ้นเรื่อยๆ",
+      "premise": "Living bridge made of rubber fig roots in Meghalaya, India, grows stronger with time rather than decaying.",
+      "video_id": "KRZSHYKeYoc",
+      "seconds": 889,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 6,
+      "backends": {},
+      "voice": "edge-tts",
+      "at": "2026-11-28T20:19:38+00:00"
+    },
     {
       "ok": true,
       "title": "สะพานรากไม้แห่งเมฆาลัย ยิ่งผ่านไปร้อยปี ยิ่งแข็งแรงขึ้นเรื่อยๆ",
@@ -370,19 +383,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-10-30T18:17:56+00:00"
-    },
-    {
-      "ok": true,
-      "title": "เกาะโซโคตรา ดินแดนที่วิวัฒนาการแยกจากโลกสี่ล้านปี",
-      "premise": "เกาะโซโคตรา ประเทศเยเมน ดินแดนที่แยกตัวจากแผ่นดินใหญ่นานหลายล้านปีจนมีสิ่งมีชีวิตรูปร่างแปลกตาคล้ายหลุดมาจากต่างดาว",
-      "video_id": "AufCUCYbKPQ",
-      "seconds": 828,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-10-29T18:43:57+00:00"
     }
   ]
 }
