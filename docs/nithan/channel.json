@@ -47,7 +47,7 @@
       "views": 1304,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 30.5,
+      "views_per_day": 30.4,
       "like_rate": 1.53,
       "traits": [
         "ความถี่",
@@ -69,7 +69,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 43.7
+      "days": 43.8
     },
     {
       "id": "ADOIIE0Ug_4",
@@ -84,7 +84,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 44.8
+      "days": 44.9
     },
     {
       "id": "o54REzRRy8Y",
@@ -94,7 +94,7 @@
       "views": 1161,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 25.3,
+      "views_per_day": 25.2,
       "like_rate": 1.89,
       "traits": [
         "ความถี่",
@@ -110,7 +110,7 @@
       "views": 1454,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 31.0,
+      "views_per_day": 30.9,
       "like_rate": 1.93,
       "traits": [
         "ความถี่",
@@ -126,7 +126,7 @@
       "views": 1269,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 26.5,
+      "views_per_day": 26.4,
       "like_rate": 2.13,
       "traits": [
         "อารมณ์แรง"
@@ -175,7 +175,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 51.1
+      "days": 51.2
     },
     {
       "id": "SsMdCbnHpvM",
@@ -232,7 +232,7 @@
       "views": 1608,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 28.6,
+      "views_per_day": 28.5,
       "like_rate": 1.8,
       "traits": [
         "ความถี่",
@@ -254,7 +254,7 @@
         "คำถาม",
         "ความถี่"
       ],
-      "days": 72.4
+      "days": 72.5
     },
     {
       "id": "klm0ozmRhsE",
@@ -287,7 +287,7 @@
         "ความลับ",
         "อารมณ์แรง"
       ],
-      "days": 75.3
+      "days": 75.4
     },
     {
       "id": "L52UHMV1E0g",
@@ -303,7 +303,7 @@
         "ความถี่",
         "ความลับ"
       ],
-      "days": 76.1
+      "days": 76.2
     },
     {
       "id": "Xrtc_T0Z4To",
@@ -316,9 +316,9 @@
       "views_per_day": 0.1,
       "like_rate": 0.0,
       "traits": [],
-      "days": 76.2
+      "days": 76.3
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-02T12:06:49+00:00"
+  "fetched_at": "2026-12-02T12:59:33+00:00"
 }
