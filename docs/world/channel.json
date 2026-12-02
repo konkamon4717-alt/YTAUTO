@@ -4,18 +4,31 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 157,
     "views": 65098,
-    "videos": 51
+    "videos": 52
   },
   "videos": [
+    {
+      "id": "1YCDTbwIoY4",
+      "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
+      "published": "2026-12-02T10:58:47Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 0.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "TP583e2GUj8",
       "title": "ทางเดินหินหกเหลี่ยมลงทะเลที่ธรรมชาติสร้างขึ้นเอง",
       "published": "2026-12-01T01:54:14Z",
       "privacy": "public",
-      "views": 988,
+      "views": 989,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 717.0,
+      "views_per_day": 693.6,
       "like_rate": 2.43,
       "traits": [],
       "days": 1.4
@@ -25,11 +38,11 @@
       "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
       "published": "2026-11-29T20:50:22Z",
       "privacy": "public",
-      "views": 1258,
+      "views": 1262,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 485.9,
-      "like_rate": 2.78,
+      "views_per_day": 478.6,
+      "like_rate": 2.77,
       "traits": [],
       "days": 2.6
     },
@@ -38,13 +51,13 @@
       "title": "สะพานที่มีชีวิต ถักทอจากรากไม้ ยิ่งเก่าแก่ยิ่งแข็งแกร่งขึ้นเรื่อยๆ",
       "published": "2026-11-28T20:19:50Z",
       "privacy": "public",
-      "views": 1130,
+      "views": 1131,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 313.0,
+      "views_per_day": 309.2,
       "like_rate": 1.77,
       "traits": [],
-      "days": 3.6
+      "days": 3.7
     },
     {
       "id": "y8CNW_M0I2E",
@@ -54,7 +67,7 @@
       "views": 1219,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 266.4,
+      "views_per_day": 263.6,
       "like_rate": 2.21,
       "traits": [],
       "days": 4.6
@@ -67,7 +80,7 @@
       "views": 1167,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 210.2,
+      "views_per_day": 208.4,
       "like_rate": 2.49,
       "traits": [],
       "days": 5.6
@@ -80,7 +93,7 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 175.8,
+      "views_per_day": 174.5,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
@@ -95,7 +108,7 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 119.7,
+      "views_per_day": 119.1,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
@@ -120,13 +133,13 @@
       "title": "เกาะซูร์ตเซย์ แผ่นดินกำเนิดใหม่ที่ห้ามมนุษย์ย่างก้าว",
       "published": "2026-11-22T19:37:21Z",
       "privacy": "public",
-      "views": 1211,
+      "views": 1213,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 125.6,
+      "views_per_day": 125.2,
       "like_rate": 1.32,
       "traits": [],
-      "days": 9.6
+      "days": 9.7
     },
     {
       "id": "qiewdCW-igI",
@@ -136,7 +149,7 @@
       "views": 1180,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 110.8,
+      "views_per_day": 110.3,
       "like_rate": 2.03,
       "traits": [],
       "days": 10.7
@@ -149,20 +162,20 @@
       "views": 1289,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 111.0,
+      "views_per_day": 110.5,
       "like_rate": 1.71,
       "traits": [],
-      "days": 11.6
+      "days": 11.7
     },
     {
       "id": "1dD1Yk9aSQ8",
       "title": "เมานาเคอา ภูเขาที่วัดจากฐานแล้วสูงกว่าเอเวอเรสต์",
       "published": "2026-11-19T20:37:03Z",
       "privacy": "public",
-      "views": 1268,
+      "views": 1269,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 100.6,
+      "views_per_day": 100.3,
       "like_rate": 2.76,
       "traits": [],
       "days": 12.6
@@ -175,7 +188,7 @@
       "views": 1510,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 111.1,
+      "views_per_day": 110.7,
       "like_rate": 1.85,
       "traits": [],
       "days": 13.6
@@ -188,7 +201,7 @@
       "views": 1402,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 96.2,
+      "views_per_day": 95.9,
       "like_rate": 2.14,
       "traits": [],
       "days": 14.6
@@ -201,10 +214,10 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 78.7,
+      "views_per_day": 78.5,
       "like_rate": 2.21,
       "traits": [],
-      "days": 15.5
+      "days": 15.6
     },
     {
       "id": "F9ESJd9cHdI",
@@ -214,7 +227,7 @@
       "views": 1331,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 79.9,
+      "views_per_day": 79.6,
       "like_rate": 1.95,
       "traits": [],
       "days": 16.7
@@ -224,10 +237,10 @@
       "title": "ยอดเขาเอเวอเรสต์ จุดที่สูงที่สุดในโลก เคยอยู่ใต้มหาสมุทร",
       "published": "2026-11-14T18:12:33Z",
       "privacy": "public",
-      "views": 1547,
+      "views": 1548,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 87.4,
+      "views_per_day": 87.2,
       "like_rate": 2.07,
       "traits": [],
       "days": 17.7
@@ -240,10 +253,10 @@
       "views": 1322,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 70.9,
+      "views_per_day": 70.8,
       "like_rate": 1.97,
       "traits": [],
-      "days": 18.6
+      "days": 18.7
     },
     {
       "id": "0HXAAEmnefU",
@@ -253,10 +266,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 58.1,
+      "views_per_day": 58.0,
       "like_rate": 2.37,
       "traits": [],
-      "days": 19.6
+      "days": 19.7
     },
     {
       "id": "DfsWBhOIrq0",
@@ -269,7 +282,7 @@
       "views_per_day": 0.0,
       "like_rate": 0.0,
       "traits": [],
-      "days": 20.6
+      "days": 20.7
     },
     {
       "id": "QkVviqrS7iQ",
@@ -279,10 +292,10 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 55.2,
+      "views_per_day": 55.0,
       "like_rate": 2.18,
       "traits": [],
-      "days": 21.6
+      "days": 21.7
     },
     {
       "id": "ARCjYYRI9l4",
@@ -292,10 +305,10 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 48.0,
+      "views_per_day": 47.9,
       "like_rate": 2.77,
       "traits": [],
-      "days": 22.5
+      "days": 22.6
     },
     {
       "id": "FxlJ4wc8hBE",
@@ -305,10 +318,10 @@
       "views": 1162,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 49.0,
+      "views_per_day": 48.9,
       "like_rate": 1.72,
       "traits": [],
-      "days": 23.7
+      "days": 23.8
     },
     {
       "id": "qP_lhWgu-iM",
@@ -318,10 +331,10 @@
       "views": 1277,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 51.7,
+      "views_per_day": 51.6,
       "like_rate": 1.49,
       "traits": [],
-      "days": 24.7
+      "days": 24.8
     },
     {
       "id": "zoHJDaCMYr8",
@@ -331,23 +344,10 @@
       "views": 1058,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 41.3,
+      "views_per_day": 41.2,
       "like_rate": 1.04,
       "traits": [],
-      "days": 25.6
-    },
-    {
-      "id": "1YCDTbwIoY4",
-      "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
-      "published": "2026-12-02T10:58:24Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
+      "days": 25.7
     },
     {
       "id": "85KzECw7x-Q",
@@ -357,12 +357,12 @@
       "views": 1097,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 41.2,
+      "views_per_day": 41.1,
       "like_rate": 2.19,
       "traits": [
         "คำถาม"
       ],
-      "days": 26.6
+      "days": 26.7
     },
     {
       "id": "tdAXpagG3jc",
@@ -372,10 +372,10 @@
       "views": 1655,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 59.9,
+      "views_per_day": 59.8,
       "like_rate": 2.48,
       "traits": [],
-      "days": 27.6
+      "days": 27.7
     },
     {
       "id": "GFz7GZTNUOQ",
@@ -385,10 +385,10 @@
       "views": 1167,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 40.8,
+      "views_per_day": 40.7,
       "like_rate": 2.4,
       "traits": [],
-      "days": 28.6
+      "days": 28.7
     },
     {
       "id": "irr-Taje5Tc",
@@ -398,12 +398,12 @@
       "views": 1269,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 43.0,
+      "views_per_day": 42.9,
       "like_rate": 2.29,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 29.5
+      "days": 29.6
     },
     {
       "id": "q9E6dpSEcWc",
@@ -413,7 +413,7 @@
       "views": 1110,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 36.2,
+      "views_per_day": 36.1,
       "like_rate": 1.89,
       "traits": [
         "ความขัดแย้ง"
@@ -431,7 +431,7 @@
       "views_per_day": 35.6,
       "like_rate": 1.42,
       "traits": [],
-      "days": 31.7
+      "days": 31.8
     },
     {
       "id": "H7W11F5c-vY",
@@ -467,7 +467,7 @@
       "views": 1129,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 32.6,
+      "views_per_day": 32.5,
       "like_rate": 1.68,
       "traits": [],
       "days": 34.7
@@ -532,10 +532,10 @@
       "views": 1222,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 30.8,
+      "views_per_day": 30.7,
       "like_rate": 2.29,
       "traits": [],
-      "days": 39.7
+      "days": 39.8
     },
     {
       "id": "v89g4zmYRjU",
@@ -545,10 +545,10 @@
       "views": 1415,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 34.8,
+      "views_per_day": 34.7,
       "like_rate": 2.19,
       "traits": [],
-      "days": 40.7
+      "days": 40.8
     },
     {
       "id": "Evxe1dSEIpA",
@@ -558,10 +558,10 @@
       "views": 2036,
       "likes": 38,
       "comments": 2,
-      "views_per_day": 48.8,
+      "views_per_day": 48.7,
       "like_rate": 1.87,
       "traits": [],
-      "days": 41.7
+      "days": 41.8
     },
     {
       "id": "YiNKS-SokOQ",
@@ -574,7 +574,7 @@
       "views_per_day": 30.9,
       "like_rate": 2.65,
       "traits": [],
-      "days": 42.7
+      "days": 42.8
     },
     {
       "id": "UbKKSxk3AXo",
@@ -617,7 +617,7 @@
       "traits": [
         "คำถาม"
       ],
-      "days": 45.9
+      "days": 46.0
     },
     {
       "id": "jMz_OLrFsWg",
@@ -632,7 +632,7 @@
       "traits": [
         "ความลับ"
       ],
-      "days": 46.9
+      "days": 47.0
     },
     {
       "id": "6GYs0eHvlAM",
@@ -645,7 +645,7 @@
       "views_per_day": 33.5,
       "like_rate": 1.81,
       "traits": [],
-      "days": 47.9
+      "days": 48.0
     },
     {
       "id": "5yltO_ljXfQ",
@@ -658,7 +658,7 @@
       "views_per_day": 27.4,
       "like_rate": 1.64,
       "traits": [],
-      "days": 48.9
+      "days": 49.0
     },
     {
       "id": "qCzjRnxtojM",
@@ -668,12 +668,12 @@
       "views": 1376,
       "likes": 43,
       "comments": 0,
-      "views_per_day": 27.6,
+      "views_per_day": 27.5,
       "like_rate": 3.12,
       "traits": [],
-      "days": 49.9
+      "days": 50.0
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-02T10:58:31+00:00"
+  "fetched_at": "2026-12-02T12:07:31+00:00"
 }
