@@ -4,9 +4,22 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 160,
     "views": 66163,
-    "videos": 52
+    "videos": 53
   },
   "videos": [
+    {
+      "id": "2x0LzBRz6I4",
+      "title": "ภาพน้ำตกใต้ทะเลที่แท้จริงคือภาพลวงตาธรรมชาติ",
+      "published": "2026-12-03T15:21:36Z",
+      "privacy": "public",
+      "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 112.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "1YCDTbwIoY4",
       "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
@@ -15,7 +28,7 @@
       "views": 1012,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 855.9,
+      "views_per_day": 833.7,
       "like_rate": 1.98,
       "traits": [],
       "days": 1.2
@@ -28,7 +41,7 @@
       "views": 994,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 388.2,
+      "views_per_day": 383.5,
       "like_rate": 2.41,
       "traits": [],
       "days": 2.6
@@ -41,7 +54,7 @@
       "views": 1295,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 343.4,
+      "views_per_day": 340.5,
       "like_rate": 2.78,
       "traits": [],
       "days": 3.8
@@ -54,7 +67,7 @@
       "views": 1139,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 237.7,
+      "views_per_day": 236.1,
       "like_rate": 1.84,
       "traits": [],
       "days": 4.8
@@ -67,7 +80,7 @@
       "views": 1218,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 211.5,
+      "views_per_day": 210.3,
       "like_rate": 2.22,
       "traits": [],
       "days": 5.8
@@ -80,10 +93,10 @@
       "views": 1167,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 173.3,
+      "views_per_day": 172.5,
       "like_rate": 2.49,
       "traits": [],
-      "days": 6.7
+      "days": 6.8
     },
     {
       "id": "I0a_8HYmrmU",
@@ -93,12 +106,12 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 148.9,
+      "views_per_day": 148.3,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 7.7
+      "days": 7.8
     },
     {
       "id": "mM-u8caBg-w",
@@ -108,7 +121,7 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 105.0,
+      "views_per_day": 104.6,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
@@ -126,20 +139,20 @@
       "views_per_day": 2.5,
       "like_rate": 4.17,
       "traits": [],
-      "days": 9.6
+      "days": 9.7
     },
     {
       "id": "-G2EPNav7uE",
       "title": "เกาะซูร์ตเซย์ แผ่นดินกำเนิดใหม่ที่ห้ามมนุษย์ย่างก้าว",
       "published": "2026-11-22T19:37:21Z",
       "privacy": "public",
-      "views": 1214,
+      "views": 1215,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 112.2,
+      "views_per_day": 111.9,
       "like_rate": 1.32,
       "traits": [],
-      "days": 10.8
+      "days": 10.9
     },
     {
       "id": "qiewdCW-igI",
@@ -149,10 +162,10 @@
       "views": 1180,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 99.7,
+      "views_per_day": 99.4,
       "like_rate": 2.03,
       "traits": [],
-      "days": 11.8
+      "days": 11.9
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -162,7 +175,7 @@
       "views": 1290,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 100.8,
+      "views_per_day": 100.5,
       "like_rate": 1.71,
       "traits": [],
       "days": 12.8
@@ -175,7 +188,7 @@
       "views": 1269,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 92.1,
+      "views_per_day": 91.9,
       "like_rate": 2.76,
       "traits": [],
       "days": 13.8
@@ -188,7 +201,7 @@
       "views": 1510,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 102.2,
+      "views_per_day": 102.0,
       "like_rate": 1.85,
       "traits": [],
       "days": 14.8
@@ -201,7 +214,7 @@
       "views": 1402,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 89.0,
+      "views_per_day": 88.8,
       "like_rate": 2.14,
       "traits": [],
       "days": 15.8
@@ -214,7 +227,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 73.2,
+      "views_per_day": 73.0,
       "like_rate": 2.21,
       "traits": [],
       "days": 16.7
@@ -227,7 +240,7 @@
       "views": 1331,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 74.6,
+      "views_per_day": 74.4,
       "like_rate": 1.95,
       "traits": [],
       "days": 17.9
@@ -240,7 +253,7 @@
       "views": 1549,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 82.0,
+      "views_per_day": 81.9,
       "like_rate": 2.07,
       "traits": [],
       "days": 18.9
@@ -253,7 +266,7 @@
       "views": 1322,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 66.7,
+      "views_per_day": 66.6,
       "like_rate": 1.97,
       "traits": [],
       "days": 19.8
@@ -292,7 +305,7 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 52.3,
+      "views_per_day": 52.2,
       "like_rate": 2.18,
       "traits": [],
       "days": 22.8
@@ -318,7 +331,7 @@
       "views": 1162,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 46.7,
+      "views_per_day": 46.6,
       "like_rate": 1.72,
       "traits": [],
       "days": 24.9
@@ -337,19 +350,6 @@
       "days": 25.9
     },
     {
-      "id": "2x0LzBRz6I4",
-      "title": "ภาพน้ำตกใต้ทะเลที่แท้จริงคือภาพลวงตาธรรมชาติ",
-      "published": "2026-12-03T15:21:14Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
-    },
-    {
       "id": "zoHJDaCMYr8",
       "title": "อาโองาชิมะ หมู่บ้านญี่ปุ่นที่ตั้งอยู่กลางปล่องภูเขาไฟมีชีวิต",
       "published": "2026-11-06T19:26:30Z",
@@ -360,7 +360,7 @@
       "views_per_day": 39.4,
       "like_rate": 1.04,
       "traits": [],
-      "days": 26.8
+      "days": 26.9
     },
     {
       "id": "85KzECw7x-Q",
@@ -370,7 +370,7 @@
       "views": 1098,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 39.5,
+      "views_per_day": 39.4,
       "like_rate": 2.19,
       "traits": [
         "คำถาม"
@@ -385,7 +385,7 @@
       "views": 1656,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 57.5,
+      "views_per_day": 57.4,
       "like_rate": 2.48,
       "traits": [],
       "days": 28.8
@@ -416,7 +416,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 30.7
+      "days": 30.8
     },
     {
       "id": "q9E6dpSEcWc",
@@ -493,7 +493,7 @@
       "views": 1271,
       "likes": 27,
       "comments": 2,
-      "views_per_day": 34.5,
+      "views_per_day": 34.4,
       "like_rate": 2.12,
       "traits": [],
       "days": 36.9
@@ -558,7 +558,7 @@
       "views": 1415,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 33.8,
+      "views_per_day": 33.7,
       "like_rate": 2.19,
       "traits": [],
       "days": 41.9
@@ -571,7 +571,7 @@
       "views": 2037,
       "likes": 38,
       "comments": 2,
-      "views_per_day": 47.5,
+      "views_per_day": 47.4,
       "like_rate": 1.87,
       "traits": [],
       "days": 42.9
@@ -587,7 +587,7 @@
       "views_per_day": 30.1,
       "like_rate": 2.64,
       "traits": [],
-      "days": 43.9
+      "days": 44.0
     },
     {
       "id": "UbKKSxk3AXo",
@@ -600,7 +600,7 @@
       "views_per_day": 32.7,
       "like_rate": 1.84,
       "traits": [],
-      "days": 44.8
+      "days": 44.9
     },
     {
       "id": "Wf6aOOah7rU",
@@ -668,12 +668,12 @@
       "views": 1341,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 26.8,
+      "views_per_day": 26.7,
       "like_rate": 1.64,
       "traits": [],
       "days": 50.1
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-03T15:21:22+00:00"
+  "fetched_at": "2026-12-03T16:06:39+00:00"
 }
