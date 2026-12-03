@@ -31,13 +31,13 @@
       "views": 392,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 9.2,
+      "views_per_day": 9.1,
       "like_rate": 2.55,
       "traits": [
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 42.8
+      "days": 42.9
     },
     {
       "id": "suPbKtBVsyg",
@@ -53,7 +53,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 43.9
+      "days": 44.0
     },
     {
       "id": "TCf48wGdG2A",
@@ -69,7 +69,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 44.8
+      "days": 44.9
     },
     {
       "id": "ADOIIE0Ug_4",
@@ -141,7 +141,7 @@
       "views": 1637,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 32.7,
+      "views_per_day": 32.6,
       "like_rate": 1.47,
       "traits": [
         "อารมณ์แรง"
@@ -169,7 +169,7 @@
       "views": 1833,
       "likes": 44,
       "comments": 0,
-      "views_per_day": 35.1,
+      "views_per_day": 35.0,
       "like_rate": 2.4,
       "traits": [
         "ความถี่",
@@ -190,7 +190,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 54.1
+      "days": 54.2
     },
     {
       "id": "pZi7FJyHjEY",
@@ -238,7 +238,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 57.4
+      "days": 57.5
     },
     {
       "id": "8-Zy5rZlH00",
@@ -270,7 +270,7 @@
         "ความขัดแย้ง",
         "อารมณ์แรง"
       ],
-      "days": 76.4
+      "days": 76.5
     },
     {
       "id": "uxeId4AUBLI",
@@ -280,14 +280,14 @@
       "views": 1166,
       "likes": 30,
       "comments": 1,
-      "views_per_day": 15.3,
+      "views_per_day": 15.2,
       "like_rate": 2.57,
       "traits": [
         "ความถี่",
         "ความลับ",
         "อารมณ์แรง"
       ],
-      "days": 76.4
+      "days": 76.5
     },
     {
       "id": "L52UHMV1E0g",
@@ -303,7 +303,7 @@
         "ความถี่",
         "ความลับ"
       ],
-      "days": 77.2
+      "days": 77.3
     },
     {
       "id": "Xrtc_T0Z4To",
@@ -316,9 +316,9 @@
       "views_per_day": 0.1,
       "like_rate": 0.0,
       "traits": [],
-      "days": 77.3
+      "days": 77.4
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-03T15:05:48+00:00"
+  "fetched_at": "2026-12-03T16:05:59+00:00"
 }
