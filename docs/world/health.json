@@ -1,6 +1,6 @@
 {
   "channel": "world",
-  "checked_at": "2026-12-03T22:11:16+00:00",
+  "checked_at": "2026-12-04T11:35:58+00:00",
   "healthy": true,
   "checks": [
     {
@@ -8,42 +8,42 @@
       "ok": true,
       "essential": true,
       "detail": "รอบรู้ 1นาที | ผู้ติดตาม 160 | คลิป 53",
-      "ms": 666
+      "ms": 1047
     },
     {
       "name": "pollinations",
       "ok": true,
       "essential": true,
-      "detail": "471 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
-      "ms": 163
+      "detail": "474 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
+      "ms": 185
     },
     {
       "name": "edge-tts",
       "ok": true,
       "essential": false,
       "detail": "th-TH-NiwatNeural พากย์ได้จริง (11,232 ไบต์)",
-      "ms": 591
+      "ms": 365
     },
     {
       "name": "gemini",
       "ok": true,
       "essential": false,
       "detail": "ใช้ได้ 4/4 รุ่น | ตัวแรก gemini-3.8-flash",
-      "ms": 97
+      "ms": 69
     },
     {
       "name": "kaggle",
       "ok": false,
       "essential": false,
       "detail": "KaggleError: kaggle kernels list --mine --page-size 1 ล้มเหลว:\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/bin/kaggle\", line 3, in <module>\n    from kaggle.cli i",
-      "ms": 339
+      "ms": 582
     },
     {
       "name": "huggingface",
       "ok": true,
       "essential": false,
       "detail": "zerogpu-aoti/wan2-2-fp8da-aoti-faster กำลังทำงาน",
-      "ms": 54
+      "ms": 45
     }
   ]
 }
