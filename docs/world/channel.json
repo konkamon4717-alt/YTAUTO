@@ -2,7 +2,7 @@
   "channel": {
     "title": "รอบรู้ 1นาที",
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
-    "subscribers": 160,
+    "subscribers": 161,
     "views": 68402,
     "videos": 55
   },
@@ -12,11 +12,11 @@
       "title": "โอลดอยโยเลงไฮ ภูเขาไฟแห่งเดียวที่พ่นลาวาสีดำและกลายเป็นสีขาว",
       "published": "2026-12-05T20:23:59Z",
       "privacy": "public",
-      "views": 85,
-      "likes": 3,
+      "views": 552,
+      "likes": 16,
       "comments": 0,
-      "views_per_day": 340.0,
-      "like_rate": 3.53,
+      "views_per_day": 2208.0,
+      "like_rate": 2.9,
       "traits": [],
       "days": 0.2
     },
@@ -25,13 +25,13 @@
       "title": "ภูเขาไฟโอลิมปัสบนดาวอังคาร ยักษ์ใหญ่ที่สูงกว่าเอเวอเรสต์ 3 เท่า",
       "published": "2026-12-04T20:52:26Z",
       "privacy": "public",
-      "views": 1105,
+      "views": 1099,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 1076.3,
-      "like_rate": 1.45,
+      "views_per_day": 1039.8,
+      "like_rate": 1.46,
       "traits": [],
-      "days": 1.0
+      "days": 1.1
     },
     {
       "id": "2x0LzBRz6I4",
@@ -41,7 +41,7 @@
       "views": 1040,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 460.9,
+      "views_per_day": 454.8,
       "like_rate": 1.44,
       "traits": [],
       "days": 2.3
@@ -54,10 +54,10 @@
       "views": 1033,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 300.4,
+      "views_per_day": 297.8,
       "like_rate": 1.94,
       "traits": [],
-      "days": 3.4
+      "days": 3.5
     },
     {
       "id": "TP583e2GUj8",
@@ -67,7 +67,7 @@
       "views": 996,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 206.8,
+      "views_per_day": 205.5,
       "like_rate": 2.51,
       "traits": [],
       "days": 4.8
@@ -80,10 +80,10 @@
       "views": 1316,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 218.3,
+      "views_per_day": 217.2,
       "like_rate": 2.74,
       "traits": [],
-      "days": 6.0
+      "days": 6.1
     },
     {
       "id": "KRZSHYKeYoc",
@@ -93,10 +93,10 @@
       "views": 1142,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 162.0,
+      "views_per_day": 161.3,
       "like_rate": 1.84,
       "traits": [],
-      "days": 7.0
+      "days": 7.1
     },
     {
       "id": "y8CNW_M0I2E",
@@ -106,7 +106,7 @@
       "views": 1220,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 152.2,
+      "views_per_day": 151.6,
       "like_rate": 2.21,
       "traits": [],
       "days": 8.0
@@ -119,7 +119,7 @@
       "views": 1167,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 129.8,
+      "views_per_day": 129.3,
       "like_rate": 2.49,
       "traits": [],
       "days": 9.0
@@ -132,7 +132,7 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 115.3,
+      "views_per_day": 114.9,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
@@ -147,12 +147,12 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 85.0,
+      "views_per_day": 84.7,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
       ],
-      "days": 11.8
+      "days": 11.9
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -175,7 +175,7 @@
       "views": 1218,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 93.1,
+      "views_per_day": 92.9,
       "like_rate": 1.31,
       "traits": [],
       "days": 13.1
@@ -188,7 +188,7 @@
       "views": 1180,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 83.7,
+      "views_per_day": 83.6,
       "like_rate": 2.03,
       "traits": [],
       "days": 14.1
@@ -201,7 +201,7 @@
       "views": 1291,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 85.7,
+      "views_per_day": 85.6,
       "like_rate": 1.7,
       "traits": [],
       "days": 15.1
@@ -214,10 +214,10 @@
       "views": 1273,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 79.4,
+      "views_per_day": 79.2,
       "like_rate": 2.75,
       "traits": [],
-      "days": 16.0
+      "days": 16.1
     },
     {
       "id": "D9sSSWyd4lY",
@@ -227,10 +227,10 @@
       "views": 1510,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 88.6,
+      "views_per_day": 88.5,
       "like_rate": 1.85,
       "traits": [],
-      "days": 17.0
+      "days": 17.1
     },
     {
       "id": "UzNmZDluvYc",
@@ -240,7 +240,7 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 77.9,
+      "views_per_day": 77.8,
       "like_rate": 2.14,
       "traits": [],
       "days": 18.0
@@ -253,7 +253,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 64.5,
+      "views_per_day": 64.4,
       "like_rate": 2.21,
       "traits": [],
       "days": 19.0
@@ -266,7 +266,7 @@
       "views": 1333,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 66.3,
+      "views_per_day": 66.2,
       "like_rate": 1.95,
       "traits": [],
       "days": 20.1
@@ -279,10 +279,10 @@
       "views": 1549,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 73.3,
+      "views_per_day": 73.2,
       "like_rate": 2.07,
       "traits": [],
-      "days": 21.1
+      "days": 21.2
     },
     {
       "id": "OFKHaOL-rAs",
@@ -305,7 +305,7 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 49.5,
+      "views_per_day": 49.4,
       "like_rate": 2.37,
       "traits": [],
       "days": 23.1
@@ -331,7 +331,7 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 47.6,
+      "views_per_day": 47.5,
       "like_rate": 2.18,
       "traits": [],
       "days": 25.1
@@ -344,7 +344,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 41.7,
+      "views_per_day": 41.6,
       "like_rate": 2.77,
       "traits": [],
       "days": 26.0
@@ -360,7 +360,7 @@
       "views_per_day": 42.8,
       "like_rate": 1.72,
       "traits": [],
-      "days": 27.1
+      "days": 27.2
     },
     {
       "id": "qP_lhWgu-iM",
@@ -370,7 +370,7 @@
       "views": 1277,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 45.4,
+      "views_per_day": 45.3,
       "like_rate": 1.49,
       "traits": [],
       "days": 28.2
@@ -383,7 +383,7 @@
       "views": 1058,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 36.4,
+      "views_per_day": 36.3,
       "like_rate": 1.04,
       "traits": [],
       "days": 29.1
@@ -437,7 +437,7 @@
       "views": 1269,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 38.5,
+      "views_per_day": 38.4,
       "like_rate": 2.29,
       "traits": [
         "ความขัดแย้ง"
@@ -457,7 +457,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 34.1
+      "days": 34.2
     },
     {
       "id": "IQNCAD5xqu0",
@@ -483,7 +483,7 @@
       "views_per_day": 33.8,
       "like_rate": 3.44,
       "traits": [],
-      "days": 36.1
+      "days": 36.2
     },
     {
       "id": "AufCUCYbKPQ",
@@ -493,7 +493,7 @@
       "views": 1246,
       "likes": 40,
       "comments": 0,
-      "views_per_day": 33.6,
+      "views_per_day": 33.5,
       "like_rate": 3.21,
       "traits": [],
       "days": 37.1
@@ -522,7 +522,7 @@
       "views_per_day": 32.5,
       "like_rate": 2.12,
       "traits": [],
-      "days": 39.1
+      "days": 39.2
     },
     {
       "id": "HzeCFWNvL5M",
@@ -535,7 +535,7 @@
       "views_per_day": 27.8,
       "like_rate": 1.53,
       "traits": [],
-      "days": 40.0
+      "days": 40.1
     },
     {
       "id": "zBQJAl2kuQ4",
@@ -545,10 +545,10 @@
       "views": 1165,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 28.3,
+      "views_per_day": 28.2,
       "like_rate": 1.46,
       "traits": [],
-      "days": 41.2
+      "days": 41.3
     },
     {
       "id": "BN5JwqqJ1Pw",
@@ -558,7 +558,7 @@
       "views": 1387,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 32.9,
+      "views_per_day": 32.8,
       "like_rate": 2.02,
       "traits": [],
       "days": 42.2
@@ -597,7 +597,7 @@
       "views": 2040,
       "likes": 38,
       "comments": 2,
-      "views_per_day": 45.2,
+      "views_per_day": 45.1,
       "like_rate": 1.86,
       "traits": [],
       "days": 45.2
@@ -623,7 +623,7 @@
       "views": 1468,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 31.2,
+      "views_per_day": 31.1,
       "like_rate": 1.84,
       "traits": [],
       "days": 47.1
@@ -641,7 +641,7 @@
       "traits": [
         "ความลับ"
       ],
-      "days": 48.2
+      "days": 48.3
     },
     {
       "id": "8IXB5qL8GzE",
@@ -675,5 +675,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-05T21:30:49+00:00"
+  "fetched_at": "2026-12-05T22:14:24+00:00"
 }
