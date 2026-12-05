@@ -1,49 +1,49 @@
 {
   "channel": "nithan",
-  "checked_at": "2026-12-04T11:35:29+00:00",
+  "checked_at": "2026-12-05T04:32:00+00:00",
   "healthy": true,
   "checks": [
     {
       "name": "youtube",
       "ok": true,
       "essential": true,
-      "detail": "nithan1min | ผู้ติดตาม 47 | คลิป 19",
-      "ms": 941
+      "detail": "nithan1min | ผู้ติดตาม 46 | คลิป 19",
+      "ms": 557
     },
     {
       "name": "pollinations",
       "ok": true,
       "essential": true,
-      "detail": "474 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
-      "ms": 81
+      "detail": "482 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
+      "ms": 415
     },
     {
       "name": "edge-tts",
       "ok": true,
       "essential": false,
       "detail": "th-TH-PremwadeeNeural พากย์ได้จริง (11,232 ไบต์)",
-      "ms": 774
+      "ms": 531
     },
     {
       "name": "gemini",
       "ok": true,
       "essential": false,
       "detail": "ใช้ได้ 4/4 รุ่น | ตัวแรก gemini-3.8-flash",
-      "ms": 96
+      "ms": 116
     },
     {
       "name": "kaggle",
       "ok": false,
       "essential": false,
       "detail": "KaggleError: kaggle kernels list --mine --page-size 1 ล้มเหลว:\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/bin/kaggle\", line 3, in <module>\n    from kaggle.cli i",
-      "ms": 649
+      "ms": 436
     },
     {
       "name": "huggingface",
       "ok": true,
       "essential": false,
       "detail": "zerogpu-aoti/wan2-2-fp8da-aoti-faster กำลังทำงาน",
-      "ms": 123
+      "ms": 93
     }
   ]
 }
