@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-05T20:20:48+00:00",
+  "updated_at": "2026-12-05T21:30:10+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20inside%20a%20quiet%20modern%20laundromat%20at%2\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20inside%20a%20quiet%20modern%20laundromat\n  flux.1-schnell: 402 Client Error: Payment Required f",
+      "seconds": 278,
+      "at": "2026-12-05T21:30:10+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/A%20warm%20cozy%20local%20post%20office%20counter%2C%20a%20frail%2\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/A%20warm%20cozy%20local%20post%20office%20counter%2C%20a%20\n  flux.1-schnell: 402 Client Error: Payment Required f",
@@ -174,12 +180,6 @@
       "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%208-year-old%20Thai%20boy%20with%20short%20neat%20black%20hair%\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%208-year-old%20Thai%20boy%20with%20short%20neat%20black%\n  flux.1-schnell: 402 Client Error: Payment Required f",
       "seconds": 351,
       "at": "2026-11-24T23:50:27+00:00"
-    },
-    {
-      "ok": false,
-      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20evening%20shot%20of%20a%20young%20motorcycle%20taxi%20\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20evening%20shot%20of%20a%20young%20motorcycle%20\n  flux.1-schnell: 402 Client Error: Payment Required f",
-      "seconds": 252,
-      "at": "2026-11-24T23:16:28+00:00"
     }
   ]
 }
