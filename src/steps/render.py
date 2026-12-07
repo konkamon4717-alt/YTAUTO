@@ -136,13 +136,23 @@ def _filter_path(path: Path) -> str:
     return path.as_posix().replace("\\", "/").replace(":", r"\:")
 
 
-def finalize(video: Path, voice: Path, subs: Path, out_path: Path, cfg: dict) -> None:
-    """รวมเสียงพากย์ + เพลงประกอบ + เบิร์นซับ"""
+def finalize(video: Path, voice: Path, subs: Path, out_path: Path, cfg: dict,
+             sfx: Path | None = None) -> None:
+    """รวมเสียงพากย์ + เพลงประกอบ + เสียงวูบตอนตัดช็อต + เบิร์นซับ"""
     fonts_dir = _filter_path(ASSETS / "fonts")
     subs_arg = _filter_path(subs)
     music = _pick_music()
 
-    if music:
+    if music and sfx:
+        filter_complex = (
+            f"[1:a]volume=1.0[voice];"
+            f"[2:a]aloop=loop=-1:size=2e9,volume=0.09[bed];"
+            f"[3:a]volume=0.22[fx];"
+            f"[voice][bed][fx]amix=inputs=3:duration=first:dropout_transition=0:normalize=0[aout]"
+        )
+        inputs = ["-i", str(video), "-i", str(voice), "-i", str(music), "-i", str(sfx)]
+        maps = ["-map", "0:v", "-map", "[aout]", "-filter_complex", filter_complex]
+    elif music:
         filter_complex = (
             f"[1:a]volume=1.0[voice];"
             f"[2:a]aloop=loop=-1:size=2e9,volume=0.07[bed];"
@@ -161,6 +171,57 @@ def finalize(video: Path, voice: Path, subs: Path, out_path: Path, cfg: dict) ->
         "-c:a", "aac", "-b:a", "192k", "-shortest",
         "-movflags", "+faststart", str(out_path),
     ])
+
+
+# ---------- ทรานซิชันและเสียงประกอบการตัดต่อ ----------
+
+def join_with_transitions(paths: list[Path], out_path: Path, cfg: dict) -> list[float]:
+    """ต่อช็อตด้วยทรานซิชันสลับแบบกัน แล้วคืนเวลาที่เปลี่ยนช็อตไว้ใส่เสียงวูบ
+
+    ต่อแบบชนกันตรง ๆ ดูเป็นสไลด์โชว์ ช่องสายความรู้ที่คนดูนิ่งใช้ทรานซิชันสั้น ๆ ทุกช็อต
+    xfade ปกติกินเวลาสองช็อตซ้อนกัน ทำให้คลิปสั้นลงแล้วเสียงพากย์กับซับเลื่อน
+    จึงยืดท้ายช็อตด้วยเฟรมสุดท้ายเท่าความยาวทรานซิชันก่อน ความยาวรวมจะเท่าเดิมพอดี
+    """
+    fx = cfg["video"]
+    kinds = fx.get("transitions") or []
+    t = float(fx.get("transition_seconds", 0.3))
+    grade = fx.get("grade", "")
+    lengths = [duration_of(p) for p in paths]
+
+    inputs, chains = [], []
+    for i, p in enumerate(paths):
+        inputs += ["-i", str(p)]
+        pad = f",tpad=stop_mode=clone:stop_duration={t}" if i < len(paths) - 1 else ""
+        chains.append(f"[{i}:v]settb=AVTB,fps={fx['fps']}{(',' + grade) if grade else ''}{pad}[v{i}]")
+
+    cuts, last, start = [], "[v0]", 0.0
+    for i in range(1, len(paths)):
+        start += lengths[i - 1]
+        kind = kinds[(i - 1) % len(kinds)]
+        chains.append(f"{last}[v{i}]xfade=transition={kind}:duration={t}:offset={start:.3f}[x{i}]")
+        last = f"[x{i}]"
+        cuts.append(start)
+
+    _run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(chains), "-map", last,
+          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+          str(out_path)])
+    return cuts
+
+
+def whoosh_track(cuts: list[float], total: float, out_path: Path) -> None:
+    """เสียงลมวูบสั้น ๆ ตรงทุกจุดเปลี่ยนช็อต สังเคราะห์เองจากเสียงรบกวน ไม่ต้องมีไฟล์เสียง"""
+    parts = [f"anullsrc=r=44100:cl=stereo,atrim=0:{total:.3f}[base]"]
+    labels = ["[base]"]
+    for i, at in enumerate(cuts):
+        delay = max(0, int((at - 0.18) * 1000))
+        parts.append(
+            f"anoisesrc=d=0.42:c=pink:a=0.6:r=44100,"
+            f"bandpass=f=1500:w=1400,afade=t=in:d=0.16,afade=t=out:st=0.16:d=0.26,"
+            f"aformat=channel_layouts=stereo,adelay={delay}|{delay}[w{i}]")
+        labels.append(f"[w{i}]")
+    parts.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0[out]")
+    _run(["ffmpeg", "-y", "-filter_complex", ";".join(parts), "-map", "[out]",
+          "-t", f"{total:.3f}", "-c:a", "pcm_s16le", str(out_path)])
 
 
 def _pick_music() -> Path | None:

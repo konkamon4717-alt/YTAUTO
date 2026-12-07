@@ -223,11 +223,21 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
 
     silent = work / "silent.mp4"
     voice_track = work / "voice.m4a"
-    render.concat(clips, silent, work)
     render.concat(voice_parts, voice_track, work, reencode=True)
+    sfx = None
+    if cfg["video"].get("transitions"):
+        cuts = render.join_with_transitions(clips, silent, cfg)
+        sfx = work / "sfx.wav"
+        try:
+            render.whoosh_track(cuts, render.duration_of(silent), sfx)
+        except Exception as exc:  # noqa: BLE001 - ไม่มีเสียงวูบก็ยังปล่อยคลิปได้
+            print(f"      ทำเสียงประกอบไม่สำเร็จ: {str(exc)[:100]}")
+            sfx = None
+    else:
+        render.concat(clips, silent, work)
 
     final = work / "final.mp4"
-    render.finalize(silent, voice_track, subs_path, final, cfg)
+    render.finalize(silent, voice_track, subs_path, final, cfg, sfx=sfx)
     print(f"      ได้ไฟล์ {final.name} ({final.stat().st_size / 1_000_000:.1f} MB)")
 
     if cfg["upload"].get("thumbnail"):
