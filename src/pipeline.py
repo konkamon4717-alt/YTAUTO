@@ -17,13 +17,16 @@ def _slug() -> str:
 
 
 def _build_clips(scenes: list[dict], stills: list[Path], durations: list[float],
-                 cfg: dict, work: Path) -> tuple[list[Path], dict]:
+                 cfg: dict, work: Path,
+                 ready: dict[int, Path] | None = None) -> tuple[list[Path], dict]:
     """ทำคลิปของแต่ละฉาก พยายามให้ขยับทุกฉาก ฉากไหนไม่ได้ก็ใช้กล้องเคลื่อนบนภาพนิ่งแทน
 
     ไล่ทำจากฉากสำคัญที่สุดก่อน เพื่อว่าถ้าโควต้าหมดกลางทาง ฉากที่เสียไปจะเป็นฉากที่
     คนดูสังเกตน้อยที่สุด ไม่ใช่ฉากฮุกหรือฉากหักมุม
     """
     clips: list[Path | None] = [None] * len(scenes)
+    for index, clip in (ready or {}).items():
+        clips[index] = clip   # ฉากที่ได้วิดีโอจริงมาแล้ว ไม่ต้องทำอะไรเพิ่ม
 
     if not cfg["animation"]["enabled"]:
         order: list[int] = []
@@ -151,9 +154,24 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
     used_urls: set[str] = set()
     approved: list[dict] = []
     seed = int(time.time())
+    ready: dict[int, Path] = {}
+    from .steps import stockvideo
+    use_video = from_stock and cfg["images"].get("video", False) and stockvideo.available()
 
     for index, scene in enumerate(scenes):
         image_path = work / f"scene_{index:02d}.jpg"
+        context = f"{story['title']} — {story.get('premise', '')} — ฉากนี้: {scene['narration']}"
+        if use_video:
+            clip_path = work / f"clip_{index:02d}.mp4"
+            hit = stockvideo.fetch(scene["image_prompt"], scene_durations[index], clip_path,
+                                   image_path, cfg, used_urls, context=context,
+                                   subject=story.get("subject_query", ""))
+            if hit:
+                credits.append(hit)
+                ready[index] = clip_path
+                stills.append(image_path)
+                print(f"      ฉาก {index + 1}/{len(scenes)} (วิดีโอ)")
+                continue
         if from_stock:
             from .steps import stock
             credits.append(stock.fetch(
@@ -174,7 +192,8 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
         story["image_credits"] = stock.credit_lines(credits)
 
     print("[4/6] ทำให้ภาพขยับ...")
-    clips, anim_stats = _build_clips(scenes, stills, scene_durations, cfg, work)
+    clips, anim_stats = _build_clips(scenes, stills, scene_durations, cfg, work, ready)
+    anim_stats["video_shots"] = len(ready)
 
     if closing:
         outro_spoken = spoken_all[-1]

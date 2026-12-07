@@ -170,7 +170,23 @@ SOURCES = (("openverse", _openverse), ("wikimedia", _wikimedia), ("nasa", _nasa)
 
 # ---------- จัดภาพให้เป็นจอตั้ง ----------
 
-def compose(src, out_path, width: int, height: int) -> None:
+def compose_filter(width: int, height: int, aspect: float = 4 / 3) -> str:
+    """ตัวกรอง ffmpeg ที่วางภาพคมชัดบนพื้นเบลอ ใช้ร่วมกันทั้งภาพนิ่งและวิดีโอ
+
+    aspect คือสัดส่วนกว้างต่อสูงที่ยอมให้ภาพคมชัดกว้างได้มากที่สุด
+    ค่าน้อยลงภาพจะถูกครอปข้างมากขึ้นแต่สูงเต็มจอขึ้น 0.75 ได้ภาพสูงราวเจ็ดสิบเปอร์เซ็นต์ของจอ
+    """
+    return (
+        f"[0:v]scale={width}:{height}:force_original_aspect_ratio=increase,"
+        f"crop={width}:{height},boxblur=46:3,eq=brightness=-0.26:saturation=1.25,"
+        f"vignette=PI/4[bg];"
+        f"[0:v]crop=w='min(iw,ih*{aspect:.4f})':h='min(ih,iw/{aspect:.4f})',"
+        f"scale={width}:{height}:force_original_aspect_ratio=decrease:flags=lanczos[fg];"
+        f"[bg][fg]overlay=(W-w)/2:(H-h)/2"
+    )
+
+
+def compose(src, out_path, width: int, height: int, aspect: float = 4 / 3) -> None:
     """ภาพในคลังเกือบทั้งหมดเป็นแนวนอน ต้องแปลงเป็นจอตั้งก่อนใช้
 
     ครอปตรง ๆ จะตัดสิ่งที่ต้องการให้เห็นหายไปครึ่งหนึ่ง จึงใช้วิธีที่ช่องจริงใช้กัน
@@ -180,15 +196,7 @@ def compose(src, out_path, width: int, height: int) -> None:
     # ภาพพาโนรามากว้าง ๆ ถ้าวางเต็มความกว้างเฉย ๆ จะเหลือเป็นแถบบางกลางจอ
     # ล้อมด้วยพื้นเบลอเรียบ ๆ ที่กินพื้นที่เกือบทั้งคลิป ตัดให้ไม่กว้างเกิน 4:3 ก่อน
     # ภาพจะได้สูงพอจนเป็นพระเอกของเฟรม ไม่ใช่ของประดับกลางพื้นเทา
-    vf = (
-        f"[0:v]scale={width}:{height}:force_original_aspect_ratio=increase,"
-        f"crop={width}:{height},boxblur=46:3,eq=brightness=-0.26:saturation=1.25,"
-        # ขอบมืดลงรอบนอกทำให้สายตาวิ่งเข้ากลางเอง และกลบความแบนของพื้นหลังที่เบลอแล้ว
-        f"vignette=PI/4[bg];"
-        f"[0:v]crop=w='min(iw,ih*4/3)':h='min(ih,iw*4/3)',"
-        f"scale={width}:{height}:force_original_aspect_ratio=decrease:flags=lanczos[fg];"
-        f"[bg][fg]overlay=(W-w)/2:(H-h)/2"
-    )
+    vf = compose_filter(width, height, aspect)
     result = subprocess.run(
         ["ffmpeg", "-y", "-i", str(src), "-filter_complex", vf,
          "-frames:v", "1", "-q:v", "2", str(out_path)],
@@ -340,7 +348,7 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
             raw.raise_for_status()
             tmp = out_path.with_suffix(".src")
             tmp.write_bytes(raw.content)
-            compose(tmp, out_path, width, height)
+            compose(tmp, out_path, width, height, cfg["images"].get("fill_aspect", 4 / 3))
             tmp.unlink(missing_ok=True)
             return True
         except Exception as exc:  # noqa: BLE001 - ภาพเสียก็ลองใบถัดไป
