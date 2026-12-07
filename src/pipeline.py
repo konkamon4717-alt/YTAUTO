@@ -200,7 +200,7 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
 
     print("[5/6] ตัดต่อ...")
     subs_path = work / "subs.ass"
-    subtitles.write_ass(scene_lines, subs_path, cfg)
+    subtitles.write_ass(scene_lines, subs_path, cfg, hook=story.get("thumbnail_text", ""))
 
     silent = work / "silent.mp4"
     voice_track = work / "voice.m4a"

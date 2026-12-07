@@ -46,7 +46,9 @@ images:
   # NASA อยู่ท้ายสุดเพราะเก่งเฉพาะเรื่องอวกาศกับภาพถ่ายดาวเทียม
   stock_sources: [openverse, wikimedia, nasa]
 
-  scenes: 6
+  # ตัดภาพทุกราวสี่วินาทีแบบคลิปสายความรู้ที่คนดูนิ่งนานกว่า
+  # หกฉากเดิมค้างภาพละเจ็ดวินาทีซึ่งนานจนคนเลื่อนทิ้ง
+  scenes: 10
 
   # สองค่านี้ไม่ได้ใช้เมื่อ source เป็น stock แต่เก็บไว้ให้โครงสร้างเหมือนกันทุกช่อง
   # และเผื่อวันหนึ่งอยากสลับช่องนี้กลับไปวาดภาพเอง
@@ -77,9 +79,13 @@ llm:
 
 subtitles:
   enabled: true
-  max_chars_per_line: 22
+  # pop = คำสั้นตัวใหญ่กลางจอ เด้งขึ้นตามเสียง
+  style: pop
+  hook: true                 # ชื่อเรื่องใหญ่สีเหลืองสองวินาทีแรก
+  watermark: "รอบรู้ 1นาที"
+  max_chars_per_line: 12
   font: "Noto Sans Thai"
-  font_size: 92
+  font_size: 112
   primary_color: "&H00FFFFFF"
   outline_color: "&H00000000"
   outline: 6

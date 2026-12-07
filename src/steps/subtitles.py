@@ -9,7 +9,9 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main,{font},{size},{primary},{outline_colour},&H64000000,1,0,1,{outline},2,2,80,80,{margin_v},1
+Style: Main,{font},{size},{primary},{outline_colour},&H64000000,1,0,1,{outline},2,{align},80,80,{margin_v},1
+Style: Hook,{font},{hook_size},&H0000E5FF,&H00000000,&H64000000,1,0,1,{outline},3,8,70,70,330,1
+Style: Mark,{font},44,&H00FFFFFF,&H00000000,&H64000000,1,0,1,3,0,7,60,60,90,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
@@ -191,9 +193,22 @@ def from_phrases(segments: list[dict], max_chars: int) -> list[dict]:
     return [line for line in lines if line["text"]]
 
 
-def write_ass(lines: list[dict], out_path, cfg: dict) -> None:
+# ตัวหนังสือโตจาก 70% เป็นเต็มขนาดใน 0.11 วินาที ดูเหมือนคำเด้งขึ้นตามเสียง
+POP = r"{\fscx70\fscy70\t(0,110,\fscx100\fscy100)}"
+
+
+def write_ass(lines: list[dict], out_path, cfg: dict, hook: str = "") -> None:
+    """เขียนไฟล์ซับ
+
+    โหมด pop ของช่องรอบรู้ทำซับแบบคลิปสายความรู้ที่คนดูชินตา
+    คำสั้นตัวใหญ่กลางจอเด้งตามเสียง ไม่ใช่บรรทัดยาวที่ขอบล่าง
+    hook คือข้อความใหญ่ช่วงต้นคลิป บอกคนเลื่อนผ่านว่าคลิปนี้เรื่องอะไรภายในวินาทีแรก
+    """
     sub = cfg["subtitles"]
+    pop = sub.get("style") == "pop"
     body = HEADER.format(
+        align=5 if pop else 2,
+        hook_size=round(sub["font_size"] * 1.15),
         width=cfg["video"]["width"],
         height=cfg["video"]["height"],
         font=sub["font"],
@@ -214,9 +229,20 @@ def write_ass(lines: list[dict], out_path, cfg: dict) -> None:
         text = line["text"].replace("\n", " ")
         # ลำดับ field ต้องตรงกับ Format: Layer,Start,End,Style,Name,MarginL,MarginR,Effect,Text
         # ใส่เกินมาหนึ่งช่องเมื่อไหร่ ค่าที่เกินจะไหลไปโผล่เป็นตัวอักษรหน้าซับ
+        if pop:
+            text = POP + text
         events.append(
             f"Dialogue: 0,{_timestamp(line['start'])},{_timestamp(end)},Main,,0,0,,{text}"
         )
+
+    if hook and sub.get("hook"):
+        # อยู่บนสุดของจอ ไม่ชนซับกลางจอ และหายไปก่อนเนื้อเรื่องจริงจังเริ่ม
+        events.append(f"Dialogue: 1,{_timestamp(0)},{_timestamp(2.2)},Hook,,0,0,,"
+                      + r"{\fad(0,250)}" + POP + hook.replace("\n", " "))
+    if sub.get("watermark"):
+        last = max((line["end"] for line in lines), default=60) + 5
+        events.append(f"Dialogue: 2,{_timestamp(0)},{_timestamp(last)},Mark,,0,0,,"
+                      + r"{\alpha&H40&}" + sub["watermark"])
 
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write(body + "\n".join(events) + "\n")
