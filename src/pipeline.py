@@ -263,6 +263,7 @@ def run_once(cfg: dict, upload_enabled: bool, story: dict | None = None) -> dict
             "ok": True,
             "title": story["title"],
             "premise": story["premise"],
+            "subject_query": story.get("subject_query", ""),
             "video_id": video_id,
             "seconds": round(time.time() - started),
             "writer": story.get("_writer"),

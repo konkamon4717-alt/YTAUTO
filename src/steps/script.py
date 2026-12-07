@@ -95,7 +95,8 @@ localizations: แปลชื่อคลิปและคำอธิบา�
 
 WINNERS_BLOCK = """
 ชื่อคลิปที่ทำผลงานดีที่สุดของช่องนี้ ให้ศึกษาว่าทำไมคนถึงกดเข้ามาดู
-แล้วเขียนชื่อคลิปใหม่ให้มีพลังแบบเดียวกัน (ห้ามลอกเนื้อเรื่อง เอาแค่วิธีตั้งชื่อ):
+แล้วเขียนชื่อคลิปใหม่ให้มีพลังแบบเดียวกัน
+**หัวข้อในรายการนี้ลงไปแล้วทั้งหมด ห้ามเขียนเรื่องเดียวกันซ้ำแม้จะเปลี่ยนถ้อยคำ** เอาแค่วิธีตั้งชื่อ:
 {lines}
 """
 
@@ -245,6 +246,96 @@ def _validate(story: dict, cfg: dict) -> None:
 BACKENDS = {"gemini": _gemini, "pollinations": _pollinations}
 
 
+# ---------- กันหัวข้อซ้ำ ----------
+
+DUP_PROMPT = """These are titles of videos a Thai fact channel already published:
+{past}
+
+New video:
+title: {title}
+premise: {premise}
+
+Is the new video about the SAME core fact or subject as any published one?
+Same subject with reworded title counts as the same (e.g. "sharks are older than trees" twice).
+A different fact about a loosely related theme is NOT the same (Everest vs a different mountain).
+Answer with the matching published title, or an empty string if none."""
+
+DUP_SCHEMA = {
+    "type": "object",
+    "properties": {"same_as": {"type": "string"}},
+    "required": ["same_as"],
+}
+
+
+def _trigrams(text: str) -> set[str]:
+    s = "".join(ch for ch in text.lower() if ch.isalnum())
+    return {s[i:i + 3] for i in range(len(s) - 2)}
+
+
+def _similar(a: str, b: str) -> float:
+    ga, gb = _trigrams(a), _trigrams(b)
+    return len(ga & gb) / max(1, min(len(ga), len(gb)))
+
+
+def past_topics() -> tuple[list[str], set[str]]:
+    """ชื่อคลิปทุกตัวที่เคยลง และคำค้นหัวเรื่องที่เคยใช้
+
+    ดึงจากสถิติของช่องด้วย ไม่ใช่แค่ประวัติในเครื่อง เพราะประวัติเก็บแค่ premise
+    ซึ่ง AI เขียนต่างกันทุกครั้งแม้เป็นเรื่องเดิม
+    """
+    titles: list[str] = []
+    try:
+        data = json.loads((config.docs_dir() / "channel.json").read_text(encoding="utf-8"))
+        titles += [v["title"] for v in data.get("videos", []) if v.get("title")]
+    except Exception:  # noqa: BLE001 - ยังไม่เคยดึงสถิติ
+        pass
+    subjects: set[str] = set()
+    from .. import state
+    for item in state.load().get("published", []):
+        if item.get("title"):
+            titles.append(item["title"])
+        if item.get("subject_query"):
+            subjects.add(item["subject_query"].strip().lower())
+    return list(dict.fromkeys(titles)), subjects
+
+
+def duplicate_of(story: dict, titles: list[str], subjects: set[str]) -> str:
+    """คืนชื่อคลิปเดิมที่เรื่องใหม่ซ้ำ หรือค่าว่างถ้าเป็นเรื่องใหม่
+
+    เคยลงเรื่องฉลามเก่ากว่าต้นไม้ไปเจ็ดครั้ง เพราะคลิปนั้นติดอันดับวิวดี
+    AI เห็นเป็นตัวอย่างแล้วเขียนเรื่องเดิมด้วยถ้อยคำใหม่ รายการห้ามซ้ำในโจทย์เป็นแค่คำขอ
+    จึงต้องตรวจในโค้ดอีกชั้น ทั้งด้วยคำค้นหัวเรื่อง ความคล้ายของชื่อ และให้ AI ตัดสิน
+    """
+    subject = (story.get("subject_query") or "").strip().lower()
+    if subject and subject in subjects:
+        return f"(หัวเรื่องเดิม {subject})"
+    for old in titles:
+        if _similar(story["title"], old) >= 0.6:
+            return old
+    if not titles:
+        return ""
+
+    from ..config import secret
+    prompt = DUP_PROMPT.format(past="\n".join(f"- {t}" for t in titles[-300:]),
+                               title=story["title"], premise=story.get("premise", ""))
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
+                                 "responseSchema": DUP_SCHEMA}}
+    for model in ("gemini-3.1-flash-lite", "gemini-3.5-flash"):
+        try:
+            r = requests.post(ENDPOINT.format(model=model),
+                              headers={"x-goog-api-key": secret("GEMINI_API_KEY")},
+                              json=body, timeout=60)
+            r.raise_for_status()
+            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            same = str(json.loads(text).get("same_as", "")).strip()
+            # ยอมรับเฉพาะชื่อที่มีอยู่จริง กัน AI ตอบมั่วจนทุกเรื่องกลายเป็นซ้ำ
+            return same if same in titles else ""
+        except Exception:  # noqa: BLE001 - ตรวจไม่ได้ก็ไม่ควรหยุดทั้งคลิป เหลือสองชั้นแรกกันไว้แล้ว
+            continue
+    return ""
+
+
 def _top_titles(limit: int = 5) -> str:
     """ดึงชื่อคลิปที่ทำผลงานดีที่สุดมาเป็นตัวอย่างให้ AI เรียนรู้
 
@@ -312,6 +403,28 @@ def generate(cfg: dict, avoid: list[str]) -> dict:
         winners=_top_titles(),
     )
 
+    titles, subjects = past_topics()
+    banned: list[str] = []
+    for attempt in range(3):
+        story = _write(prompt + _banned_block(banned), cfg)
+        same = duplicate_of(story, titles, subjects)
+        if not same:
+            return story
+        print(f"      เรื่อง '{story['title']}' ซ้ำกับ '{same}' — เขียนใหม่")
+        banned.append(f"{story['title']} (ซ้ำกับ {same})")
+    # ซ้ำสามรอบติดแปลว่าโจทย์ตันจริง ๆ ยอมลงดีกว่าไม่มีคลิปเลย แต่บอกไว้ให้เห็นใน log
+    print("      เตือน: เขียนใหม่สามรอบยังซ้ำ ใช้เรื่องล่าสุด")
+    return story
+
+
+def _banned_block(banned: list[str]) -> str:
+    if not banned:
+        return ""
+    lines = "\n".join(f"- {b}" for b in banned)
+    return f"\n\nเรื่องต่อไปนี้ซ้ำกับคลิปที่ลงไปแล้ว ห้ามใช้หัวข้อเดียวกันเด็ดขาด ให้เลือกเรื่องอื่นที่ต่างออกไปเลย:\n{lines}\n"
+
+
+def _write(prompt: str, cfg: dict) -> dict:
     errors = []
     for name in cfg["llm"]["backends"]:
         backend = BACKENDS.get(name)
