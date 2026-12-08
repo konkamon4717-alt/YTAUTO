@@ -12,11 +12,11 @@
       "title": "แอ่งดัลลอล ดินแดนน้ำกรดสีเขียวที่ไร้สิ่งมีชีวิต",
       "published": "2026-12-08T02:17:49Z",
       "privacy": "public",
-      "views": 31,
-      "likes": 0,
+      "views": 202,
+      "likes": 8,
       "comments": 0,
-      "views_per_day": 124.0,
-      "like_rate": 0.0,
+      "views_per_day": 808.0,
+      "like_rate": 3.96,
       "traits": [],
       "days": 0.2
     },
@@ -25,11 +25,11 @@
       "title": "ฉลามอยู่บนโลกก่อนต้นไม้และวงแหวนดาวเสาร์",
       "published": "2026-12-06T20:37:42Z",
       "privacy": "public",
-      "views": 35,
-      "likes": 2,
+      "views": 65,
+      "likes": 1,
       "comments": 0,
-      "views_per_day": 27.4,
-      "like_rate": 5.71,
+      "views_per_day": 49.6,
+      "like_rate": 1.54,
       "traits": [],
       "days": 1.3
     },
@@ -38,10 +38,10 @@
       "title": "โอลดอยโยเลงไฮ ภูเขาไฟแห่งเดียวที่พ่นลาวาสีดำและกลายเป็นสีขาว",
       "published": "2026-12-05T20:23:59Z",
       "privacy": "public",
-      "views": 1165,
+      "views": 1166,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 509.2,
+      "views_per_day": 502.7,
       "like_rate": 2.23,
       "traits": [],
       "days": 2.3
@@ -54,7 +54,7 @@
       "views": 1145,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 350.3,
+      "views_per_day": 347.0,
       "like_rate": 1.48,
       "traits": [],
       "days": 3.3
@@ -67,7 +67,7 @@
       "views": 1045,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 232.3,
+      "views_per_day": 230.7,
       "like_rate": 1.44,
       "traits": [],
       "days": 4.5
@@ -80,7 +80,7 @@
       "views": 1036,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 182.4,
+      "views_per_day": 181.4,
       "like_rate": 1.93,
       "traits": [],
       "days": 5.7
@@ -93,7 +93,7 @@
       "views": 997,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 141.2,
+      "views_per_day": 140.6,
       "like_rate": 2.51,
       "traits": [],
       "days": 7.1
@@ -106,7 +106,7 @@
       "views": 1316,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 159.1,
+      "views_per_day": 158.5,
       "like_rate": 2.74,
       "traits": [],
       "days": 8.3
@@ -119,7 +119,7 @@
       "views": 1143,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 123.0,
+      "views_per_day": 122.6,
       "like_rate": 1.84,
       "traits": [],
       "days": 9.3
@@ -132,7 +132,7 @@
       "views": 1220,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 118.9,
+      "views_per_day": 118.6,
       "like_rate": 2.21,
       "traits": [],
       "days": 10.3
@@ -145,10 +145,10 @@
       "views": 1170,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 104.2,
+      "views_per_day": 103.9,
       "like_rate": 2.48,
       "traits": [],
-      "days": 11.2
+      "days": 11.3
     },
     {
       "id": "I0a_8HYmrmU",
@@ -158,12 +158,12 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 94.2,
+      "views_per_day": 93.9,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 12.2
+      "days": 12.3
     },
     {
       "id": "mM-u8caBg-w",
@@ -173,7 +173,7 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 71.4,
+      "views_per_day": 71.3,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
@@ -191,7 +191,7 @@
       "views_per_day": 1.8,
       "like_rate": 3.85,
       "traits": [],
-      "days": 14.1
+      "days": 14.2
     },
     {
       "id": "-G2EPNav7uE",
@@ -201,10 +201,10 @@
       "views": 1220,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 79.6,
+      "views_per_day": 79.5,
       "like_rate": 1.31,
       "traits": [],
-      "days": 15.3
+      "days": 15.4
     },
     {
       "id": "qiewdCW-igI",
@@ -214,10 +214,10 @@
       "views": 1182,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 72.4,
+      "views_per_day": 72.2,
       "like_rate": 2.03,
       "traits": [],
-      "days": 16.3
+      "days": 16.4
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -227,7 +227,7 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 74.7,
+      "views_per_day": 74.6,
       "like_rate": 1.7,
       "traits": [],
       "days": 17.3
@@ -240,7 +240,7 @@
       "views": 1275,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 69.8,
+      "views_per_day": 69.6,
       "like_rate": 2.75,
       "traits": [],
       "days": 18.3
@@ -253,7 +253,7 @@
       "views": 1510,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 78.3,
+      "views_per_day": 78.2,
       "like_rate": 1.85,
       "traits": [],
       "days": 19.3
@@ -266,7 +266,7 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 69.3,
+      "views_per_day": 69.2,
       "like_rate": 2.14,
       "traits": [],
       "days": 20.3
@@ -279,7 +279,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 57.7,
+      "views_per_day": 57.6,
       "like_rate": 2.21,
       "traits": [],
       "days": 21.2
@@ -295,7 +295,7 @@
       "views_per_day": 59.6,
       "like_rate": 1.95,
       "traits": [],
-      "days": 22.3
+      "days": 22.4
     },
     {
       "id": "iQhPpY7czOE",
@@ -305,7 +305,7 @@
       "views": 1550,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 66.3,
+      "views_per_day": 66.2,
       "like_rate": 2.06,
       "traits": [],
       "days": 23.4
@@ -318,7 +318,7 @@
       "views": 1323,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 54.4,
+      "views_per_day": 54.3,
       "like_rate": 1.97,
       "traits": [],
       "days": 24.3
@@ -331,7 +331,7 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 45.1,
+      "views_per_day": 45.0,
       "like_rate": 2.37,
       "traits": [],
       "days": 25.3
@@ -344,7 +344,7 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 43.7,
+      "views_per_day": 43.6,
       "like_rate": 2.18,
       "traits": [],
       "days": 27.3
@@ -357,7 +357,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 38.4,
+      "views_per_day": 38.3,
       "like_rate": 2.77,
       "traits": [],
       "days": 28.2
@@ -399,7 +399,7 @@
       "views_per_day": 33.8,
       "like_rate": 1.04,
       "traits": [],
-      "days": 31.3
+      "days": 31.4
     },
     {
       "id": "85KzECw7x-Q",
@@ -424,7 +424,7 @@
       "views": 1658,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 49.8,
+      "views_per_day": 49.7,
       "like_rate": 2.47,
       "traits": [],
       "days": 33.3
@@ -455,7 +455,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 35.2
+      "days": 35.3
     },
     {
       "id": "q9E6dpSEcWc",
@@ -506,7 +506,7 @@
       "views": 1246,
       "likes": 40,
       "comments": 0,
-      "views_per_day": 31.7,
+      "views_per_day": 31.6,
       "like_rate": 3.21,
       "traits": [],
       "days": 39.4
@@ -522,7 +522,7 @@
       "views_per_day": 28.0,
       "like_rate": 1.68,
       "traits": [],
-      "days": 40.3
+      "days": 40.4
     },
     {
       "id": "EvUykg8ag0s",
@@ -545,7 +545,7 @@
       "views": 1114,
       "likes": 17,
       "comments": 1,
-      "views_per_day": 26.4,
+      "views_per_day": 26.3,
       "like_rate": 1.53,
       "traits": [],
       "days": 42.3
@@ -626,7 +626,7 @@
       "views_per_day": 27.3,
       "like_rate": 2.64,
       "traits": [],
-      "days": 48.4
+      "days": 48.5
     },
     {
       "id": "UbKKSxk3AXo",
@@ -636,10 +636,10 @@
       "views": 1468,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 29.8,
+      "views_per_day": 29.7,
       "like_rate": 1.84,
       "traits": [],
-      "days": 49.3
+      "days": 49.4
     },
     {
       "id": "Wf6aOOah7rU",
@@ -673,5 +673,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-08T03:18:35+00:00"
+  "fetched_at": "2026-12-08T04:03:55+00:00"
 }
