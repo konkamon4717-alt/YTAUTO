@@ -2,8 +2,8 @@
   "channel": {
     "title": "รอบรู้ 1นาที",
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
-    "subscribers": 162,
-    "views": 71524,
+    "subscribers": 163,
+    "views": 71809,
     "videos": 58
   },
   "videos": [
@@ -12,54 +12,54 @@
       "title": "ต้นไม้ที่โดดเดี่ยวที่สุดในโลก แต่ถูกรถชนกลางทะเลทราย",
       "published": "2026-12-09T00:30:19Z",
       "privacy": "public",
-      "views": 38,
-      "likes": 1,
+      "views": 1237,
+      "likes": 26,
       "comments": 0,
-      "views_per_day": 152.0,
-      "like_rate": 2.63,
+      "views_per_day": 4084.4,
+      "like_rate": 2.1,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 0.2
+      "days": 0.3
     },
     {
       "id": "zTji5UPdcN4",
       "title": "แอ่งดัลลอล ดินแดนน้ำกรดสีเขียวที่ไร้สิ่งมีชีวิต",
       "published": "2026-12-08T02:17:49Z",
       "privacy": "public",
-      "views": 1174,
+      "views": 1180,
       "likes": 23,
       "comments": 0,
-      "views_per_day": 1226.3,
-      "like_rate": 1.96,
+      "views_per_day": 960.8,
+      "like_rate": 1.95,
       "traits": [],
-      "days": 1.0
+      "days": 1.2
     },
     {
       "id": "C5RXJZ-JSeA",
       "title": "ฉลามอยู่บนโลกก่อนต้นไม้และวงแหวนดาวเสาร์",
       "published": "2026-12-06T20:37:42Z",
       "privacy": "public",
-      "views": 947,
+      "views": 950,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 431.7,
-      "like_rate": 1.06,
+      "views_per_day": 385.5,
+      "like_rate": 1.05,
       "traits": [],
-      "days": 2.2
+      "days": 2.5
     },
     {
       "id": "AgGvvsrsY1s",
       "title": "โอลดอยโยเลงไฮ ภูเขาไฟแห่งเดียวที่พ่นลาวาสีดำและกลายเป็นสีขาว",
       "published": "2026-12-05T20:23:59Z",
       "privacy": "public",
-      "views": 1178,
+      "views": 1179,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 367.8,
+      "views_per_day": 339.4,
       "like_rate": 2.21,
       "traits": [],
-      "days": 3.2
+      "days": 3.5
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -69,23 +69,23 @@
       "views": 1148,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 274.4,
+      "views_per_day": 257.7,
       "like_rate": 1.48,
       "traits": [],
-      "days": 4.2
+      "days": 4.5
     },
     {
       "id": "2x0LzBRz6I4",
       "title": "ภาพน้ำตกใต้ทะเลที่แท้จริงคือภาพลวงตาธรรมชาติ",
       "published": "2026-12-03T15:21:36Z",
       "privacy": "public",
-      "views": 1046,
+      "views": 1052,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 193.2,
+      "views_per_day": 185.1,
       "like_rate": 1.43,
       "traits": [],
-      "days": 5.4
+      "days": 5.7
     },
     {
       "id": "1YCDTbwIoY4",
@@ -95,10 +95,10 @@
       "views": 1036,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 157.1,
+      "views_per_day": 150.9,
       "like_rate": 1.93,
       "traits": [],
-      "days": 6.6
+      "days": 6.9
     },
     {
       "id": "TP583e2GUj8",
@@ -108,10 +108,10 @@
       "views": 997,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 125.0,
+      "views_per_day": 120.9,
       "like_rate": 2.51,
       "traits": [],
-      "days": 8.0
+      "days": 8.2
     },
     {
       "id": "NOBvOzaRXWs",
@@ -121,10 +121,10 @@
       "views": 1316,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 143.3,
+      "views_per_day": 139.2,
       "like_rate": 2.74,
       "traits": [],
-      "days": 9.2
+      "days": 9.5
     },
     {
       "id": "KRZSHYKeYoc",
@@ -134,10 +134,10 @@
       "views": 1144,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 112.1,
+      "views_per_day": 109.2,
       "like_rate": 1.84,
       "traits": [],
-      "days": 10.2
+      "days": 10.5
     },
     {
       "id": "y8CNW_M0I2E",
@@ -147,10 +147,10 @@
       "views": 1220,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 109.2,
+      "views_per_day": 106.6,
       "like_rate": 2.21,
       "traits": [],
-      "days": 11.2
+      "days": 11.4
     },
     {
       "id": "6bR2DPCphM8",
@@ -160,10 +160,10 @@
       "views": 1170,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 96.3,
+      "views_per_day": 94.2,
       "like_rate": 2.48,
       "traits": [],
-      "days": 12.1
+      "days": 12.4
     },
     {
       "id": "I0a_8HYmrmU",
@@ -173,12 +173,12 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 87.6,
+      "views_per_day": 85.8,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 13.1
+      "days": 13.4
     },
     {
       "id": "mM-u8caBg-w",
@@ -188,25 +188,25 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 67.1,
+      "views_per_day": 65.9,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
       ],
-      "days": 15.0
+      "days": 15.3
     },
     {
       "id": "1lS7W6ec_LQ",
       "title": "ภูเขาโรไรมา ดินแดนยอดเขาแบนราบที่ถูกตัดขาดจากโลก",
       "published": "2026-11-23T23:56:56Z",
       "privacy": "public",
-      "views": 26,
+      "views": 28,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 1.7,
-      "like_rate": 3.85,
+      "views_per_day": 1.8,
+      "like_rate": 3.57,
       "traits": [],
-      "days": 15.1
+      "days": 15.3
     },
     {
       "id": "-G2EPNav7uE",
@@ -216,10 +216,10 @@
       "views": 1220,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 75.1,
+      "views_per_day": 73.9,
       "like_rate": 1.31,
       "traits": [],
-      "days": 16.2
+      "days": 16.5
     },
     {
       "id": "qiewdCW-igI",
@@ -229,10 +229,10 @@
       "views": 1182,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 68.5,
+      "views_per_day": 67.5,
       "like_rate": 2.03,
       "traits": [],
-      "days": 17.2
+      "days": 17.5
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -242,10 +242,10 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 70.9,
+      "views_per_day": 69.9,
       "like_rate": 1.7,
       "traits": [],
-      "days": 18.2
+      "days": 18.5
     },
     {
       "id": "1dD1Yk9aSQ8",
@@ -255,23 +255,23 @@
       "views": 1277,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 66.5,
+      "views_per_day": 65.6,
       "like_rate": 2.74,
       "traits": [],
-      "days": 19.2
+      "days": 19.5
     },
     {
       "id": "D9sSSWyd4lY",
       "title": "ฉลาม สิ่งมีชีวิตที่เก่าแก่ยิ่งกว่าต้นไม้บนโลก",
       "published": "2026-11-18T20:40:27Z",
       "privacy": "public",
-      "views": 1510,
+      "views": 1511,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 74.8,
+      "views_per_day": 73.8,
       "like_rate": 1.85,
       "traits": [],
-      "days": 20.2
+      "days": 20.5
     },
     {
       "id": "UzNmZDluvYc",
@@ -281,10 +281,10 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 66.3,
+      "views_per_day": 65.5,
       "like_rate": 2.14,
       "traits": [],
-      "days": 21.2
+      "days": 21.4
     },
     {
       "id": "Df9-Za8p2B4",
@@ -294,10 +294,10 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 55.3,
+      "views_per_day": 54.6,
       "like_rate": 2.21,
       "traits": [],
-      "days": 22.1
+      "days": 22.4
     },
     {
       "id": "F9ESJd9cHdI",
@@ -307,10 +307,10 @@
       "views": 1333,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 57.3,
+      "views_per_day": 56.6,
       "like_rate": 1.95,
       "traits": [],
-      "days": 23.3
+      "days": 23.5
     },
     {
       "id": "iQhPpY7czOE",
@@ -320,10 +320,10 @@
       "views": 1550,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 63.8,
+      "views_per_day": 63.1,
       "like_rate": 2.06,
       "traits": [],
-      "days": 24.3
+      "days": 24.6
     },
     {
       "id": "OFKHaOL-rAs",
@@ -333,10 +333,10 @@
       "views": 1323,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 52.4,
+      "views_per_day": 51.9,
       "like_rate": 1.97,
       "traits": [],
-      "days": 25.2
+      "days": 25.5
     },
     {
       "id": "0HXAAEmnefU",
@@ -346,10 +346,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 43.5,
+      "views_per_day": 43.1,
       "like_rate": 2.37,
       "traits": [],
-      "days": 26.2
+      "days": 26.5
     },
     {
       "id": "QkVviqrS7iQ",
@@ -359,10 +359,10 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 42.3,
+      "views_per_day": 41.9,
       "like_rate": 2.18,
       "traits": [],
-      "days": 28.2
+      "days": 28.5
     },
     {
       "id": "ARCjYYRI9l4",
@@ -372,10 +372,10 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 37.2,
+      "views_per_day": 36.8,
       "like_rate": 2.77,
       "traits": [],
-      "days": 29.1
+      "days": 29.4
     },
     {
       "id": "FxlJ4wc8hBE",
@@ -385,10 +385,10 @@
       "views": 1162,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 38.4,
+      "views_per_day": 38.0,
       "like_rate": 1.72,
       "traits": [],
-      "days": 30.3
+      "days": 30.6
     },
     {
       "id": "qP_lhWgu-iM",
@@ -398,10 +398,10 @@
       "views": 1278,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 40.8,
+      "views_per_day": 40.5,
       "like_rate": 1.49,
       "traits": [],
-      "days": 31.3
+      "days": 31.6
     },
     {
       "id": "zoHJDaCMYr8",
@@ -411,10 +411,10 @@
       "views": 1060,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 32.9,
+      "views_per_day": 32.6,
       "like_rate": 1.04,
       "traits": [],
-      "days": 32.2
+      "days": 32.5
     },
     {
       "id": "85KzECw7x-Q",
@@ -424,12 +424,12 @@
       "views": 1098,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 33.1,
+      "views_per_day": 32.8,
       "like_rate": 2.19,
       "traits": [
         "คำถาม"
       ],
-      "days": 33.2
+      "days": 33.5
     },
     {
       "id": "tdAXpagG3jc",
@@ -439,10 +439,10 @@
       "views": 1658,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 48.4,
+      "views_per_day": 48.1,
       "like_rate": 2.47,
       "traits": [],
-      "days": 34.2
+      "days": 34.5
     },
     {
       "id": "GFz7GZTNUOQ",
@@ -452,10 +452,10 @@
       "views": 1168,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 33.2,
+      "views_per_day": 32.9,
       "like_rate": 2.4,
       "traits": [],
-      "days": 35.2
+      "days": 35.5
     },
     {
       "id": "irr-Taje5Tc",
@@ -465,12 +465,12 @@
       "views": 1269,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 35.1,
+      "views_per_day": 34.9,
       "like_rate": 2.29,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 36.1
+      "days": 36.4
     },
     {
       "id": "q9E6dpSEcWc",
@@ -480,12 +480,12 @@
       "views": 1110,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 29.8,
+      "views_per_day": 29.5,
       "like_rate": 1.89,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 37.3
+      "days": 37.6
     },
     {
       "id": "IQNCAD5xqu0",
@@ -495,10 +495,10 @@
       "views": 1130,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 29.5,
+      "views_per_day": 29.3,
       "like_rate": 1.42,
       "traits": [],
-      "days": 38.3
+      "days": 38.6
     },
     {
       "id": "H7W11F5c-vY",
@@ -508,10 +508,10 @@
       "views": 1223,
       "likes": 42,
       "comments": 0,
-      "views_per_day": 31.1,
+      "views_per_day": 30.9,
       "like_rate": 3.43,
       "traits": [],
-      "days": 39.3
+      "days": 39.6
     },
     {
       "id": "AufCUCYbKPQ",
@@ -521,10 +521,10 @@
       "views": 1246,
       "likes": 40,
       "comments": 0,
-      "views_per_day": 30.9,
+      "views_per_day": 30.7,
       "like_rate": 3.21,
       "traits": [],
-      "days": 40.3
+      "days": 40.5
     },
     {
       "id": "A_C3WLlxQxU",
@@ -534,10 +534,10 @@
       "views": 1129,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 27.4,
+      "views_per_day": 27.2,
       "like_rate": 1.68,
       "traits": [],
-      "days": 41.3
+      "days": 41.5
     },
     {
       "id": "EvUykg8ag0s",
@@ -547,10 +547,10 @@
       "views": 1271,
       "likes": 27,
       "comments": 2,
-      "views_per_day": 30.1,
+      "views_per_day": 29.9,
       "like_rate": 2.12,
       "traits": [],
-      "days": 42.3
+      "days": 42.6
     },
     {
       "id": "HzeCFWNvL5M",
@@ -560,10 +560,10 @@
       "views": 1114,
       "likes": 17,
       "comments": 1,
-      "views_per_day": 25.8,
+      "views_per_day": 25.6,
       "like_rate": 1.53,
       "traits": [],
-      "days": 43.2
+      "days": 43.5
     },
     {
       "id": "zBQJAl2kuQ4",
@@ -573,23 +573,23 @@
       "views": 1165,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 26.3,
+      "views_per_day": 26.1,
       "like_rate": 1.46,
       "traits": [],
-      "days": 44.4
+      "days": 44.7
     },
     {
       "id": "BN5JwqqJ1Pw",
       "title": "ดินแดนที่แห้งแล้งที่สุดในโลก ไม่ได้อยู่ในทะเลทราย",
       "published": "2026-10-24T16:28:57Z",
       "privacy": "public",
-      "views": 1387,
+      "views": 1388,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 30.6,
+      "views_per_day": 30.4,
       "like_rate": 2.02,
       "traits": [],
-      "days": 45.4
+      "days": 45.6
     },
     {
       "id": "fpSQ-Reg9BM",
@@ -599,10 +599,10 @@
       "views": 1222,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 26.4,
+      "views_per_day": 26.2,
       "like_rate": 2.29,
       "traits": [],
-      "days": 46.3
+      "days": 46.6
     },
     {
       "id": "v89g4zmYRjU",
@@ -612,23 +612,23 @@
       "views": 1415,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 29.9,
+      "views_per_day": 29.7,
       "like_rate": 2.19,
       "traits": [],
-      "days": 47.3
+      "days": 47.6
     },
     {
       "id": "Evxe1dSEIpA",
       "title": "แม่น้ำอเมซอน สายน้ำที่ไม่มีสะพานข้ามเลยสักแห่งเดียว",
       "published": "2026-10-21T17:19:07Z",
       "privacy": "public",
-      "views": 2050,
+      "views": 2053,
       "likes": 38,
       "comments": 2,
-      "views_per_day": 42.4,
+      "views_per_day": 42.2,
       "like_rate": 1.85,
       "traits": [],
-      "days": 48.3
+      "days": 48.6
     },
     {
       "id": "YiNKS-SokOQ",
@@ -638,10 +638,10 @@
       "views": 1324,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 26.8,
+      "views_per_day": 26.7,
       "like_rate": 2.64,
       "traits": [],
-      "days": 49.3
+      "days": 49.6
     },
     {
       "id": "UbKKSxk3AXo",
@@ -651,10 +651,10 @@
       "views": 1468,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 29.2,
+      "views_per_day": 29.1,
       "like_rate": 1.84,
       "traits": [],
-      "days": 50.3
+      "days": 50.5
     },
     {
       "id": "Wf6aOOah7rU",
@@ -664,14 +664,14 @@
       "views": 1562,
       "likes": 34,
       "comments": 0,
-      "views_per_day": 30.4,
+      "views_per_day": 30.2,
       "like_rate": 2.18,
       "traits": [
         "ความลับ"
       ],
-      "days": 51.4
+      "days": 51.7
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-09T01:16:23+00:00"
+  "fetched_at": "2026-12-09T07:46:25+00:00"
 }
