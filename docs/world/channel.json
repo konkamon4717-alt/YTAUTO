@@ -3,7 +3,7 @@
     "title": "รอบรู้ 1นาที",
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 163,
-    "views": 71809,
+    "views": 73190,
     "videos": 58
   },
   "videos": [
@@ -12,67 +12,67 @@
       "title": "ต้นไม้ที่โดดเดี่ยวที่สุดในโลก แต่ถูกรถชนกลางทะเลทราย",
       "published": "2026-12-09T00:30:19Z",
       "privacy": "public",
-      "views": 1237,
+      "views": 1270,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 4084.4,
-      "like_rate": 2.1,
+      "views_per_day": 1151.4,
+      "like_rate": 2.05,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 0.3
+      "days": 1.1
     },
     {
       "id": "zTji5UPdcN4",
       "title": "แอ่งดัลลอล ดินแดนน้ำกรดสีเขียวที่ไร้สิ่งมีชีวิต",
       "published": "2026-12-08T02:17:49Z",
       "privacy": "public",
-      "views": 1180,
-      "likes": 23,
+      "views": 1274,
+      "likes": 26,
       "comments": 0,
-      "views_per_day": 960.8,
-      "like_rate": 1.95,
+      "views_per_day": 628.1,
+      "like_rate": 2.04,
       "traits": [],
-      "days": 1.2
+      "days": 2.0
     },
     {
       "id": "C5RXJZ-JSeA",
       "title": "ฉลามอยู่บนโลกก่อนต้นไม้และวงแหวนดาวเสาร์",
       "published": "2026-12-06T20:37:42Z",
       "privacy": "public",
-      "views": 950,
+      "views": 951,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 385.5,
+      "views_per_day": 291.3,
       "like_rate": 1.05,
       "traits": [],
-      "days": 2.5
+      "days": 3.3
     },
     {
       "id": "AgGvvsrsY1s",
       "title": "โอลดอยโยเลงไฮ ภูเขาไฟแห่งเดียวที่พ่นลาวาสีดำและกลายเป็นสีขาว",
       "published": "2026-12-05T20:23:59Z",
       "privacy": "public",
-      "views": 1179,
+      "views": 1185,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 339.4,
-      "like_rate": 2.21,
+      "views_per_day": 277.3,
+      "like_rate": 2.19,
       "traits": [],
-      "days": 3.5
+      "days": 4.3
     },
     {
       "id": "7lZHCZ8oL7E",
       "title": "ภูเขาไฟโอลิมปัสบนดาวอังคาร ยักษ์ใหญ่ที่สูงกว่าเอเวอเรสต์ 3 เท่า",
       "published": "2026-12-04T20:52:26Z",
       "privacy": "public",
-      "views": 1148,
+      "views": 1150,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 257.7,
+      "views_per_day": 218.9,
       "like_rate": 1.48,
       "traits": [],
-      "days": 4.5
+      "days": 5.3
     },
     {
       "id": "2x0LzBRz6I4",
@@ -82,10 +82,10 @@
       "views": 1052,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 185.1,
+      "views_per_day": 162.2,
       "like_rate": 1.43,
       "traits": [],
-      "days": 5.7
+      "days": 6.5
     },
     {
       "id": "1YCDTbwIoY4",
@@ -95,10 +95,10 @@
       "views": 1036,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 150.9,
+      "views_per_day": 135.1,
       "like_rate": 1.93,
       "traits": [],
-      "days": 6.9
+      "days": 7.7
     },
     {
       "id": "TP583e2GUj8",
@@ -108,10 +108,10 @@
       "views": 997,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 120.9,
+      "views_per_day": 110.2,
       "like_rate": 2.51,
       "traits": [],
-      "days": 8.2
+      "days": 9.0
     },
     {
       "id": "NOBvOzaRXWs",
@@ -121,10 +121,10 @@
       "views": 1316,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 139.2,
+      "views_per_day": 128.3,
       "like_rate": 2.74,
       "traits": [],
-      "days": 9.5
+      "days": 10.3
     },
     {
       "id": "KRZSHYKeYoc",
@@ -134,10 +134,10 @@
       "views": 1144,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 109.2,
+      "views_per_day": 101.4,
       "like_rate": 1.84,
       "traits": [],
-      "days": 10.5
+      "days": 11.3
     },
     {
       "id": "y8CNW_M0I2E",
@@ -147,10 +147,10 @@
       "views": 1220,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 106.6,
+      "views_per_day": 99.6,
       "like_rate": 2.21,
       "traits": [],
-      "days": 11.4
+      "days": 12.2
     },
     {
       "id": "6bR2DPCphM8",
@@ -160,10 +160,10 @@
       "views": 1170,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 94.2,
+      "views_per_day": 88.5,
       "like_rate": 2.48,
       "traits": [],
-      "days": 12.4
+      "days": 13.2
     },
     {
       "id": "I0a_8HYmrmU",
@@ -173,12 +173,12 @@
       "views": 1152,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 85.8,
+      "views_per_day": 81.0,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 13.4
+      "days": 14.2
     },
     {
       "id": "mM-u8caBg-w",
@@ -188,12 +188,12 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 65.9,
+      "views_per_day": 62.6,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
       ],
-      "days": 15.3
+      "days": 16.1
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -203,23 +203,23 @@
       "views": 28,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 1.8,
+      "views_per_day": 1.7,
       "like_rate": 3.57,
       "traits": [],
-      "days": 15.3
+      "days": 16.1
     },
     {
       "id": "-G2EPNav7uE",
       "title": "เกาะซูร์ตเซย์ แผ่นดินกำเนิดใหม่ที่ห้ามมนุษย์ย่างก้าว",
       "published": "2026-11-22T19:37:21Z",
       "privacy": "public",
-      "views": 1220,
+      "views": 1221,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 73.9,
+      "views_per_day": 70.6,
       "like_rate": 1.31,
       "traits": [],
-      "days": 16.5
+      "days": 17.3
     },
     {
       "id": "qiewdCW-igI",
@@ -229,10 +229,10 @@
       "views": 1182,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 67.5,
+      "views_per_day": 64.5,
       "like_rate": 2.03,
       "traits": [],
-      "days": 17.5
+      "days": 18.3
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -242,10 +242,10 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 69.9,
+      "views_per_day": 67.0,
       "like_rate": 1.7,
       "traits": [],
-      "days": 18.5
+      "days": 19.3
     },
     {
       "id": "1dD1Yk9aSQ8",
@@ -255,10 +255,10 @@
       "views": 1277,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 65.6,
+      "views_per_day": 63.0,
       "like_rate": 2.74,
       "traits": [],
-      "days": 19.5
+      "days": 20.3
     },
     {
       "id": "D9sSSWyd4lY",
@@ -268,10 +268,10 @@
       "views": 1511,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 73.8,
+      "views_per_day": 71.1,
       "like_rate": 1.85,
       "traits": [],
-      "days": 20.5
+      "days": 21.3
     },
     {
       "id": "UzNmZDluvYc",
@@ -281,10 +281,10 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 65.5,
+      "views_per_day": 63.1,
       "like_rate": 2.14,
       "traits": [],
-      "days": 21.4
+      "days": 22.2
     },
     {
       "id": "Df9-Za8p2B4",
@@ -294,10 +294,10 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 54.6,
+      "views_per_day": 52.7,
       "like_rate": 2.21,
       "traits": [],
-      "days": 22.4
+      "days": 23.2
     },
     {
       "id": "F9ESJd9cHdI",
@@ -307,10 +307,10 @@
       "views": 1333,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 56.6,
+      "views_per_day": 54.8,
       "like_rate": 1.95,
       "traits": [],
-      "days": 23.5
+      "days": 24.3
     },
     {
       "id": "iQhPpY7czOE",
@@ -320,10 +320,10 @@
       "views": 1550,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 63.1,
+      "views_per_day": 61.1,
       "like_rate": 2.06,
       "traits": [],
-      "days": 24.6
+      "days": 25.4
     },
     {
       "id": "OFKHaOL-rAs",
@@ -333,10 +333,23 @@
       "views": 1323,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 51.9,
+      "views_per_day": 50.3,
       "like_rate": 1.97,
       "traits": [],
-      "days": 25.5
+      "days": 26.3
+    },
+    {
+      "id": "ByIeNXbQJLQ",
+      "title": "ทะเลสาบการาชาย ยืนริมฝั่งชั่วโมงเดียวถึงตาย",
+      "published": "2026-12-10T02:58:36Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 0.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
     },
     {
       "id": "0HXAAEmnefU",
@@ -346,10 +359,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 43.1,
+      "views_per_day": 41.8,
       "like_rate": 2.37,
       "traits": [],
-      "days": 26.5
+      "days": 27.3
     },
     {
       "id": "QkVviqrS7iQ",
@@ -359,10 +372,10 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 41.9,
+      "views_per_day": 40.7,
       "like_rate": 2.18,
       "traits": [],
-      "days": 28.5
+      "days": 29.3
     },
     {
       "id": "ARCjYYRI9l4",
@@ -372,23 +385,23 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 36.8,
+      "views_per_day": 35.8,
       "like_rate": 2.77,
       "traits": [],
-      "days": 29.4
+      "days": 30.2
     },
     {
       "id": "FxlJ4wc8hBE",
       "title": "ทะเลสาบเกลืออูยูนิ กระจกธรรมชาติยักษ์ที่ใหญ่ที่สุดในโลก",
       "published": "2026-11-08T18:05:33Z",
       "privacy": "public",
-      "views": 1162,
+      "views": 1163,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 38.0,
+      "views_per_day": 37.1,
       "like_rate": 1.72,
       "traits": [],
-      "days": 30.6
+      "days": 31.4
     },
     {
       "id": "qP_lhWgu-iM",
@@ -398,10 +411,10 @@
       "views": 1278,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 40.5,
+      "views_per_day": 39.5,
       "like_rate": 1.49,
       "traits": [],
-      "days": 31.6
+      "days": 32.4
     },
     {
       "id": "zoHJDaCMYr8",
@@ -411,10 +424,10 @@
       "views": 1060,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 32.6,
+      "views_per_day": 31.8,
       "like_rate": 1.04,
       "traits": [],
-      "days": 32.5
+      "days": 33.3
     },
     {
       "id": "85KzECw7x-Q",
@@ -424,25 +437,25 @@
       "views": 1098,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 32.8,
+      "views_per_day": 32.0,
       "like_rate": 2.19,
       "traits": [
         "คำถาม"
       ],
-      "days": 33.5
+      "days": 34.3
     },
     {
       "id": "tdAXpagG3jc",
       "title": "วิทเทียร์ เมืองในอะแลสกาที่ประชากรเกือบทั้งหมดอาศัยในตึกเดียว",
       "published": "2026-11-04T19:55:02Z",
       "privacy": "public",
-      "views": 1658,
+      "views": 1659,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 48.1,
+      "views_per_day": 47.0,
       "like_rate": 2.47,
       "traits": [],
-      "days": 34.5
+      "days": 35.3
     },
     {
       "id": "GFz7GZTNUOQ",
@@ -452,10 +465,10 @@
       "views": 1168,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 32.9,
+      "views_per_day": 32.2,
       "like_rate": 2.4,
       "traits": [],
-      "days": 35.5
+      "days": 36.3
     },
     {
       "id": "irr-Taje5Tc",
@@ -465,12 +478,12 @@
       "views": 1269,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 34.9,
+      "views_per_day": 34.1,
       "like_rate": 2.29,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 36.4
+      "days": 37.2
     },
     {
       "id": "q9E6dpSEcWc",
@@ -480,12 +493,12 @@
       "views": 1110,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 29.5,
+      "views_per_day": 28.9,
       "like_rate": 1.89,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 37.6
+      "days": 38.4
     },
     {
       "id": "IQNCAD5xqu0",
@@ -495,10 +508,10 @@
       "views": 1130,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 29.3,
+      "views_per_day": 28.7,
       "like_rate": 1.42,
       "traits": [],
-      "days": 38.6
+      "days": 39.4
     },
     {
       "id": "H7W11F5c-vY",
@@ -508,10 +521,10 @@
       "views": 1223,
       "likes": 42,
       "comments": 0,
-      "views_per_day": 30.9,
+      "views_per_day": 30.3,
       "like_rate": 3.43,
       "traits": [],
-      "days": 39.6
+      "days": 40.4
     },
     {
       "id": "AufCUCYbKPQ",
@@ -521,10 +534,10 @@
       "views": 1246,
       "likes": 40,
       "comments": 0,
-      "views_per_day": 30.7,
+      "views_per_day": 30.1,
       "like_rate": 3.21,
       "traits": [],
-      "days": 40.5
+      "days": 41.3
     },
     {
       "id": "A_C3WLlxQxU",
@@ -534,10 +547,10 @@
       "views": 1129,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 27.2,
+      "views_per_day": 26.7,
       "like_rate": 1.68,
       "traits": [],
-      "days": 41.5
+      "days": 42.3
     },
     {
       "id": "EvUykg8ag0s",
@@ -547,10 +560,10 @@
       "views": 1271,
       "likes": 27,
       "comments": 2,
-      "views_per_day": 29.9,
+      "views_per_day": 29.3,
       "like_rate": 2.12,
       "traits": [],
-      "days": 42.6
+      "days": 43.4
     },
     {
       "id": "HzeCFWNvL5M",
@@ -560,10 +573,10 @@
       "views": 1114,
       "likes": 17,
       "comments": 1,
-      "views_per_day": 25.6,
+      "views_per_day": 25.2,
       "like_rate": 1.53,
       "traits": [],
-      "days": 43.5
+      "days": 44.3
     },
     {
       "id": "zBQJAl2kuQ4",
@@ -573,10 +586,10 @@
       "views": 1165,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 26.1,
+      "views_per_day": 25.6,
       "like_rate": 1.46,
       "traits": [],
-      "days": 44.7
+      "days": 45.5
     },
     {
       "id": "BN5JwqqJ1Pw",
@@ -586,10 +599,10 @@
       "views": 1388,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 30.4,
+      "views_per_day": 29.9,
       "like_rate": 2.02,
       "traits": [],
-      "days": 45.6
+      "days": 46.4
     },
     {
       "id": "fpSQ-Reg9BM",
@@ -599,10 +612,10 @@
       "views": 1222,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 26.2,
+      "views_per_day": 25.8,
       "like_rate": 2.29,
       "traits": [],
-      "days": 46.6
+      "days": 47.4
     },
     {
       "id": "v89g4zmYRjU",
@@ -612,23 +625,23 @@
       "views": 1415,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 29.7,
+      "views_per_day": 29.2,
       "like_rate": 2.19,
       "traits": [],
-      "days": 47.6
+      "days": 48.4
     },
     {
       "id": "Evxe1dSEIpA",
       "title": "แม่น้ำอเมซอน สายน้ำที่ไม่มีสะพานข้ามเลยสักแห่งเดียว",
       "published": "2026-10-21T17:19:07Z",
       "privacy": "public",
-      "views": 2053,
+      "views": 2054,
       "likes": 38,
       "comments": 2,
-      "views_per_day": 42.2,
+      "views_per_day": 41.6,
       "like_rate": 1.85,
       "traits": [],
-      "days": 48.6
+      "days": 49.4
     },
     {
       "id": "YiNKS-SokOQ",
@@ -638,40 +651,25 @@
       "views": 1324,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 26.7,
+      "views_per_day": 26.3,
       "like_rate": 2.64,
       "traits": [],
-      "days": 49.6
+      "days": 50.4
     },
     {
       "id": "UbKKSxk3AXo",
       "title": "ปลาทะเลลึกที่รูปร่างบิดเบี้ยวเพราะแรงกดทับของมหาสมุทร",
       "published": "2026-10-19T19:07:48Z",
       "privacy": "public",
-      "views": 1468,
+      "views": 1469,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 29.1,
+      "views_per_day": 28.6,
       "like_rate": 1.84,
       "traits": [],
-      "days": 50.5
-    },
-    {
-      "id": "Wf6aOOah7rU",
-      "title": "เมืองใต้ดินลึกแปดสิบเมตร ที่เคยซ่อนคนได้ถึงสองหมื่นคน",
-      "published": "2026-10-18T15:55:30Z",
-      "privacy": "public",
-      "views": 1562,
-      "likes": 34,
-      "comments": 0,
-      "views_per_day": 30.2,
-      "like_rate": 2.18,
-      "traits": [
-        "ความลับ"
-      ],
-      "days": 51.7
+      "days": 51.3
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-09T07:46:25+00:00"
+  "fetched_at": "2026-12-10T02:58:42+00:00"
 }
