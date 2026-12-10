@@ -15,13 +15,13 @@
       "views": 1175,
       "likes": 35,
       "comments": 1,
-      "views_per_day": 24.3,
+      "views_per_day": 24.2,
       "like_rate": 2.98,
       "traits": [
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 48.4
+      "days": 48.5
     },
     {
       "id": "Ft_htyx4omA",
@@ -84,7 +84,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 52.5
+      "days": 52.6
     },
     {
       "id": "o54REzRRy8Y",
@@ -175,7 +175,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 58.8
+      "days": 58.9
     },
     {
       "id": "SsMdCbnHpvM",
@@ -254,7 +254,7 @@
         "คำถาม",
         "ความถี่"
       ],
-      "days": 80.1
+      "days": 80.2
     },
     {
       "id": "klm0ozmRhsE",
@@ -320,5 +320,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-10T04:28:39+00:00"
+  "fetched_at": "2026-12-10T05:30:29+00:00"
 }
