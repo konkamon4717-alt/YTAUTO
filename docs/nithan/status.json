@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-13T05:22:45+00:00",
+  "updated_at": "2026-12-13T05:51:17+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%2025-year-old%20Asian%20optician%20with%\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%2025-year-old%20Asian%20optician%\n  flux.1-schnell: 402 Client Error: Payment Required f",
+      "seconds": 127,
+      "at": "2026-12-13T05:51:17+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%20cozy%20Thai%20grocery%20store%20at%20n\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%20cozy%20Thai%20grocery%20store%2\n  flux.1-schnell: 402 Client Error: Payment Required f",
@@ -174,12 +180,6 @@
       "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%20elderly%20woman%20pointing%20at%20white%20garden%20pebbles%2C\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%20elderly%20woman%20pointing%20at%20white%20garden%20peb\n  flux.1-schnell: 402 Client Error: Payment Required f",
       "seconds": 525,
       "at": "2026-12-03T15:05:47+00:00"
-    },
-    {
-      "ok": false,
-      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 503 Server Error: Service Unavailable for url: https://gen.pollinations.ai/image/A%20blind%20elderly%20man%20sitting%20on%20a%20park%20bench%20w\n  gpt-image-2: 503 Server Error: Service Unavailable for url: https://gen.pollinations.ai/image/A%20blind%20elderly%20man%20sitting%20on%20a%20park%20be\n  flux.1-schnell: 503 Server Error: Service Unavailabl",
-      "seconds": 497,
-      "at": "2026-12-02T12:59:32+00:00"
     }
   ]
 }
