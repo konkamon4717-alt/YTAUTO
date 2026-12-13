@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T05:49:51+00:00",
+  "updated_at": "2026-12-13T04:21:59+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "ทะเลสาบไนออส ภัยเงียบไร้กลิ่นที่คร่าชีวิตทั้งหุบเขา",
+      "premise": "เรื่องราวของทะเลสาบไนออสในประเทศแคเมอรูน ทะเลสาบปล่องภูเขาไฟที่กักเก็บก๊าซคาร์บอนไดออกไซด์มหาศาลไว้ใต้ผืนน้ำ จนเกิดการปะทุของก๊าซไร้กลิ่นที่แผ่คลุมหุบเขาและพรากชีวิตผู้คนในชั่วข้ามคืน",
+      "subject_query": "Lake Nyos Cameroon",
+      "video_id": "-5d-1dG9j0Q",
+      "seconds": 226,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-13T04:21:59+00:00"
+    },
     {
       "ok": true,
       "title": "ทะเลสาบรูพคุนด์ สุสานโครงกระดูกใต้น้ำแข็งหิมาลัย",
@@ -387,12 +402,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-12T20:01:02+00:00"
-    },
-    {
-      "ok": false,
-      "error": "ResumableUploadError: <HttpError 409 when requesting None returned \"Requested entity already exists\". Details: \"[{'message': 'Requested entity already exists', 'domain': 'global', 'reason': 'alreadyExists'}]\">",
-      "seconds": 641,
-      "at": "2026-11-11T19:47:23+00:00"
     }
   ]
 }
