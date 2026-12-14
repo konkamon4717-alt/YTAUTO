@@ -3,7 +3,7 @@
     "title": "รอบรู้ 1นาที",
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 168,
-    "views": 75464,
+    "views": 76508,
     "videos": 62
   },
   "videos": [
@@ -12,39 +12,39 @@
       "title": "ทะเลสาบไนออส ภัยเงียบไร้กลิ่นที่คร่าชีวิตทั้งหุบเขา",
       "published": "2026-12-13T04:22:14Z",
       "privacy": "public",
-      "views": 948,
+      "views": 986,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 3792.0,
-      "like_rate": 1.9,
+      "views_per_day": 1010.2,
+      "like_rate": 1.83,
       "traits": [],
-      "days": 0.2
+      "days": 1.0
     },
     {
       "id": "Oq5twR2AmJc",
       "title": "ทะเลสาบรูพคุนด์ สุสานโครงกระดูกใต้น้ำแข็งหิมาลัย",
       "published": "2026-12-12T05:50:07Z",
       "privacy": "public",
-      "views": 1166,
-      "likes": 12,
+      "views": 1196,
+      "likes": 13,
       "comments": 1,
-      "views_per_day": 989.9,
-      "like_rate": 1.03,
+      "views_per_day": 624.5,
+      "like_rate": 1.09,
       "traits": [],
-      "days": 1.2
+      "days": 1.9
     },
     {
       "id": "pd_Ah4WcpoQ",
       "title": "ถ้ำเซินด่อง ถ้ำยักษ์ที่มีป่าและก้อนเมฆอยู่ใต้ดิน",
       "published": "2026-12-11T05:51:52Z",
       "privacy": "public",
-      "views": 1033,
+      "views": 1032,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 474.6,
+      "views_per_day": 354.2,
       "like_rate": 0.87,
       "traits": [],
-      "days": 2.2
+      "days": 2.9
     },
     {
       "id": "ByIeNXbQJLQ",
@@ -54,25 +54,25 @@
       "views": 7,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 2.1,
+      "views_per_day": 1.7,
       "like_rate": 14.29,
       "traits": [],
-      "days": 3.3
+      "days": 4.0
     },
     {
       "id": "dXl3nunmbCQ",
       "title": "ต้นไม้ที่โดดเดี่ยวที่สุดในโลก แต่ถูกรถชนกลางทะเลทราย",
       "published": "2026-12-09T00:30:19Z",
       "privacy": "public",
-      "views": 1290,
+      "views": 1292,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 293.2,
-      "like_rate": 2.02,
+      "views_per_day": 251.5,
+      "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 4.4
+      "days": 5.1
     },
     {
       "id": "zTji5UPdcN4",
@@ -82,10 +82,10 @@
       "views": 1280,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 240.4,
+      "views_per_day": 211.1,
       "like_rate": 2.03,
       "traits": [],
-      "days": 5.3
+      "days": 6.1
     },
     {
       "id": "C5RXJZ-JSeA",
@@ -95,10 +95,10 @@
       "views": 953,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 145.2,
+      "views_per_day": 130.6,
       "like_rate": 1.05,
       "traits": [],
-      "days": 6.6
+      "days": 7.3
     },
     {
       "id": "AgGvvsrsY1s",
@@ -108,10 +108,10 @@
       "views": 1191,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 157.3,
+      "views_per_day": 143.4,
       "like_rate": 2.18,
       "traits": [],
-      "days": 7.6
+      "days": 8.3
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -121,10 +121,10 @@
       "views": 1152,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 134.7,
+      "views_per_day": 124.0,
       "like_rate": 1.48,
       "traits": [],
-      "days": 8.6
+      "days": 9.3
     },
     {
       "id": "2x0LzBRz6I4",
@@ -134,10 +134,10 @@
       "views": 1052,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 107.6,
+      "views_per_day": 100.0,
       "like_rate": 1.43,
       "traits": [],
-      "days": 9.8
+      "days": 10.5
     },
     {
       "id": "1YCDTbwIoY4",
@@ -147,10 +147,10 @@
       "views": 1036,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 94.5,
+      "views_per_day": 88.5,
       "like_rate": 1.93,
       "traits": [],
-      "days": 11.0
+      "days": 11.7
     },
     {
       "id": "TP583e2GUj8",
@@ -160,10 +160,10 @@
       "views": 997,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 80.8,
+      "views_per_day": 76.2,
       "like_rate": 2.51,
       "traits": [],
-      "days": 12.3
+      "days": 13.1
     },
     {
       "id": "NOBvOzaRXWs",
@@ -173,10 +173,10 @@
       "views": 1316,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 97.1,
+      "views_per_day": 92.1,
       "like_rate": 2.74,
       "traits": [],
-      "days": 13.6
+      "days": 14.3
     },
     {
       "id": "KRZSHYKeYoc",
@@ -186,10 +186,10 @@
       "views": 1144,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 78.5,
+      "views_per_day": 74.7,
       "like_rate": 1.84,
       "traits": [],
-      "days": 14.6
+      "days": 15.3
     },
     {
       "id": "y8CNW_M0I2E",
@@ -199,10 +199,10 @@
       "views": 1220,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 78.5,
+      "views_per_day": 75.0,
       "like_rate": 2.21,
       "traits": [],
-      "days": 15.5
+      "days": 16.3
     },
     {
       "id": "6bR2DPCphM8",
@@ -212,10 +212,10 @@
       "views": 1170,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 70.8,
+      "views_per_day": 67.8,
       "like_rate": 2.48,
       "traits": [],
-      "days": 16.5
+      "days": 17.3
     },
     {
       "id": "I0a_8HYmrmU",
@@ -225,12 +225,12 @@
       "views": 1153,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 65.8,
+      "views_per_day": 63.2,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 17.5
+      "days": 18.3
     },
     {
       "id": "mM-u8caBg-w",
@@ -240,12 +240,12 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 52.0,
+      "views_per_day": 50.0,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
       ],
-      "days": 19.4
+      "days": 20.1
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -258,7 +258,7 @@
       "views_per_day": 1.4,
       "like_rate": 3.57,
       "traits": [],
-      "days": 19.4
+      "days": 20.2
     },
     {
       "id": "-G2EPNav7uE",
@@ -268,10 +268,10 @@
       "views": 1221,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 59.3,
+      "views_per_day": 57.2,
       "like_rate": 1.31,
       "traits": [],
-      "days": 20.6
+      "days": 21.3
     },
     {
       "id": "qiewdCW-igI",
@@ -281,10 +281,10 @@
       "views": 1182,
       "likes": 24,
       "comments": 3,
-      "views_per_day": 54.7,
+      "views_per_day": 52.9,
       "like_rate": 2.03,
       "traits": [],
-      "days": 21.6
+      "days": 22.4
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -294,10 +294,10 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 57.2,
+      "views_per_day": 55.4,
       "like_rate": 1.7,
       "traits": [],
-      "days": 22.6
+      "days": 23.3
     },
     {
       "id": "1dD1Yk9aSQ8",
@@ -307,10 +307,10 @@
       "views": 1280,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 54.3,
+      "views_per_day": 52.7,
       "like_rate": 2.73,
       "traits": [],
-      "days": 23.6
+      "days": 24.3
     },
     {
       "id": "D9sSSWyd4lY",
@@ -320,10 +320,10 @@
       "views": 1511,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 61.5,
+      "views_per_day": 59.7,
       "like_rate": 1.85,
       "traits": [],
-      "days": 24.6
+      "days": 25.3
     },
     {
       "id": "UzNmZDluvYc",
@@ -333,10 +333,23 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 55.0,
+      "views_per_day": 53.4,
       "like_rate": 2.14,
       "traits": [],
-      "days": 25.5
+      "days": 26.3
+    },
+    {
+      "id": "Yb3fpRlVOkQ",
+      "title": "เลนโซอิส มารันเยนเซส ทะเลทรายที่มีฝูงปลาแหวกว่าย",
+      "published": "2026-12-14T03:47:37Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 0.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
     },
     {
       "id": "Df9-Za8p2B4",
@@ -346,10 +359,10 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 46.2,
+      "views_per_day": 44.9,
       "like_rate": 2.21,
       "traits": [],
-      "days": 26.5
+      "days": 27.2
     },
     {
       "id": "F9ESJd9cHdI",
@@ -359,10 +372,10 @@
       "views": 1334,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 48.3,
+      "views_per_day": 47.0,
       "like_rate": 1.95,
       "traits": [],
-      "days": 27.6
+      "days": 28.4
     },
     {
       "id": "iQhPpY7czOE",
@@ -372,10 +385,10 @@
       "views": 1551,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 54.1,
+      "views_per_day": 52.8,
       "like_rate": 2.06,
       "traits": [],
-      "days": 28.7
+      "days": 29.4
     },
     {
       "id": "OFKHaOL-rAs",
@@ -385,10 +398,10 @@
       "views": 1323,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 44.7,
+      "views_per_day": 43.6,
       "like_rate": 1.97,
       "traits": [],
-      "days": 29.6
+      "days": 30.3
     },
     {
       "id": "0HXAAEmnefU",
@@ -398,10 +411,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 37.3,
+      "views_per_day": 36.4,
       "like_rate": 2.37,
       "traits": [],
-      "days": 30.6
+      "days": 31.3
     },
     {
       "id": "QkVviqrS7iQ",
@@ -411,10 +424,10 @@
       "views": 1193,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 36.6,
+      "views_per_day": 35.8,
       "like_rate": 2.18,
       "traits": [],
-      "days": 32.6
+      "days": 33.3
     },
     {
       "id": "ARCjYYRI9l4",
@@ -424,10 +437,10 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 32.3,
+      "views_per_day": 31.6,
       "like_rate": 2.77,
       "traits": [],
-      "days": 33.5
+      "days": 34.2
     },
     {
       "id": "FxlJ4wc8hBE",
@@ -437,10 +450,10 @@
       "views": 1165,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 33.6,
+      "views_per_day": 32.9,
       "like_rate": 1.72,
       "traits": [],
-      "days": 34.7
+      "days": 35.4
     },
     {
       "id": "qP_lhWgu-iM",
@@ -450,10 +463,10 @@
       "views": 1278,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 35.8,
+      "views_per_day": 35.1,
       "like_rate": 1.49,
       "traits": [],
-      "days": 35.7
+      "days": 36.4
     },
     {
       "id": "zoHJDaCMYr8",
@@ -463,25 +476,25 @@
       "views": 1063,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 29.0,
+      "views_per_day": 28.5,
       "like_rate": 1.03,
       "traits": [],
-      "days": 36.6
+      "days": 37.3
     },
     {
       "id": "85KzECw7x-Q",
       "title": "ทะเลสาบฮิลลิเออร์ ทะเลสาบสีชมพูสดที่ตักใส่อะไรก็ยังเป็นสีชมพู",
       "published": "2026-11-05T20:04:55Z",
       "privacy": "public",
-      "views": 1099,
+      "views": 1100,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 29.2,
+      "views_per_day": 28.7,
       "like_rate": 2.18,
       "traits": [
         "คำถาม"
       ],
-      "days": 37.6
+      "days": 38.3
     },
     {
       "id": "tdAXpagG3jc",
@@ -491,10 +504,10 @@
       "views": 1663,
       "likes": 41,
       "comments": 0,
-      "views_per_day": 43.1,
+      "views_per_day": 42.3,
       "like_rate": 2.47,
       "traits": [],
-      "days": 38.6
+      "days": 39.3
     },
     {
       "id": "GFz7GZTNUOQ",
@@ -504,10 +517,10 @@
       "views": 1168,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 29.5,
+      "views_per_day": 29.0,
       "like_rate": 2.4,
       "traits": [],
-      "days": 39.6
+      "days": 40.3
     },
     {
       "id": "irr-Taje5Tc",
@@ -517,12 +530,12 @@
       "views": 1269,
       "likes": 29,
       "comments": 0,
-      "views_per_day": 31.3,
+      "views_per_day": 30.8,
       "like_rate": 2.29,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 40.5
+      "days": 41.2
     },
     {
       "id": "q9E6dpSEcWc",
@@ -532,12 +545,12 @@
       "views": 1110,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 26.6,
+      "views_per_day": 26.2,
       "like_rate": 1.89,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 41.7
+      "days": 42.4
     },
     {
       "id": "IQNCAD5xqu0",
@@ -547,10 +560,10 @@
       "views": 1130,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 26.5,
+      "views_per_day": 26.0,
       "like_rate": 1.42,
       "traits": [],
-      "days": 42.7
+      "days": 43.4
     },
     {
       "id": "H7W11F5c-vY",
@@ -560,10 +573,10 @@
       "views": 1223,
       "likes": 42,
       "comments": 0,
-      "views_per_day": 28.0,
+      "views_per_day": 27.5,
       "like_rate": 3.43,
       "traits": [],
-      "days": 43.7
+      "days": 44.4
     },
     {
       "id": "AufCUCYbKPQ",
@@ -573,10 +586,10 @@
       "views": 1246,
       "likes": 40,
       "comments": 0,
-      "views_per_day": 27.9,
+      "views_per_day": 27.5,
       "like_rate": 3.21,
       "traits": [],
-      "days": 44.6
+      "days": 45.4
     },
     {
       "id": "A_C3WLlxQxU",
@@ -586,10 +599,10 @@
       "views": 1130,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 24.8,
+      "views_per_day": 24.4,
       "like_rate": 1.68,
       "traits": [],
-      "days": 45.6
+      "days": 46.4
     },
     {
       "id": "EvUykg8ag0s",
@@ -599,10 +612,10 @@
       "views": 1271,
       "likes": 27,
       "comments": 2,
-      "views_per_day": 27.2,
+      "views_per_day": 26.8,
       "like_rate": 2.12,
       "traits": [],
-      "days": 46.7
+      "days": 47.4
     },
     {
       "id": "HzeCFWNvL5M",
@@ -612,10 +625,10 @@
       "views": 1114,
       "likes": 16,
       "comments": 1,
-      "views_per_day": 23.4,
+      "views_per_day": 23.1,
       "like_rate": 1.44,
       "traits": [],
-      "days": 47.6
+      "days": 48.3
     },
     {
       "id": "zBQJAl2kuQ4",
@@ -625,10 +638,10 @@
       "views": 1165,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 23.9,
+      "views_per_day": 23.5,
       "like_rate": 1.46,
       "traits": [],
-      "days": 48.7
+      "days": 49.5
     },
     {
       "id": "BN5JwqqJ1Pw",
@@ -638,10 +651,10 @@
       "views": 1391,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 28.0,
+      "views_per_day": 27.6,
       "like_rate": 2.01,
       "traits": [],
-      "days": 49.7
+      "days": 50.5
     },
     {
       "id": "fpSQ-Reg9BM",
@@ -651,25 +664,12 @@
       "views": 1222,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 24.1,
+      "views_per_day": 23.8,
       "like_rate": 2.29,
       "traits": [],
-      "days": 50.7
-    },
-    {
-      "id": "v89g4zmYRjU",
-      "title": "ป่าที่ทั้งผืนคือต้นไม้เพียงต้นเดียว",
-      "published": "2026-10-22T17:51:11Z",
-      "privacy": "public",
-      "views": 1416,
-      "likes": 31,
-      "comments": 0,
-      "views_per_day": 27.4,
-      "like_rate": 2.19,
-      "traits": [],
-      "days": 51.7
+      "days": 51.4
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-13T10:06:13+00:00"
+  "fetched_at": "2026-12-14T03:47:42+00:00"
 }
