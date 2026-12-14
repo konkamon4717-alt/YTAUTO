@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-13T05:51:17+00:00",
+  "updated_at": "2026-12-14T03:44:12+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/A%20humble%20old%20Asian%20man%20in%20an%20optical%20shop%2C%20poi\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/A%20humble%20old%20Asian%20man%20in%20an%20optical%20shop%2\n  flux.1-schnell: 402 Client Error: Payment Required f",
+      "seconds": 252,
+      "at": "2026-12-14T03:44:12+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%2025-year-old%20Asian%20optician%20with%\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/Cinematic%20shot%20of%20a%2025-year-old%20Asian%20optician%\n  flux.1-schnell: 402 Client Error: Payment Required f",
@@ -174,12 +180,6 @@
       "error": "RuntimeError: เขียนบทไม่สำเร็จทุกตัว:\n  gemini: RuntimeError: ทุกรุ่นของ Gemini ใช้ไม่ได้: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experien | gemini-3.6\n  pollinations: RuntimeError: ทุกโมเดลของ Pollinations ใช้ไม่ได้: opus-5-max: HTTP 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"communi | GPT-5.5-xHigh: HTTP",
       "seconds": 254,
       "at": "2026-12-03T16:05:58+00:00"
-    },
-    {
-      "ok": false,
-      "error": "RuntimeError: สร้างภาพไม่สำเร็จทุกรุ่น:\n  flux: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%20elderly%20woman%20pointing%20at%20white%20garden%20pebbles%2C\n  gpt-image-2: 402 Client Error: Payment Required for url: https://gen.pollinations.ai/image/An%20elderly%20woman%20pointing%20at%20white%20garden%20peb\n  flux.1-schnell: 402 Client Error: Payment Required f",
-      "seconds": 525,
-      "at": "2026-12-03T15:05:47+00:00"
     }
   ]
 }
