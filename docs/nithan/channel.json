@@ -21,7 +21,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 54.5
+      "days": 54.6
     },
     {
       "id": "Ft_htyx4omA",
@@ -131,7 +131,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 61.7
+      "days": 61.8
     },
     {
       "id": "-3eSGZBXNu8",
@@ -232,7 +232,7 @@
       "views": 1608,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 23.0,
+      "views_per_day": 22.9,
       "like_rate": 1.74,
       "traits": [
         "ความถี่",
@@ -320,5 +320,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-16T06:48:12+00:00"
+  "fetched_at": "2026-12-16T07:24:31+00:00"
 }
