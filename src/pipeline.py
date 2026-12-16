@@ -181,19 +181,26 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
             from .steps import stock
             hit = stock.fetch(scene["image_prompt"], image_path, cfg, used_urls,
                               context=context, approved=approved,
-                              subject=story.get("subject_query", ""), reuse=not use_video)
+                              subject=story.get("subject_query", ""), reuse=False)
             if hit is None:
                 # ไม่มีภาพใหม่ของสถานที่นี้แล้ว ลองวิดีโอทั่วไปที่เป็นฉากแบบเดียวกันก่อนใช้ภาพซ้ำ
                 clip_path = work / f"clip_{index:02d}.mp4"
-                hit = stockvideo.fetch(scene["image_prompt"], scene_durations[index], clip_path,
-                                       image_path, cfg, used_urls, context=context, lenient=True)
+                hit = (stockvideo.fetch(scene["image_prompt"], scene_durations[index], clip_path,
+                                        image_path, cfg, used_urls, context=context, lenient=True)
+                       if use_video else None)
                 if hit:
                     credits.append(hit)
                     ready[index] = clip_path
                     stills.append(image_path)
                     print(f"      ฉาก {index + 1}/{len(scenes)} (วิดีโอประกอบ)")
                     continue
-                hit = stock.fallback(scene["image_prompt"], image_path, cfg, approved)
+                # ภาพประกอบทั่วไปจากคลังภาพ ใช้ได้แม้ไม่มีคีย์วิดีโอ คลังภาพมีฉากทั่วไปเยอะมาก
+                hit = stock.fetch(scene["image_prompt"], image_path, cfg, used_urls,
+                                  context=context, approved=approved, reuse=False, lenient=True)
+                if hit is None:
+                    hit = stock.fallback(scene["image_prompt"], image_path, cfg, approved)
+                else:
+                    print(f"      ฉาก {index + 1}: ใช้ภาพประกอบทั่วไป")
             credits.append(hit)
             weak += 1 if (hit.get("reused") or hit.get("via") == "card") else 0
             if hit.get("via") == "card" and index == 0:

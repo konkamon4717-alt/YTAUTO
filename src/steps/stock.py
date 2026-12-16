@@ -348,7 +348,7 @@ def _variants(query: str) -> list[str]:
 
 def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
           context: str = "", approved: list[dict] | None = None, subject: str = "",
-          reuse: bool = True) -> dict | None:
+          reuse: bool = True, lenient: bool = False) -> dict | None:
     """หาภาพของฉากหนึ่ง คืนข้อมูลเครดิตที่ต้องเอาไปใส่คำอธิบายคลิป
 
     used เก็บ url ที่ใช้ไปแล้วในคลิปนี้ กันไม่ให้ได้ภาพเดียวกันสองฉาก
@@ -389,6 +389,10 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
     first_unchecked = None   # ใช้เฉพาะเมื่อไม่มีภาพไหนผ่านเลยในฉากแรกของคลิป
 
     terms = _variants(query)
+    if lenient:
+        # ภาพประกอบทั่วไป ตัดชื่อเฉพาะทิ้ง ค้นแค่ฉากแบบเดียวกัน
+        from .stockvideo import _generic_terms
+        terms, subject = _generic_terms(query), ""
     if subject and subject.lower() not in [t.lower() for t in terms]:
         terms.insert(1, subject)
     vision_answered = False   # AI ตอบได้อย่างน้อยหนึ่งครั้ง แปลว่าภาพที่ไม่ผ่านคือภาพที่ถูกปฏิเสธจริง
@@ -426,11 +430,11 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
 
         try:
             try:
-                pick = _vision_pick(fresh, term, context, cfg)
+                pick = _vision_pick(fresh, term, context, cfg, lenient=lenient)
             except RuntimeError:
                 # ส่วนใหญ่คือโควตาต่อนาทีเต็ม รอสักพักแล้วลองอีกครั้งก่อนยอมแพ้
                 time.sleep(30)
-                pick = _vision_pick(fresh, term, context, cfg)
+                pick = _vision_pick(fresh, term, context, cfg, lenient=lenient)
         except RuntimeError as exc:
             if vision_answered:
                 # AI เคยตอบในฉากนี้แล้ว ภาพที่เหลือคือภาพที่ยังไม่ผ่าน ไม่หยิบมาใช้มั่ว ๆ
@@ -483,7 +487,8 @@ def fallback(query: str, out_path, cfg: dict, approved: list[dict],
             return False
 
     # ไม่เจอภาพที่ตรงเรื่องเลย ใช้ภาพที่รับรองแล้วจากฉากก่อนซ้ำ ดีกว่าใส่ภาพผิด
-    for hit in reversed(approved):
+    # ช่องที่ห้ามภาพซ้ำข้ามขั้นนี้ไปเลย ให้คนเรียกตัดสินใจเปลี่ยนเรื่องเอง
+    for hit in reversed(approved if cfg["images"].get("allow_reuse", True) else []):
         if _grab(hit):
             print("      ฉากนี้หาภาพที่ตรงไม่เจอ ใช้ภาพของฉากก่อนซ้ำ")
             return {**hit, "reused": True}
