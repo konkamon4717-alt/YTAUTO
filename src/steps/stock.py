@@ -236,6 +236,28 @@ Photo titles:
 If none of them clearly fits, answer best = -1. A wrong photo is worse than no photo.
 Give a short reason in English."""
 
+# ใช้กับวิดีโอทั่วไปที่มาแทนภาพซ้ำ ไม่ต้องเป็นสถานที่นั้นเป๊ะ แต่ต้องเป็นฉากแบบเดียวกันและไม่ขัดกับเรื่อง
+LENIENT_PROMPT = """You are the video editor of a factual YouTube Shorts channel.
+
+STORY: {context}
+This scene needs general background footage about: {query}
+
+Below are {n} candidate clips (one frame each), numbered 0 to {last}.
+Pick ONE clip that fits this scene as general B-roll: the same kind of landscape, nature, object or activity
+(for a frozen mountain lake: any frozen lake or ice bubbles; for a desert: sand dunes).
+
+Clip titles:
+{titles}
+
+Reject a clip if it:
+- has a title naming a specific place (a lake, park, city, country or landmark such as "Moraine Lake",
+  "Banff", "Canada") that is not the story's place. Check the titles carefully; this rule is strict
+- shows a clearly different environment than the story (snowy mountains for a flat steppe, tropical for arctic)
+- contradicts the story (story says NOT X, clip shows X), or shows the wrong kind of scene (a city for a wild lake)
+- is mostly people posing, text, a logo, an animation or a cartoon
+
+If none fits, answer best = -1. Give a short reason in English."""
+
 VISION_SCHEMA = {
     "type": "object",
     "properties": {"best": {"type": "integer"}, "reason": {"type": "string"}},
@@ -243,7 +265,8 @@ VISION_SCHEMA = {
 }
 
 
-def _vision_pick(cands: list[dict], query: str, context: str, cfg: dict) -> int:
+def _vision_pick(cands: list[dict], query: str, context: str, cfg: dict,
+                 lenient: bool = False) -> int:
     """ส่งภาพตัวเลือกให้ Gemini ดู แล้วคืนลำดับภาพที่ตรงเรื่องที่สุด หรือ -1 ถ้าไม่มี
 
     การค้นด้วยคำอย่างเดียวคืนภาพที่ "คำตรง" แต่ "ภาพผิด" บ่อยมาก
@@ -273,7 +296,7 @@ def _vision_pick(cands: list[dict], query: str, context: str, cfg: dict) -> int:
         return -1
 
     titles = "\n".join(f"{i}: {c['title'][:90]}" for i, c in enumerate(kept))
-    prompt = VISION_PROMPT.format(context=context or query, query=query, titles=titles,
+    prompt = (LENIENT_PROMPT if lenient else VISION_PROMPT).format(context=context or query, query=query, titles=titles,
                                   n=len(kept), last=len(kept) - 1)
     body = {"contents": [{"parts": [{"text": prompt}, *parts]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
@@ -324,7 +347,8 @@ def _variants(query: str) -> list[str]:
 
 
 def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
-          context: str = "", approved: list[dict] | None = None, subject: str = "") -> dict:
+          context: str = "", approved: list[dict] | None = None, subject: str = "",
+          reuse: bool = True) -> dict | None:
     """หาภาพของฉากหนึ่ง คืนข้อมูลเครดิตที่ต้องเอาไปใส่คำอธิบายคลิป
 
     used เก็บ url ที่ใช้ไปแล้วในคลิปนี้ กันไม่ให้ได้ภาพเดียวกันสองฉาก
@@ -431,11 +455,38 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
             return hit
         problems.append(f"'{term}': ไม่มีภาพที่ตรงเรื่อง")
 
+    # คนเรียกอยากลองวิดีโอทั่วไปก่อนใช้ภาพซ้ำ คืน None ให้ไปลองเอง แล้วค่อยมาเรียก fallback
+    if not reuse and vision_answered:
+        return None
+    return fallback(query, out_path, cfg, approved, vision_answered, first_unchecked, problems)
+
+
+def fallback(query: str, out_path, cfg: dict, approved: list[dict],
+             vision_answered: bool = True, first_unchecked: dict | None = None,
+             problems: list[str] | None = None) -> dict:
+    """ทางสุดท้ายของฉากที่หาภาพใหม่ไม่ได้: ใช้ภาพที่ผ่านแล้วซ้ำ หรือฉากพื้นเรียบ"""
+    width = cfg["images"].get("width") or cfg["video"]["width"]
+    height = cfg["images"].get("height") or cfg["video"]["height"]
+    problems = problems if problems is not None else []
+
+    def _grab(hit) -> bool:
+        try:
+            raw = requests.get(hit["url"], timeout=TIMEOUT, headers={"User-Agent": UA})
+            raw.raise_for_status()
+            tmp = out_path.with_suffix(".src")
+            tmp.write_bytes(raw.content)
+            compose(tmp, out_path, width, height, cfg["images"].get("fill_aspect", 4 / 3))
+            tmp.unlink(missing_ok=True)
+            return True
+        except Exception as exc:  # noqa: BLE001
+            problems.append(f"{hit['title'][:20]}: {type(exc).__name__}")
+            return False
+
     # ไม่เจอภาพที่ตรงเรื่องเลย ใช้ภาพที่รับรองแล้วจากฉากก่อนซ้ำ ดีกว่าใส่ภาพผิด
     for hit in reversed(approved):
         if _grab(hit):
             print("      ฉากนี้หาภาพที่ตรงไม่เจอ ใช้ภาพของฉากก่อนซ้ำ")
-            return hit
+            return {**hit, "reused": True}
 
     # ถ้า AI ตรวจแล้วปฏิเสธทุกภาพ ห้ามหยิบภาพพวกนั้นมาใช้ เพราะมันคือภาพที่ "รู้แล้ว" ว่าผิดเรื่อง
     # ใช้ฉากพื้นหลังเรียบแทน ซึ่งไม่ทำให้คนดูเข้าใจผิด

@@ -50,13 +50,32 @@ def _search(query: str) -> list[dict]:
     return hits
 
 
+def _generic_terms(query: str) -> list[str]:
+    """คำค้นแบบทั่วไปสำหรับ B-roll ตัดชื่อเฉพาะที่มักอยู่ต้นวลีออกทีละคำ
+
+    คลังวิดีโอแทบไม่มีชื่อสถานที่ แต่มีฉากแบบเดียวกันเยอะ
+    "Abraham Lake frozen bubbles" ค้นแล้วว่าง แต่ "frozen bubbles" เจอหลายตัว
+    """
+    words = query.split()
+    out = []
+    for i in range(1, len(words)):
+        tail = " ".join(words[i:])
+        if tail not in out:
+            out.append(tail)
+    return out[:3]
+
+
 def fetch(query: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict,
-          used: set[str], context: str = "", subject: str = "") -> dict | None:
+          used: set[str], context: str = "", subject: str = "",
+          lenient: bool = False) -> dict | None:
     """คืนเครดิตถ้าได้คลิปที่ตรงเรื่อง หรือ None ให้คนเรียกไปใช้ภาพนิ่งแทน
 
     ไม่โยน error ออกไป เพราะวิดีโอเป็นของเสริม หาไม่ได้ก็ยังทำคลิปได้ตามปกติ
     """
-    terms = [query] + ([subject] if subject and subject.lower() != query.lower() else [])
+    if lenient:
+        terms = _generic_terms(query)
+    else:
+        terms = [query] + ([subject] if subject and subject.lower() != query.lower() else [])
     for term in terms:
         try:
             hits = [h for h in _search(term)
@@ -67,7 +86,7 @@ def fetch(query: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict
         if not hits:
             continue
         try:
-            pick = _vision_pick(hits[:6], term, context, cfg)
+            pick = _vision_pick(hits[:6], term, context, cfg, lenient=lenient)
         except RuntimeError:
             return None   # ตรวจไม่ได้ก็ไม่เสี่ยงใช้คลิปที่ไม่มีใครดู
         if pick < 0:

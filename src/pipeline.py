@@ -70,6 +70,10 @@ def _build_clips(scenes: list[dict], stills: list[Path], durations: list[float],
                                      "backends": dict(animator.used)}
 
 
+class PoorTopic(RuntimeError):
+    """หัวข้อที่หาภาพไม่พอ คลิปจะเต็มไปด้วยภาพซ้ำหรือฉากเปล่า เปลี่ยนเรื่องดีกว่าลงคลิปจืด ๆ"""
+
+
 class TooLong(RuntimeError):
     """บทยาวเกินเพดาน — แก้ได้ด้วยการเขียนใหม่ให้สั้นลง ไม่ใช่ความผิดพลาดถาวร"""
 
@@ -83,7 +87,7 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
 
     if story is None:
         print("[1/6] ให้ Gemini คิดเรื่อง...")
-        story = script.generate(cfg, state.recent_premises())
+        story = script.generate(cfg, state.recent_premises() + cfg.get("_avoid_extra", []))
     else:
         print("[1/6] ใช้เรื่องจากไฟล์ที่กำหนดมา (ข้าม Gemini)")
     print(f"      เรื่อง: {story['title']}")
@@ -155,6 +159,7 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
     approved: list[dict] = []
     seed = int(time.time())
     ready: dict[int, Path] = {}
+    weak = 0   # ฉากที่ต้องใช้ภาพซ้ำหรือพื้นเรียบ
     from .steps import stockvideo
     use_video = from_stock and cfg["images"].get("video", False) and stockvideo.available()
 
@@ -174,10 +179,25 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
                 continue
         if from_stock:
             from .steps import stock
-            credits.append(stock.fetch(
-                scene["image_prompt"], image_path, cfg, used_urls,
-                context=f"{story['title']} — {story.get('premise', '')} — ฉากนี้: {scene['narration']}",
-                approved=approved, subject=story.get("subject_query", "")))
+            hit = stock.fetch(scene["image_prompt"], image_path, cfg, used_urls,
+                              context=context, approved=approved,
+                              subject=story.get("subject_query", ""), reuse=not use_video)
+            if hit is None:
+                # ไม่มีภาพใหม่ของสถานที่นี้แล้ว ลองวิดีโอทั่วไปที่เป็นฉากแบบเดียวกันก่อนใช้ภาพซ้ำ
+                clip_path = work / f"clip_{index:02d}.mp4"
+                hit = stockvideo.fetch(scene["image_prompt"], scene_durations[index], clip_path,
+                                       image_path, cfg, used_urls, context=context, lenient=True)
+                if hit:
+                    credits.append(hit)
+                    ready[index] = clip_path
+                    stills.append(image_path)
+                    print(f"      ฉาก {index + 1}/{len(scenes)} (วิดีโอประกอบ)")
+                    continue
+                hit = stock.fallback(scene["image_prompt"], image_path, cfg, approved)
+            credits.append(hit)
+            weak += 1 if (hit.get("reused") or hit.get("via") == "card") else 0
+            if hit.get("via") == "card" and index == 0:
+                weak += len(scenes)   # ฉากเปิดว่างเปล่า คนเลื่อนทิ้งทันที
         else:
             prompt = images.build_prompt(
                 scene["image_prompt"], story["character_sheet"], cfg["images"]["style"],
@@ -186,6 +206,9 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
             images.fetch(prompt, image_path, cfg, seed=seed + index)
         stills.append(image_path)
         print(f"      ภาพ {index + 1}/{len(scenes)}")
+
+    if from_stock and weak > len(scenes) * cfg["images"].get("max_weak_ratio", 1.0):
+        raise PoorTopic(f"เรื่อง '{story['title']}' หาภาพไม่พอ ({weak}/{len(scenes)} ฉากใช้ภาพซ้ำหรือว่าง)")
 
     if credits:
         from .steps import stock
@@ -267,6 +290,16 @@ def run_once(cfg: dict, upload_enabled: bool, story: dict | None = None) -> dict
             try:
                 final, story, anim_stats = make_video(attempt_cfg, work, story)
                 break
+            except PoorTopic as exc:
+                if attempt == LENGTH_RETRIES - 1 or story is not None:
+                    raise
+                print(f"      {exc} — เปลี่ยนเรื่องใหม่")
+                avoid = attempt_cfg.get("_avoid_extra", []) + [str(exc).split("'")[1]]
+                # รอบสุดท้ายยอมรับเรื่องที่ได้ ดีกว่าไม่มีคลิปเลยทั้งวัน
+                last = attempt == LENGTH_RETRIES - 2
+                attempt_cfg = {**attempt_cfg, "_avoid_extra": avoid,
+                               "images": {**attempt_cfg["images"],
+                                          **({"max_weak_ratio": 1.0} if last else {})}}
             except TooLong as exc:
                 if attempt == LENGTH_RETRIES - 1 or story is not None:
                     raise

@@ -70,6 +70,7 @@ jobs:
       # เดิมประกาศไว้เฉพาะขั้นตอนที่สร้างคลิป แล้วมีแค่ 4 ตัวจากวันแรก
       # พอเพิ่มบริการใหม่เข้ามาก็ลืมอัปเดตที่นี่ ระบบจึงล้มทั้งที่ตัวตรวจสุขภาพเขียว
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
