@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T18:58:57+00:00",
+  "updated_at": "2026-12-17T19:55:05+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "คูเบอร์เพดี เมืองที่คนย้ายไปสร้างบ้านอยู่ใต้ดิน",
+      "premise": "คูเบอร์เพดี เมืองในออสเตรเลียที่ผู้คนย้ายลงไปสร้างบ้านและใช้ชีวิตอยู่ใต้ดินเพื่อหนีสภาพอากาศร้อนจัดและทำเหมืองโอปอล",
+      "subject_query": "Coober Pedy underground town",
+      "video_id": "KwbEyNffRgo",
+      "seconds": 884,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-17T19:55:05+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'Coober Pedy underground bedroom' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
@@ -381,19 +396,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-18T20:40:11+00:00"
-    },
-    {
-      "ok": true,
-      "title": "ฉลาม สิ่งมีชีวิตที่เก่าแก่ยิ่งกว่าต้นไม้บนโลก",
-      "premise": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
-      "video_id": "UzNmZDluvYc",
-      "seconds": 816,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-17T21:08:37+00:00"
     }
   ]
 }
