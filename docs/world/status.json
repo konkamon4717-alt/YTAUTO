@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-16T06:00:16+00:00",
+  "updated_at": "2026-12-17T18:25:16+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'Lake Vostok bacteria ice microphotograph' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
+      "seconds": 1503,
+      "at": "2026-12-17T18:25:16+00:00"
+    },
     {
       "ok": true,
       "title": "ทะเลสาบแมงกะพรุน ที่มนุษย์แหวกว่ายได้โดยไม่โดนต่อย",
@@ -395,19 +401,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-16T22:13:18+00:00"
-    },
-    {
-      "ok": true,
-      "title": "เทือกเขาในอเมริกาและสกอตแลนด์ แท้จริงคือเทือกเขาเดียวกัน",
-      "premise": "เทือกเขาแอปพาเลเชียนในอเมริกาและเทือกเขาไฮแลนส์ในสกอตแลนด์ แท้จริงแล้วเคยเป็นเทือกเขาเดียวกันชื่อเซ็นทรัลพังเจีย ก่อนที่มหาสมุทรแอตแลนติกจะกำเนิดขึ้นและแยกแผ่นดินออกจากกัน",
-      "video_id": "F9ESJd9cHdI",
-      "seconds": 384,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-15T18:56:32+00:00"
     }
   ]
 }
