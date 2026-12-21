@@ -4,9 +4,24 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 172,
     "views": 83853,
-    "videos": 69
+    "videos": 70
   },
   "videos": [
+    {
+      "id": "rw1EYIXXVnY",
+      "title": "ภูเขาไฟเอเรบัส ภูเขาไฟแอนตาร์กติกาที่พ่นทองคำแท้ออกมาทุกวัน",
+      "published": "2026-12-21T21:34:59Z",
+      "privacy": "public",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 28.0,
+      "like_rate": 0.0,
+      "traits": [
+        "ความถี่"
+      ],
+      "days": 0.2
+    },
     {
       "id": "hmlj9DuwwOQ",
       "title": "ซอลต์สเตราเมน กระแสน้ำวนที่แรงที่สุดในโลก",
@@ -15,7 +30,7 @@
       "views": 7,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 6.0,
+      "views_per_day": 5.9,
       "like_rate": 14.29,
       "traits": [],
       "days": 1.2
@@ -28,7 +43,7 @@
       "views": 1363,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 623.2,
+      "views_per_day": 619.3,
       "like_rate": 1.1,
       "traits": [],
       "days": 2.2
@@ -38,10 +53,10 @@
       "title": "ทะเลสาบซูพีเรีย กับปริมาณน้ำที่ท่วมอเมริกาได้ทั้งทวีป",
       "published": "2026-12-18T17:52:02Z",
       "privacy": "public",
-      "views": 1125,
+      "views": 1124,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 356.6,
+      "views_per_day": 354.8,
       "like_rate": 1.6,
       "traits": [],
       "days": 3.2
@@ -54,7 +69,7 @@
       "views": 1397,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 343.3,
+      "views_per_day": 342.2,
       "like_rate": 1.29,
       "traits": [],
       "days": 4.1
@@ -67,10 +82,10 @@
       "views": 1338,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 236.9,
+      "views_per_day": 236.3,
       "like_rate": 1.35,
       "traits": [],
-      "days": 5.6
+      "days": 5.7
     },
     {
       "id": "sBS76XkgT7A",
@@ -80,7 +95,7 @@
       "views": 1031,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 159.4,
+      "views_per_day": 159.1,
       "like_rate": 1.07,
       "traits": [],
       "days": 6.5
@@ -93,10 +108,10 @@
       "views": 947,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 122.3,
+      "views_per_day": 122.1,
       "like_rate": 1.37,
       "traits": [],
-      "days": 7.7
+      "days": 7.8
     },
     {
       "id": "-5d-1dG9j0Q",
@@ -106,7 +121,7 @@
       "views": 1078,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 123.7,
+      "views_per_day": 123.5,
       "like_rate": 1.67,
       "traits": [],
       "days": 8.7
@@ -119,7 +134,7 @@
       "views": 1207,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 125.0,
+      "views_per_day": 124.8,
       "like_rate": 1.08,
       "traits": [],
       "days": 9.7
@@ -132,7 +147,7 @@
       "views": 1034,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 97.0,
+      "views_per_day": 96.9,
       "like_rate": 0.87,
       "traits": [],
       "days": 10.7
@@ -158,7 +173,7 @@
       "views": 1294,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 100.5,
+      "views_per_day": 100.4,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
@@ -173,7 +188,7 @@
       "views": 1282,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 92.9,
+      "views_per_day": 92.8,
       "like_rate": 1.95,
       "traits": [],
       "days": 13.8
@@ -186,10 +201,10 @@
       "views": 953,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 63.4,
+      "views_per_day": 63.3,
       "like_rate": 1.05,
       "traits": [],
-      "days": 15.0
+      "days": 15.1
     },
     {
       "id": "AgGvvsrsY1s",
@@ -199,10 +214,10 @@
       "views": 1191,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 74.2,
+      "views_per_day": 74.1,
       "like_rate": 2.18,
       "traits": [],
-      "days": 16.0
+      "days": 16.1
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -241,7 +256,7 @@
       "views_per_day": 53.3,
       "like_rate": 1.93,
       "traits": [],
-      "days": 19.4
+      "days": 19.5
     },
     {
       "id": "TP583e2GUj8",
@@ -290,7 +305,7 @@
       "views": 1222,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 50.9,
+      "views_per_day": 50.8,
       "like_rate": 2.21,
       "traits": [],
       "days": 24.0
@@ -316,7 +331,7 @@
       "views": 1153,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 44.4,
+      "views_per_day": 44.3,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
@@ -336,22 +351,7 @@
       "traits": [
         "ความลับ"
       ],
-      "days": 27.8
-    },
-    {
-      "id": "rw1EYIXXVnY",
-      "title": "ภูเขาไฟเอเรบัส ภูเขาไฟแอนตาร์กติกาที่พ่นทองคำแท้ออกมาทุกวัน",
-      "published": "2026-12-21T21:34:28Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [
-        "ความถี่"
-      ],
-      "days": 0.2
+      "days": 27.9
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -416,7 +416,7 @@
       "views_per_day": 40.0,
       "like_rate": 2.73,
       "traits": [],
-      "days": 32.0
+      "days": 32.1
     },
     {
       "id": "D9sSSWyd4lY",
@@ -429,7 +429,7 @@
       "views_per_day": 45.8,
       "like_rate": 1.85,
       "traits": [],
-      "days": 33.0
+      "days": 33.1
     },
     {
       "id": "UzNmZDluvYc",
@@ -481,7 +481,7 @@
       "views_per_day": 41.9,
       "like_rate": 2.06,
       "traits": [],
-      "days": 37.1
+      "days": 37.2
     },
     {
       "id": "OFKHaOL-rAs",
@@ -546,7 +546,7 @@
       "views_per_day": 27.0,
       "like_rate": 1.72,
       "traits": [],
-      "days": 43.1
+      "days": 43.2
     },
     {
       "id": "qP_lhWgu-iM",
@@ -643,7 +643,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 50.1
+      "days": 50.2
     },
     {
       "id": "IQNCAD5xqu0",
@@ -673,5 +673,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-21T21:34:31+00:00"
+  "fetched_at": "2026-12-21T21:54:12+00:00"
 }
