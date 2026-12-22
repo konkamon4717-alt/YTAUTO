@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-21T21:34:30+00:00",
+  "updated_at": "2026-12-22T19:15:21+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'Kelimutu lakes ridge border' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
+      "seconds": 225,
+      "at": "2026-12-22T19:15:21+00:00"
+    },
     {
       "ok": true,
       "title": "ภูเขาไฟเอเรบัส ภูเขาไฟแอนตาร์กติกาที่พ่นทองคำแท้ออกมาทุกวัน",
@@ -391,19 +397,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-23T23:56:37+00:00"
-    },
-    {
-      "ok": true,
-      "title": "เกาะซูร์ตเซย์ แผ่นดินกำเนิดใหม่ที่ห้ามมนุษย์ย่างก้าว",
-      "premise": "เกาะซูร์ตเซย์ในประเทศไอซ์แลนด์ เกาะภูเขาไฟเกิดใหม่เมื่อหกสิบปีก่อน ที่ถูกสั่งปิดห้ามมนุษย์ทั่วไปเข้า เพื่อเปิดโอกาสให้วิทยาศาสตร์ศึกษาการเกิดชีวิตตามธรรมชาติ",
-      "video_id": "-G2EPNav7uE",
-      "seconds": 378,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-22T19:36:57+00:00"
     }
   ]
 }
