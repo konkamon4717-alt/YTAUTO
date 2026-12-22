@@ -12,10 +12,10 @@
       "title": "ภูเขาไฟเอเรบัส ภูเขาไฟแอนตาร์กติกาที่พ่นทองคำแท้ออกมาทุกวัน",
       "published": "2026-12-21T21:34:59Z",
       "privacy": "public",
-      "views": 1322,
+      "views": 1324,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 1463.9,
+      "views_per_day": 1394.1,
       "like_rate": 2.34,
       "traits": [
         "ความถี่"
@@ -40,11 +40,11 @@
       "title": "แม่น้ำคองโก แม่น้ำที่ลึกจนจมตึกได้ทั้งหลัง",
       "published": "2026-12-19T17:04:51Z",
       "privacy": "public",
-      "views": 1385,
+      "views": 1393,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 448.1,
-      "like_rate": 1.16,
+      "views_per_day": 444.0,
+      "like_rate": 1.15,
       "traits": [],
       "days": 3.1
     },
@@ -56,7 +56,7 @@
       "views": 1130,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 278.5,
+      "views_per_day": 275.3,
       "like_rate": 1.59,
       "traits": [],
       "days": 4.1
@@ -69,7 +69,7 @@
       "views": 1398,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 281.2,
+      "views_per_day": 278.6,
       "like_rate": 1.29,
       "traits": [],
       "days": 5.0
@@ -82,7 +82,7 @@
       "views": 1344,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 205.1,
+      "views_per_day": 203.7,
       "like_rate": 1.34,
       "traits": [],
       "days": 6.6
@@ -95,7 +95,7 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 140.0,
+      "views_per_day": 139.1,
       "like_rate": 1.07,
       "traits": [],
       "days": 7.4
@@ -108,10 +108,10 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 109.7,
+      "views_per_day": 109.1,
       "like_rate": 1.37,
       "traits": [],
-      "days": 8.6
+      "days": 8.7
     },
     {
       "id": "-5d-1dG9j0Q",
@@ -121,10 +121,10 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 112.2,
+      "views_per_day": 111.6,
       "like_rate": 1.67,
       "traits": [],
-      "days": 9.6
+      "days": 9.7
     },
     {
       "id": "Oq5twR2AmJc",
@@ -134,7 +134,7 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 114.6,
+      "views_per_day": 114.1,
       "like_rate": 1.07,
       "traits": [],
       "days": 10.6
@@ -147,7 +147,7 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 89.5,
+      "views_per_day": 89.2,
       "like_rate": 0.87,
       "traits": [],
       "days": 11.6
@@ -173,7 +173,7 @@
       "views": 1295,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 94.0,
+      "views_per_day": 93.7,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
@@ -188,10 +188,10 @@
       "views": 1283,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 87.2,
+      "views_per_day": 87.0,
       "like_rate": 1.95,
       "traits": [],
-      "days": 14.7
+      "days": 14.8
     },
     {
       "id": "C5RXJZ-JSeA",
@@ -201,10 +201,10 @@
       "views": 954,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 59.8,
+      "views_per_day": 59.7,
       "like_rate": 1.05,
       "traits": [],
-      "days": 15.9
+      "days": 16.0
     },
     {
       "id": "AgGvvsrsY1s",
@@ -214,7 +214,7 @@
       "views": 1192,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 70.3,
+      "views_per_day": 70.1,
       "like_rate": 2.18,
       "traits": [],
       "days": 17.0
@@ -227,10 +227,10 @@
       "views": 1153,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 64.3,
+      "views_per_day": 64.1,
       "like_rate": 1.47,
       "traits": [],
-      "days": 17.9
+      "days": 18.0
     },
     {
       "id": "2x0LzBRz6I4",
@@ -240,7 +240,7 @@
       "views": 1055,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 55.1,
+      "views_per_day": 54.9,
       "like_rate": 1.42,
       "traits": [],
       "days": 19.2
@@ -253,10 +253,10 @@
       "views": 1037,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 51.0,
+      "views_per_day": 50.9,
       "like_rate": 1.93,
       "traits": [],
-      "days": 20.3
+      "days": 20.4
     },
     {
       "id": "TP583e2GUj8",
@@ -266,10 +266,10 @@
       "views": 998,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 45.9,
+      "views_per_day": 45.8,
       "like_rate": 2.51,
       "traits": [],
-      "days": 21.7
+      "days": 21.8
     },
     {
       "id": "NOBvOzaRXWs",
@@ -279,10 +279,10 @@
       "views": 1317,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 57.4,
+      "views_per_day": 57.3,
       "like_rate": 2.73,
       "traits": [],
-      "days": 22.9
+      "days": 23.0
     },
     {
       "id": "KRZSHYKeYoc",
@@ -292,7 +292,7 @@
       "views": 1147,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 47.9,
+      "views_per_day": 47.8,
       "like_rate": 1.83,
       "traits": [],
       "days": 24.0
@@ -305,10 +305,10 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 49.1,
+      "views_per_day": 49.0,
       "like_rate": 2.21,
       "traits": [],
-      "days": 24.9
+      "days": 25.0
     },
     {
       "id": "6bR2DPCphM8",
@@ -318,7 +318,7 @@
       "views": 1171,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 45.2,
+      "views_per_day": 45.1,
       "like_rate": 2.48,
       "traits": [],
       "days": 25.9
@@ -331,7 +331,7 @@
       "views": 1154,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 42.9,
+      "views_per_day": 42.8,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
@@ -346,12 +346,12 @@
       "views": 1006,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 35.0,
+      "views_per_day": 34.9,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
       ],
-      "days": 28.7
+      "days": 28.8
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -364,7 +364,7 @@
       "views_per_day": 1.0,
       "like_rate": 3.57,
       "traits": [],
-      "days": 28.8
+      "days": 28.9
     },
     {
       "id": "-G2EPNav7uE",
@@ -416,7 +416,7 @@
       "views_per_day": 38.9,
       "like_rate": 2.73,
       "traits": [],
-      "days": 32.9
+      "days": 33.0
     },
     {
       "id": "D9sSSWyd4lY",
@@ -426,10 +426,10 @@
       "views": 1513,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 44.6,
+      "views_per_day": 44.5,
       "like_rate": 1.85,
       "traits": [],
-      "days": 33.9
+      "days": 34.0
     },
     {
       "id": "UzNmZDluvYc",
@@ -442,7 +442,7 @@
       "views_per_day": 40.2,
       "like_rate": 2.14,
       "traits": [],
-      "days": 34.9
+      "days": 35.0
     },
     {
       "id": "Df9-Za8p2B4",
@@ -452,7 +452,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 34.1,
+      "views_per_day": 34.0,
       "like_rate": 2.21,
       "traits": [],
       "days": 35.9
@@ -468,7 +468,7 @@
       "views_per_day": 36.1,
       "like_rate": 1.94,
       "traits": [],
-      "days": 37.0
+      "days": 37.1
     },
     {
       "id": "iQhPpY7czOE",
@@ -481,7 +481,7 @@
       "views_per_day": 40.9,
       "like_rate": 2.06,
       "traits": [],
-      "days": 38.0
+      "days": 38.1
     },
     {
       "id": "OFKHaOL-rAs",
@@ -540,13 +540,13 @@
       "title": "ทะเลสาบเกลืออูยูนิ กระจกธรรมชาติยักษ์ที่ใหญ่ที่สุดในโลก",
       "published": "2026-11-08T18:05:33Z",
       "privacy": "public",
-      "views": 1166,
+      "views": 1168,
       "likes": 20,
       "comments": 0,
       "views_per_day": 26.5,
-      "like_rate": 1.72,
+      "like_rate": 1.71,
       "traits": [],
-      "days": 44.0
+      "days": 44.1
     },
     {
       "id": "qP_lhWgu-iM",
@@ -643,7 +643,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 51.0
+      "days": 51.1
     },
     {
       "id": "IQNCAD5xqu0",
@@ -669,9 +669,9 @@
       "views_per_day": 23.1,
       "like_rate": 3.43,
       "traits": [],
-      "days": 53.0
+      "days": 53.1
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-22T19:15:22+00:00"
+  "fetched_at": "2026-12-22T20:22:34+00:00"
 }
