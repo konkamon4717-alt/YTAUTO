@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T20:47:23+00:00",
+  "updated_at": "2026-12-23T19:22:37+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "หุบเขากลางทะเลทรายที่มีฟอสซิลวาฬมีขา",
+      "premise": "หุบเขาวาดิอัลฮิตันกลางทะเลทรายอียิปต์คือแหล่งค้นพบฟอสซิลวาฬโบราณที่มีกระดูกขาหลัง ยืนยันว่าบรรพบุรุษของวาฬเคยเดินบนแผ่นดิน",
+      "subject_query": "Wadi El Hitan whale fossils",
+      "video_id": "Oef2ZWxCX8s",
+      "seconds": 1212,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-23T19:22:37+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'Antarctic sea ice brinicle' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
@@ -370,19 +385,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-26T21:42:19+00:00"
-    },
-    {
-      "ok": true,
-      "title": "เกาะไดโอมีด ห่างกันแค่สี่กิโลเมตร แต่เวลาต่างกันยี่สิบเอ็ดชั่วโมง",
-      "premise": "เรื่องราวของหมู่เกาะไดโอมีดในช่องแคบเบริง ที่อยู่ห่างกันไม่ถึงสี่กิโลเมตร แต่มีเส้นแบ่งเขตวันสากลผ่ากลาง ทำให้เวลาของสองเกาะต่างกันถึง 21 ชั่วโมง จนสามารถมองเห็นวันพรุ่งนี้ได้จากเมื่อวาน",
-      "video_id": "I0a_8HYmrmU",
-      "seconds": 268,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-25T21:40:42+00:00"
     }
   ]
 }
