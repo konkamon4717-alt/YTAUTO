@@ -4,9 +4,22 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 175,
     "views": 85336,
-    "videos": 70
+    "videos": 71
   },
   "videos": [
+    {
+      "id": "Oef2ZWxCX8s",
+      "title": "หุบเขากลางทะเลทรายที่มีฟอสซิลวาฬมีขา",
+      "published": "2026-12-23T19:23:03Z",
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 20.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "rw1EYIXXVnY",
       "title": "ภูเขาไฟเอเรบัส ภูเขาไฟแอนตาร์กติกาที่พ่นทองคำแท้ออกมาทุกวัน",
@@ -15,7 +28,7 @@
       "views": 1337,
       "likes": 31,
       "comments": 0,
-      "views_per_day": 700.7,
+      "views_per_day": 694.9,
       "like_rate": 2.32,
       "traits": [
         "ความถี่"
@@ -30,7 +43,7 @@
       "views": 11,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 3.6,
+      "views_per_day": 3.5,
       "like_rate": 9.09,
       "traits": [],
       "days": 3.1
@@ -43,7 +56,7 @@
       "views": 1407,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 343.5,
+      "views_per_day": 342.2,
       "like_rate": 1.14,
       "traits": [],
       "days": 4.1
@@ -56,7 +69,7 @@
       "views": 1131,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 223.4,
+      "views_per_day": 222.7,
       "like_rate": 1.59,
       "traits": [],
       "days": 5.1
@@ -69,7 +82,7 @@
       "views": 1398,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 233.9,
+      "views_per_day": 233.3,
       "like_rate": 1.29,
       "traits": [],
       "days": 6.0
@@ -82,7 +95,7 @@
       "views": 1345,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 178.0,
+      "views_per_day": 177.6,
       "like_rate": 1.34,
       "traits": [],
       "days": 7.6
@@ -95,7 +108,7 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 123.2,
+      "views_per_day": 123.0,
       "like_rate": 1.07,
       "traits": [],
       "days": 8.4
@@ -108,10 +121,10 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 98.2,
+      "views_per_day": 98.1,
       "like_rate": 1.37,
       "traits": [],
-      "days": 9.6
+      "days": 9.7
     },
     {
       "id": "-5d-1dG9j0Q",
@@ -121,7 +134,7 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 101.6,
+      "views_per_day": 101.4,
       "like_rate": 1.67,
       "traits": [],
       "days": 10.6
@@ -134,7 +147,7 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 104.6,
+      "views_per_day": 104.5,
       "like_rate": 1.07,
       "traits": [],
       "days": 11.6
@@ -147,7 +160,7 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 82.4,
+      "views_per_day": 82.3,
       "like_rate": 0.87,
       "traits": [],
       "days": 12.6
@@ -173,7 +186,7 @@
       "views": 1295,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 87.6,
+      "views_per_day": 87.5,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
@@ -188,7 +201,7 @@
       "views": 1284,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 81.7,
+      "views_per_day": 81.6,
       "like_rate": 1.95,
       "traits": [],
       "days": 15.7
@@ -201,10 +214,10 @@
       "views": 954,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 56.3,
+      "views_per_day": 56.2,
       "like_rate": 1.05,
       "traits": [],
-      "days": 16.9
+      "days": 17.0
     },
     {
       "id": "AgGvvsrsY1s",
@@ -214,7 +227,7 @@
       "views": 1192,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 66.4,
+      "views_per_day": 66.3,
       "like_rate": 2.18,
       "traits": [],
       "days": 18.0
@@ -227,10 +240,10 @@
       "views": 1153,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 60.9,
+      "views_per_day": 60.8,
       "like_rate": 1.47,
       "traits": [],
-      "days": 18.9
+      "days": 19.0
     },
     {
       "id": "2x0LzBRz6I4",
@@ -253,10 +266,10 @@
       "views": 1037,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 48.6,
+      "views_per_day": 48.5,
       "like_rate": 1.93,
       "traits": [],
-      "days": 21.3
+      "days": 21.4
     },
     {
       "id": "TP583e2GUj8",
@@ -282,7 +295,7 @@
       "views_per_day": 55.0,
       "like_rate": 2.73,
       "traits": [],
-      "days": 23.9
+      "days": 24.0
     },
     {
       "id": "KRZSHYKeYoc",
@@ -292,7 +305,7 @@
       "views": 1147,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 46.0,
+      "views_per_day": 45.9,
       "like_rate": 1.83,
       "traits": [],
       "days": 25.0
@@ -305,7 +318,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 47.2,
+      "views_per_day": 47.1,
       "like_rate": 2.21,
       "traits": [],
       "days": 25.9
@@ -337,19 +350,6 @@
         "ความขัดแย้ง"
       ],
       "days": 27.9
-    },
-    {
-      "id": "Oef2ZWxCX8s",
-      "title": "หุบเขากลางทะเลทรายที่มีฟอสซิลวาฬมีขา",
-      "published": "2026-12-23T19:22:31Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
     },
     {
       "id": "mM-u8caBg-w",
@@ -426,10 +426,10 @@
       "views": 1282,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 37.8,
+      "views_per_day": 37.7,
       "like_rate": 2.73,
       "traits": [],
-      "days": 33.9
+      "days": 34.0
     },
     {
       "id": "D9sSSWyd4lY",
@@ -442,7 +442,7 @@
       "views_per_day": 43.3,
       "like_rate": 1.85,
       "traits": [],
-      "days": 34.9
+      "days": 35.0
     },
     {
       "id": "UzNmZDluvYc",
@@ -465,7 +465,7 @@
       "views": 1223,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 33.2,
+      "views_per_day": 33.1,
       "like_rate": 2.21,
       "traits": [],
       "days": 36.9
@@ -494,7 +494,7 @@
       "views_per_day": 39.9,
       "like_rate": 2.05,
       "traits": [],
-      "days": 39.0
+      "days": 39.1
     },
     {
       "id": "OFKHaOL-rAs",
@@ -656,7 +656,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 52.0
+      "days": 52.1
     },
     {
       "id": "IQNCAD5xqu0",
@@ -673,5 +673,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-23T19:22:38+00:00"
+  "fetched_at": "2026-12-23T19:45:41+00:00"
 }
