@@ -1,6 +1,6 @@
 {
   "channel": "nithan",
-  "checked_at": "2026-12-23T03:27:01+00:00",
+  "checked_at": "2026-12-24T03:31:18+00:00",
   "healthy": true,
   "checks": [
     {
@@ -8,42 +8,42 @@
       "ok": true,
       "essential": true,
       "detail": "nithan1min | ผู้ติดตาม 45 | คลิป 19",
-      "ms": 550
+      "ms": 657
     },
     {
       "name": "pollinations",
       "ok": true,
       "essential": true,
-      "detail": "527 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
-      "ms": 324
+      "detail": "531 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
+      "ms": 154
     },
     {
       "name": "edge-tts",
       "ok": true,
       "essential": false,
       "detail": "th-TH-PremwadeeNeural พากย์ได้จริง (11,232 ไบต์)",
-      "ms": 694
+      "ms": 608
     },
     {
       "name": "gemini",
       "ok": true,
       "essential": false,
       "detail": "ใช้ได้ 4/4 รุ่น | ตัวแรก gemini-3.8-flash",
-      "ms": 123
+      "ms": 137
     },
     {
       "name": "kaggle",
       "ok": true,
       "essential": false,
       "detail": "เชื่อมต่อได้",
-      "ms": 661
+      "ms": 977
     },
     {
       "name": "huggingface",
       "ok": true,
       "essential": false,
       "detail": "zerogpu-aoti/wan2-2-fp8da-aoti-faster กำลังทำงาน",
-      "ms": 150
+      "ms": 151
     }
   ]
 }
