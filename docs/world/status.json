@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-24T18:49:55+00:00",
+  "updated_at": "2026-12-25T19:30:48+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'brinicle underwater antarctica' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
+      "seconds": 2425,
+      "at": "2026-12-25T19:30:48+00:00"
+    },
     {
       "ok": true,
       "title": "เดเซปชัน เกาะแอนตาร์กติกาที่แล่นเรือเข้าไปในปล่องภูเขาไฟได้",
@@ -374,19 +380,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-28T20:19:38+00:00"
-    },
-    {
-      "ok": true,
-      "title": "สะพานรากไม้แห่งเมฆาลัย ยิ่งผ่านไปร้อยปี ยิ่งแข็งแรงขึ้นเรื่อยๆ",
-      "premise": "เรื่องราวของสะพานรากไม้มีชีวิตในรัฐเมฆาลัยของอินเดีย ซึ่งถักทอจากรากต้นไม้จริงจนยิ่งเก่ายิ่งแข็งแรงขึ้นเรื่อยๆ แทนที่จะผุพังเหมือนสะพานทั่วไป",
-      "video_id": "y8CNW_M0I2E",
-      "seconds": 216,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-27T21:08:01+00:00"
     }
   ]
 }
