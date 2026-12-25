@@ -21,7 +21,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 64.0
+      "days": 64.1
     },
     {
       "id": "Ft_htyx4omA",
@@ -84,7 +84,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 68.1
+      "days": 68.2
     },
     {
       "id": "o54REzRRy8Y",
@@ -131,7 +131,7 @@
       "traits": [
         "อารมณ์แรง"
       ],
-      "days": 71.2
+      "days": 71.3
     },
     {
       "id": "-3eSGZBXNu8",
@@ -141,7 +141,7 @@
       "views": 1637,
       "likes": 23,
       "comments": 0,
-      "views_per_day": 22.7,
+      "views_per_day": 22.6,
       "like_rate": 1.41,
       "traits": [
         "อารมณ์แรง"
@@ -175,7 +175,7 @@
         "ความถี่",
         "อารมณ์แรง"
       ],
-      "days": 74.4
+      "days": 74.5
     },
     {
       "id": "SsMdCbnHpvM",
@@ -200,7 +200,7 @@
       "views": 1225,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 15.9,
+      "views_per_day": 15.8,
       "like_rate": 1.39,
       "traits": [
         "ความถี่",
@@ -254,7 +254,7 @@
         "คำถาม",
         "ความถี่"
       ],
-      "days": 95.7
+      "days": 95.8
     },
     {
       "id": "klm0ozmRhsE",
@@ -320,5 +320,5 @@
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-25T18:49:09+00:00"
+  "fetched_at": "2026-12-25T19:37:30+00:00"
 }
