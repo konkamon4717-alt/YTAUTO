@@ -4,9 +4,22 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 180,
     "views": 89029,
-    "videos": 73
+    "videos": 74
   },
   "videos": [
+    {
+      "id": "hAV1OYXIOnM",
+      "title": "ปารีกูติน ภูเขาไฟที่ผุดขึ้นกลางไร่ข้าวโพดจนกลืนทั้งหมู่บ้าน",
+      "published": "2026-12-26T18:42:39Z",
+      "privacy": "public",
+      "views": 17,
+      "likes": 1,
+      "comments": 0,
+      "views_per_day": 68.0,
+      "like_rate": 5.88,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "yBwIZ3YQjyE",
       "title": "ทะเลอารัล ทะเลสาบยักษ์ที่แห้งกลายเป็นทะเลทรายซากเรือ",
@@ -15,10 +28,10 @@
       "views": 1227,
       "likes": 24,
       "comments": 0,
-      "views_per_day": 1292.9,
+      "views_per_day": 1247.5,
       "like_rate": 1.96,
       "traits": [],
-      "days": 0.9
+      "days": 1.0
     },
     {
       "id": "PEnNivVHceo",
@@ -28,7 +41,7 @@
       "views": 1032,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 517.4,
+      "views_per_day": 508.6,
       "like_rate": 0.97,
       "traits": [],
       "days": 2.0
@@ -41,7 +54,7 @@
       "views": 1382,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 465.0,
+      "views_per_day": 459.7,
       "like_rate": 1.16,
       "traits": [],
       "days": 3.0
@@ -54,7 +67,7 @@
       "views": 1349,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 276.4,
+      "views_per_day": 274.5,
       "like_rate": 2.37,
       "traits": [
         "ความถี่"
@@ -79,10 +92,10 @@
       "title": "แม่น้ำคองโก แม่น้ำที่ลึกจนจมตึกได้ทั้งหลัง",
       "published": "2026-12-19T17:04:51Z",
       "privacy": "public",
-      "views": 1419,
+      "views": 1420,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 200.8,
+      "views_per_day": 199.9,
       "like_rate": 1.13,
       "traits": [],
       "days": 7.1
@@ -95,10 +108,10 @@
       "views": 1131,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 140.8,
+      "views_per_day": 140.2,
       "like_rate": 1.59,
       "traits": [],
-      "days": 8.0
+      "days": 8.1
     },
     {
       "id": "KwbEyNffRgo",
@@ -108,10 +121,10 @@
       "views": 1398,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 156.2,
+      "views_per_day": 155.6,
       "like_rate": 1.29,
       "traits": [],
-      "days": 8.9
+      "days": 9.0
     },
     {
       "id": "98vmqSVBw3A",
@@ -121,10 +134,10 @@
       "views": 1345,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 127.7,
+      "views_per_day": 127.3,
       "like_rate": 1.34,
       "traits": [],
-      "days": 10.5
+      "days": 10.6
     },
     {
       "id": "sBS76XkgT7A",
@@ -134,10 +147,10 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 90.9,
+      "views_per_day": 90.7,
       "like_rate": 1.07,
       "traits": [],
-      "days": 11.3
+      "days": 11.4
     },
     {
       "id": "Yb3fpRlVOkQ",
@@ -147,10 +160,10 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 75.1,
+      "views_per_day": 74.9,
       "like_rate": 1.37,
       "traits": [],
-      "days": 12.6
+      "days": 12.7
     },
     {
       "id": "-5d-1dG9j0Q",
@@ -160,7 +173,7 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 79.4,
+      "views_per_day": 79.2,
       "like_rate": 1.67,
       "traits": [],
       "days": 13.6
@@ -173,10 +186,10 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 83.2,
+      "views_per_day": 83.0,
       "like_rate": 1.07,
       "traits": [],
-      "days": 14.5
+      "days": 14.6
     },
     {
       "id": "pd_Ah4WcpoQ",
@@ -186,10 +199,10 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 66.6,
+      "views_per_day": 66.5,
       "like_rate": 0.87,
       "traits": [],
-      "days": 15.5
+      "days": 15.6
     },
     {
       "id": "ByIeNXbQJLQ",
@@ -212,7 +225,7 @@
       "views": 1296,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 73.0,
+      "views_per_day": 72.8,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
@@ -227,7 +240,7 @@
       "views": 1284,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 68.7,
+      "views_per_day": 68.6,
       "like_rate": 1.95,
       "traits": [],
       "days": 18.7
@@ -240,10 +253,10 @@
       "views": 954,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 47.9,
+      "views_per_day": 47.8,
       "like_rate": 1.05,
       "traits": [],
-      "days": 19.9
+      "days": 20.0
     },
     {
       "id": "AgGvvsrsY1s",
@@ -253,10 +266,10 @@
       "views": 1192,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 57.0,
+      "views_per_day": 56.9,
       "like_rate": 2.18,
       "traits": [],
-      "days": 20.9
+      "days": 21.0
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -266,7 +279,7 @@
       "views": 1153,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 52.6,
+      "views_per_day": 52.5,
       "like_rate": 1.47,
       "traits": [],
       "days": 21.9
@@ -279,10 +292,10 @@
       "views": 1055,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 45.6,
+      "views_per_day": 45.5,
       "like_rate": 1.42,
       "traits": [],
-      "days": 23.1
+      "days": 23.2
     },
     {
       "id": "1YCDTbwIoY4",
@@ -292,10 +305,10 @@
       "views": 1038,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 42.7,
+      "views_per_day": 42.6,
       "like_rate": 1.93,
       "traits": [],
-      "days": 24.3
+      "days": 24.4
     },
     {
       "id": "TP583e2GUj8",
@@ -334,20 +347,7 @@
       "views_per_day": 41.1,
       "like_rate": 1.83,
       "traits": [],
-      "days": 27.9
-    },
-    {
-      "id": "hAV1OYXIOnM",
-      "title": "ปารีกูติน ภูเขาไฟที่ผุดขึ้นกลางไร่ข้าวโพดจนกลืนทั้งหมู่บ้าน",
-      "published": "2026-12-26T18:42:15Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
+      "days": 28.0
     },
     {
       "id": "y8CNW_M0I2E",
@@ -357,7 +357,7 @@
       "views": 1224,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 42.4,
+      "views_per_day": 42.3,
       "like_rate": 2.21,
       "traits": [],
       "days": 28.9
@@ -403,7 +403,7 @@
       "traits": [
         "ความลับ"
       ],
-      "days": 32.7
+      "days": 32.8
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -455,7 +455,7 @@
       "views_per_day": 35.9,
       "like_rate": 1.7,
       "traits": [],
-      "days": 35.9
+      "days": 36.0
     },
     {
       "id": "1dD1Yk9aSQ8",
@@ -468,7 +468,7 @@
       "views_per_day": 34.7,
       "like_rate": 2.73,
       "traits": [],
-      "days": 36.9
+      "days": 37.0
     },
     {
       "id": "D9sSSWyd4lY",
@@ -481,7 +481,7 @@
       "views_per_day": 39.9,
       "like_rate": 1.85,
       "traits": [],
-      "days": 37.9
+      "days": 38.0
     },
     {
       "id": "UzNmZDluvYc",
@@ -533,7 +533,7 @@
       "views_per_day": 37.2,
       "like_rate": 2.04,
       "traits": [],
-      "days": 42.0
+      "days": 42.1
     },
     {
       "id": "OFKHaOL-rAs",
@@ -556,10 +556,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 26.0,
+      "views_per_day": 25.9,
       "like_rate": 2.37,
       "traits": [],
-      "days": 43.9
+      "days": 44.0
     },
     {
       "id": "QkVviqrS7iQ",
@@ -572,7 +572,7 @@
       "views_per_day": 26.0,
       "like_rate": 2.18,
       "traits": [],
-      "days": 45.9
+      "days": 46.0
     },
     {
       "id": "ARCjYYRI9l4",
@@ -585,7 +585,7 @@
       "views_per_day": 23.1,
       "like_rate": 2.77,
       "traits": [],
-      "days": 46.8
+      "days": 46.9
     },
     {
       "id": "FxlJ4wc8hBE",
@@ -598,7 +598,7 @@
       "views_per_day": 24.3,
       "like_rate": 1.71,
       "traits": [],
-      "days": 48.0
+      "days": 48.1
     },
     {
       "id": "qP_lhWgu-iM",
@@ -611,7 +611,7 @@
       "views_per_day": 26.1,
       "like_rate": 1.49,
       "traits": [],
-      "days": 49.0
+      "days": 49.1
     },
     {
       "id": "zoHJDaCMYr8",
@@ -639,7 +639,7 @@
       "traits": [
         "คำถาม"
       ],
-      "days": 50.9
+      "days": 51.0
     },
     {
       "id": "tdAXpagG3jc",
@@ -652,7 +652,7 @@
       "views_per_day": 32.4,
       "like_rate": 2.5,
       "traits": [],
-      "days": 51.9
+      "days": 52.0
     },
     {
       "id": "GFz7GZTNUOQ",
@@ -662,12 +662,12 @@
       "views": 1168,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 22.1,
+      "views_per_day": 22.0,
       "like_rate": 2.4,
       "traits": [],
       "days": 53.0
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-26T18:42:21+00:00"
+  "fetched_at": "2026-12-26T19:32:04+00:00"
 }
