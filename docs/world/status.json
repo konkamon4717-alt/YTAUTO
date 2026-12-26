@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-26T17:47:09+00:00",
+  "updated_at": "2026-12-26T18:42:20+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "ปารีกูติน ภูเขาไฟที่ผุดขึ้นกลางไร่ข้าวโพดจนกลืนทั้งหมู่บ้าน",
+      "premise": "เรื่องจริงของการกำเนิดภูเขาไฟปารีกูตินในประเทศเม็กซิโก ที่เริ่มต้นจากรอยแยกเล็กๆ ในไร่ข้าวโพดของชาวนา ก่อนจะปะทุและขยายตัวจนกลายเป็นภูเขาไฟขนาดยักษ์ที่กลืนหมู่บ้านไปทั้งแถบ",
+      "subject_query": "Paricutin volcano Mexico",
+      "video_id": "hAV1OYXIOnM",
+      "seconds": 851,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-26T18:42:20+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'Lake Vostok dark underwater cave' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
@@ -360,19 +375,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-12-01T01:53:46+00:00"
-    },
-    {
-      "ok": true,
-      "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
-      "premise": "ฉลามเป็นสิ่งมีชีวิตที่ถือกำเนิดขึ้นบนโลกก่อนต้นไม้และวงแหวนดาวเสาร์",
-      "video_id": "NOBvOzaRXWs",
-      "seconds": 1081,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-29T20:49:49+00:00"
     }
   ]
 }
