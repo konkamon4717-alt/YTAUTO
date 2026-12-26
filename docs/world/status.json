@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-25T19:30:48+00:00",
+  "updated_at": "2026-12-26T17:47:09+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'Lake Vostok dark underwater cave' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
+      "seconds": 287,
+      "at": "2026-12-26T17:47:09+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'brinicle underwater antarctica' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
@@ -367,19 +373,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-11-29T20:49:49+00:00"
-    },
-    {
-      "ok": true,
-      "title": "สะพานที่มีชีวิต ถักทอจากรากไม้ ยิ่งเก่าแก่ยิ่งแข็งแกร่งขึ้นเรื่อยๆ",
-      "premise": "Living bridge made of rubber fig roots in Meghalaya, India, grows stronger with time rather than decaying.",
-      "video_id": "KRZSHYKeYoc",
-      "seconds": 889,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-11-28T20:19:38+00:00"
     }
   ]
 }
