@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-28T22:25:22+00:00",
+  "updated_at": "2026-12-28T23:39:35+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "วิเอลิชกา มหาวิหารใต้พิภพที่สลักจากเกลือทั้งหลัง",
+      "premise": "พาชมมหาวิหารใต้ดินในเหมืองเกลือวิเอลิชกา ประเทศโปแลนด์ ที่คนงานเหมืองใช้เวลาหลายร้อยปีแกะสลักหินเกลือจนกลายเป็นโบสถ์สุดอลังการ แม้แต่โคมระย้าก็ทำจากผลึกเกลือ",
+      "subject_query": "Wieliczka Salt Mine",
+      "video_id": "gSTH0nHbx_Y",
+      "seconds": 159,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-28T23:39:35+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'Cenote Angelita halocline' ไม่ได้ — openverse: HTTPError; openverse: HTTPError",
@@ -357,19 +372,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-12-04T20:51:59+00:00"
-    },
-    {
-      "ok": true,
-      "title": "ภาพน้ำตกใต้ทะเลที่แท้จริงคือภาพลวงตาธรรมชาติ",
-      "premise": "ภาพน้ำตกยักษ์ใต้ทะเลบริเวณเกาะมอริเชียสแท้จริงแล้วไม่ใช่สายน้ำตก แต่เป็นภาพลวงตาทางธรรมชาติที่เกิดจากการไหลของทรายและโคลนลงสู่เหวลึกใต้ทะเล",
-      "video_id": "2x0LzBRz6I4",
-      "seconds": 895,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-12-03T15:21:21+00:00"
     }
   ]
 }

@@ -12,11 +12,11 @@
       "title": "เมทีโอรา อารามบนยอดเสาหินที่เคยขึ้นได้แค่ใช้ตาข่าย",
       "published": "2026-12-27T18:15:52Z",
       "privacy": "public",
-      "views": 1446,
+      "views": 1449,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 1232.4,
-      "like_rate": 1.8,
+      "views_per_day": 1183.0,
+      "like_rate": 1.79,
       "traits": [],
       "days": 1.2
     },
@@ -28,7 +28,7 @@
       "views": 1069,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 496.1,
+      "views_per_day": 484.5,
       "like_rate": 2.06,
       "traits": [],
       "days": 2.2
@@ -41,10 +41,10 @@
       "views": 1267,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 408.2,
+      "views_per_day": 401.5,
       "like_rate": 1.97,
       "traits": [],
-      "days": 3.1
+      "days": 3.2
     },
     {
       "id": "PEnNivVHceo",
@@ -54,10 +54,10 @@
       "views": 1048,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 252.6,
+      "views_per_day": 249.5,
       "like_rate": 0.95,
       "traits": [],
-      "days": 4.1
+      "days": 4.2
     },
     {
       "id": "Oef2ZWxCX8s",
@@ -67,10 +67,10 @@
       "views": 1390,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 271.1,
+      "views_per_day": 268.4,
       "like_rate": 1.15,
       "traits": [],
-      "days": 5.1
+      "days": 5.2
     },
     {
       "id": "rw1EYIXXVnY",
@@ -80,12 +80,12 @@
       "views": 1349,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 191.8,
+      "views_per_day": 190.4,
       "like_rate": 2.37,
       "traits": [
         "ความถี่"
       ],
-      "days": 7.0
+      "days": 7.1
     },
     {
       "id": "hmlj9DuwwOQ",
@@ -98,7 +98,7 @@
       "views_per_day": 1.9,
       "like_rate": 6.25,
       "traits": [],
-      "days": 8.2
+      "days": 8.3
     },
     {
       "id": "pYMDzc4lElw",
@@ -108,10 +108,10 @@
       "views": 1428,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 154.8,
+      "views_per_day": 154.0,
       "like_rate": 1.12,
       "traits": [],
-      "days": 9.2
+      "days": 9.3
     },
     {
       "id": "xNdzP1NZGG4",
@@ -121,7 +121,7 @@
       "views": 1131,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 111.0,
+      "views_per_day": 110.4,
       "like_rate": 1.59,
       "traits": [],
       "days": 10.2
@@ -134,10 +134,10 @@
       "views": 1400,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 126.1,
+      "views_per_day": 125.5,
       "like_rate": 1.29,
       "traits": [],
-      "days": 11.1
+      "days": 11.2
     },
     {
       "id": "98vmqSVBw3A",
@@ -147,7 +147,7 @@
       "views": 1345,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 106.0,
+      "views_per_day": 105.6,
       "like_rate": 1.34,
       "traits": [],
       "days": 12.7
@@ -160,10 +160,10 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 76.4,
+      "views_per_day": 76.1,
       "like_rate": 1.07,
       "traits": [],
-      "days": 13.5
+      "days": 13.6
     },
     {
       "id": "Yb3fpRlVOkQ",
@@ -173,7 +173,7 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 64.2,
+      "views_per_day": 63.9,
       "like_rate": 1.37,
       "traits": [],
       "days": 14.8
@@ -186,7 +186,7 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 68.5,
+      "views_per_day": 68.3,
       "like_rate": 1.67,
       "traits": [],
       "days": 15.8
@@ -199,7 +199,7 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 72.5,
+      "views_per_day": 72.3,
       "like_rate": 1.07,
       "traits": [],
       "days": 16.7
@@ -212,7 +212,7 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 58.5,
+      "views_per_day": 58.3,
       "like_rate": 0.87,
       "traits": [],
       "days": 17.7
@@ -228,7 +228,7 @@
       "views_per_day": 0.7,
       "like_rate": 7.14,
       "traits": [],
-      "days": 18.8
+      "days": 18.9
     },
     {
       "id": "dXl3nunmbCQ",
@@ -238,12 +238,12 @@
       "views": 1296,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 65.1,
+      "views_per_day": 64.9,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 19.9
+      "days": 20.0
     },
     {
       "id": "zTji5UPdcN4",
@@ -253,10 +253,10 @@
       "views": 1284,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 61.6,
+      "views_per_day": 61.5,
       "like_rate": 1.95,
       "traits": [],
-      "days": 20.8
+      "days": 20.9
     },
     {
       "id": "C5RXJZ-JSeA",
@@ -266,7 +266,7 @@
       "views": 954,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 43.2,
+      "views_per_day": 43.1,
       "like_rate": 1.05,
       "traits": [],
       "days": 22.1
@@ -279,7 +279,7 @@
       "views": 1192,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 51.6,
+      "views_per_day": 51.5,
       "like_rate": 2.18,
       "traits": [],
       "days": 23.1
@@ -292,7 +292,7 @@
       "views": 1153,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 47.9,
+      "views_per_day": 47.8,
       "like_rate": 1.47,
       "traits": [],
       "days": 24.1
@@ -305,7 +305,7 @@
       "views": 1055,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 41.7,
+      "views_per_day": 41.6,
       "like_rate": 1.42,
       "traits": [],
       "days": 25.3
@@ -318,7 +318,7 @@
       "views": 1038,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 39.2,
+      "views_per_day": 39.1,
       "like_rate": 1.93,
       "traits": [],
       "days": 26.5
@@ -337,6 +337,19 @@
       "days": 27.9
     },
     {
+      "id": "gSTH0nHbx_Y",
+      "title": "วิเอลิชกา มหาวิหารใต้พิภพที่สลักจากเกลือทั้งหลัง",
+      "published": "2026-12-28T23:39:28Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 0.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
+    },
+    {
       "id": "NOBvOzaRXWs",
       "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
       "published": "2026-11-29T20:50:22Z",
@@ -344,7 +357,7 @@
       "views": 1317,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 45.3,
+      "views_per_day": 45.2,
       "like_rate": 2.73,
       "traits": [],
       "days": 29.1
@@ -357,7 +370,7 @@
       "views": 1149,
       "likes": 21,
       "comments": 0,
-      "views_per_day": 38.2,
+      "views_per_day": 38.1,
       "like_rate": 1.83,
       "traits": [],
       "days": 30.1
@@ -383,10 +396,10 @@
       "views": 1171,
       "likes": 29,
       "comments": 1,
-      "views_per_day": 36.6,
+      "views_per_day": 36.5,
       "like_rate": 2.48,
       "traits": [],
-      "days": 32.0
+      "days": 32.1
     },
     {
       "id": "I0a_8HYmrmU",
@@ -396,12 +409,12 @@
       "views": 1156,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 35.0,
+      "views_per_day": 34.9,
       "like_rate": 2.34,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 33.0
+      "days": 33.1
     },
     {
       "id": "mM-u8caBg-w",
@@ -411,7 +424,7 @@
       "views": 1007,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 28.9,
+      "views_per_day": 28.8,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
@@ -429,7 +442,7 @@
       "views_per_day": 0.8,
       "like_rate": 3.57,
       "traits": [],
-      "days": 34.9
+      "days": 35.0
     },
     {
       "id": "-G2EPNav7uE",
@@ -439,10 +452,10 @@
       "views": 1224,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 33.9,
+      "views_per_day": 33.8,
       "like_rate": 1.31,
       "traits": [],
-      "days": 36.1
+      "days": 36.2
     },
     {
       "id": "qiewdCW-igI",
@@ -455,7 +468,7 @@
       "views_per_day": 31.8,
       "like_rate": 2.03,
       "traits": [],
-      "days": 37.1
+      "days": 37.2
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -491,7 +504,7 @@
       "views": 1513,
       "likes": 28,
       "comments": 0,
-      "views_per_day": 37.8,
+      "views_per_day": 37.7,
       "like_rate": 1.85,
       "traits": [],
       "days": 40.1
@@ -520,7 +533,7 @@
       "views_per_day": 29.1,
       "like_rate": 2.21,
       "traits": [],
-      "days": 42.0
+      "days": 42.1
     },
     {
       "id": "F9ESJd9cHdI",
@@ -533,7 +546,7 @@
       "views_per_day": 31.0,
       "like_rate": 1.94,
       "traits": [],
-      "days": 43.1
+      "days": 43.2
     },
     {
       "id": "iQhPpY7czOE",
@@ -559,7 +572,7 @@
       "views_per_day": 29.3,
       "like_rate": 1.97,
       "traits": [],
-      "days": 45.1
+      "days": 45.2
     },
     {
       "id": "0HXAAEmnefU",
@@ -569,10 +582,10 @@
       "views": 1141,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 24.8,
+      "views_per_day": 24.7,
       "like_rate": 2.37,
       "traits": [],
-      "days": 46.1
+      "days": 46.2
     },
     {
       "id": "QkVviqrS7iQ",
@@ -585,7 +598,7 @@
       "views_per_day": 24.8,
       "like_rate": 2.18,
       "traits": [],
-      "days": 48.1
+      "days": 48.2
     },
     {
       "id": "ARCjYYRI9l4",
@@ -598,7 +611,7 @@
       "views_per_day": 22.1,
       "like_rate": 2.77,
       "traits": [],
-      "days": 49.0
+      "days": 49.1
     },
     {
       "id": "FxlJ4wc8hBE",
@@ -637,7 +650,7 @@
       "views_per_day": 20.4,
       "like_rate": 1.03,
       "traits": [],
-      "days": 52.1
+      "days": 52.2
     },
     {
       "id": "85KzECw7x-Q",
@@ -653,21 +666,8 @@
         "คำถาม"
       ],
       "days": 53.1
-    },
-    {
-      "id": "tdAXpagG3jc",
-      "title": "วิทเทียร์ เมืองในอะแลสกาที่ประชากรเกือบทั้งหมดอาศัยในตึกเดียว",
-      "published": "2026-11-04T19:55:02Z",
-      "privacy": "public",
-      "views": 1697,
-      "likes": 42,
-      "comments": 0,
-      "views_per_day": 31.4,
-      "like_rate": 2.47,
-      "traits": [],
-      "days": 54.1
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-28T22:25:23+00:00"
+  "fetched_at": "2026-12-28T23:39:36+00:00"
 }
