@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T18:15:24+00:00",
+  "updated_at": "2026-12-28T22:25:22+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'Cenote Angelita halocline' ไม่ได้ — openverse: HTTPError; openverse: HTTPError",
+      "seconds": 223,
+      "at": "2026-12-28T22:25:22+00:00"
+    },
     {
       "ok": true,
       "title": "เมทีโอรา อารามบนยอดเสาหินที่เคยขึ้นได้แค่ใช้ตาข่าย",
@@ -364,19 +370,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-12-03T15:21:21+00:00"
-    },
-    {
-      "ok": true,
-      "title": "ฉลามอยู่บนโลกมานานกว่าต้นไม้และวงแหวนดาวเสาร์",
-      "premise": "ความจริงที่ว่าฉลามเป็นสิ่งมีชีวิตดึกดำบรรพ์ที่ปรากฏบนโลกก่อนต้นไม้และวงแหวนดาวเสาร์",
-      "video_id": "1YCDTbwIoY4",
-      "seconds": 688,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-12-02T10:58:30+00:00"
     }
   ]
 }
