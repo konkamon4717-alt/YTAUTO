@@ -1,49 +1,49 @@
 {
   "channel": "world",
-  "checked_at": "2026-12-27T02:42:03+00:00",
+  "checked_at": "2026-12-28T03:00:00+00:00",
   "healthy": true,
   "checks": [
     {
       "name": "youtube",
       "ok": true,
       "essential": true,
-      "detail": "รอบรู้ 1นาที | ผู้ติดตาม 180 | คลิป 74",
-      "ms": 993
+      "detail": "รอบรู้ 1นาที | ผู้ติดตาม 184 | คลิป 75",
+      "ms": 539
     },
     {
       "name": "pollinations",
       "ok": true,
       "essential": true,
-      "detail": "540 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
-      "ms": 551
+      "detail": "541 โมเดล | รุ่นภาพที่ตั้งไว้ยังอยู่ครบ",
+      "ms": 473
     },
     {
       "name": "edge-tts",
       "ok": true,
       "essential": false,
       "detail": "th-TH-NiwatNeural พากย์ได้จริง (11,232 ไบต์)",
-      "ms": 569
+      "ms": 478
     },
     {
       "name": "gemini",
       "ok": true,
       "essential": false,
       "detail": "ใช้ได้ 4/4 รุ่น | ตัวแรก gemini-3.8-flash",
-      "ms": 147
+      "ms": 129
     },
     {
       "name": "kaggle",
       "ok": true,
       "essential": false,
       "detail": "เชื่อมต่อได้",
-      "ms": 1060
+      "ms": 673
     },
     {
       "name": "huggingface",
       "ok": true,
       "essential": false,
       "detail": "zerogpu-aoti/wan2-2-fp8da-aoti-faster กำลังทำงาน",
-      "ms": 157
+      "ms": 160
     }
   ]
 }
