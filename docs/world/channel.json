@@ -4,21 +4,34 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 184,
     "views": 91639,
-    "videos": 75
+    "videos": 76
   },
   "videos": [
+    {
+      "id": "gSTH0nHbx_Y",
+      "title": "วิเอลิชกา มหาวิหารใต้พิภพที่สลักจากเกลือทั้งหลัง",
+      "published": "2026-12-28T23:39:50Z",
+      "privacy": "public",
+      "views": 19,
+      "likes": 1,
+      "comments": 0,
+      "views_per_day": 76.0,
+      "like_rate": 5.26,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "wnEm9kvdN7s",
       "title": "เมทีโอรา อารามบนยอดเสาหินที่เคยขึ้นได้แค่ใช้ตาข่าย",
       "published": "2026-12-27T18:15:52Z",
       "privacy": "public",
-      "views": 1449,
+      "views": 1448,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 1183.0,
-      "like_rate": 1.79,
+      "views_per_day": 1156.9,
+      "like_rate": 1.8,
       "traits": [],
-      "days": 1.2
+      "days": 1.3
     },
     {
       "id": "hAV1OYXIOnM",
@@ -28,7 +41,7 @@
       "views": 1069,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 484.5,
+      "views_per_day": 478.7,
       "like_rate": 2.06,
       "traits": [],
       "days": 2.2
@@ -41,7 +54,7 @@
       "views": 1267,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 401.5,
+      "views_per_day": 398.1,
       "like_rate": 1.97,
       "traits": [],
       "days": 3.2
@@ -54,7 +67,7 @@
       "views": 1048,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 249.5,
+      "views_per_day": 247.9,
       "like_rate": 0.95,
       "traits": [],
       "days": 4.2
@@ -67,7 +80,7 @@
       "views": 1390,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 268.4,
+      "views_per_day": 267.1,
       "like_rate": 1.15,
       "traits": [],
       "days": 5.2
@@ -80,7 +93,7 @@
       "views": 1349,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 190.4,
+      "views_per_day": 189.6,
       "like_rate": 2.37,
       "traits": [
         "ความถี่"
@@ -108,7 +121,7 @@
       "views": 1428,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 154.0,
+      "views_per_day": 153.5,
       "like_rate": 1.12,
       "traits": [],
       "days": 9.3
@@ -121,10 +134,10 @@
       "views": 1131,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 110.4,
+      "views_per_day": 110.1,
       "like_rate": 1.59,
       "traits": [],
-      "days": 10.2
+      "days": 10.3
     },
     {
       "id": "KwbEyNffRgo",
@@ -134,7 +147,7 @@
       "views": 1400,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 125.5,
+      "views_per_day": 125.2,
       "like_rate": 1.29,
       "traits": [],
       "days": 11.2
@@ -147,10 +160,10 @@
       "views": 1345,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 105.6,
+      "views_per_day": 105.4,
       "like_rate": 1.34,
       "traits": [],
-      "days": 12.7
+      "days": 12.8
     },
     {
       "id": "sBS76XkgT7A",
@@ -160,7 +173,7 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 76.1,
+      "views_per_day": 76.0,
       "like_rate": 1.07,
       "traits": [],
       "days": 13.6
@@ -173,10 +186,10 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 63.9,
+      "views_per_day": 63.8,
       "like_rate": 1.37,
       "traits": [],
-      "days": 14.8
+      "days": 14.9
     },
     {
       "id": "-5d-1dG9j0Q",
@@ -186,7 +199,7 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 68.3,
+      "views_per_day": 68.2,
       "like_rate": 1.67,
       "traits": [],
       "days": 15.8
@@ -199,10 +212,10 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 72.3,
+      "views_per_day": 72.2,
       "like_rate": 1.07,
       "traits": [],
-      "days": 16.7
+      "days": 16.8
     },
     {
       "id": "pd_Ah4WcpoQ",
@@ -212,10 +225,10 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 58.3,
+      "views_per_day": 58.2,
       "like_rate": 0.87,
       "traits": [],
-      "days": 17.7
+      "days": 17.8
     },
     {
       "id": "ByIeNXbQJLQ",
@@ -238,7 +251,7 @@
       "views": 1296,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 64.9,
+      "views_per_day": 64.8,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
@@ -253,7 +266,7 @@
       "views": 1284,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 61.5,
+      "views_per_day": 61.4,
       "like_rate": 1.95,
       "traits": [],
       "days": 20.9
@@ -269,7 +282,7 @@
       "views_per_day": 43.1,
       "like_rate": 1.05,
       "traits": [],
-      "days": 22.1
+      "days": 22.2
     },
     {
       "id": "AgGvvsrsY1s",
@@ -282,7 +295,7 @@
       "views_per_day": 51.5,
       "like_rate": 2.18,
       "traits": [],
-      "days": 23.1
+      "days": 23.2
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -308,7 +321,7 @@
       "views_per_day": 41.6,
       "like_rate": 1.42,
       "traits": [],
-      "days": 25.3
+      "days": 25.4
     },
     {
       "id": "1YCDTbwIoY4",
@@ -321,7 +334,7 @@
       "views_per_day": 39.1,
       "like_rate": 1.93,
       "traits": [],
-      "days": 26.5
+      "days": 26.6
     },
     {
       "id": "TP583e2GUj8",
@@ -331,23 +344,10 @@
       "views": 998,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 35.8,
+      "views_per_day": 35.7,
       "like_rate": 2.51,
       "traits": [],
       "days": 27.9
-    },
-    {
-      "id": "gSTH0nHbx_Y",
-      "title": "วิเอลิชกา มหาวิหารใต้พิภพที่สลักจากเกลือทั้งหลัง",
-      "published": "2026-12-28T23:39:28Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
     },
     {
       "id": "NOBvOzaRXWs",
@@ -373,7 +373,7 @@
       "views_per_day": 38.1,
       "like_rate": 1.83,
       "traits": [],
-      "days": 30.1
+      "days": 30.2
     },
     {
       "id": "y8CNW_M0I2E",
@@ -383,7 +383,7 @@
       "views": 1224,
       "likes": 27,
       "comments": 0,
-      "views_per_day": 39.4,
+      "views_per_day": 39.3,
       "like_rate": 2.21,
       "traits": [],
       "days": 31.1
@@ -429,7 +429,7 @@
       "traits": [
         "ความลับ"
       ],
-      "days": 34.9
+      "days": 35.0
     },
     {
       "id": "1lS7W6ec_LQ",
@@ -478,10 +478,10 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 33.9,
+      "views_per_day": 33.8,
       "like_rate": 1.7,
       "traits": [],
-      "days": 38.1
+      "days": 38.2
     },
     {
       "id": "1dD1Yk9aSQ8",
@@ -491,10 +491,10 @@
       "views": 1282,
       "likes": 35,
       "comments": 0,
-      "views_per_day": 32.8,
+      "views_per_day": 32.7,
       "like_rate": 2.73,
       "traits": [],
-      "days": 39.1
+      "days": 39.2
     },
     {
       "id": "D9sSSWyd4lY",
@@ -507,7 +507,7 @@
       "views_per_day": 37.7,
       "like_rate": 1.85,
       "traits": [],
-      "days": 40.1
+      "days": 40.2
     },
     {
       "id": "UzNmZDluvYc",
@@ -517,7 +517,7 @@
       "views": 1404,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 34.2,
+      "views_per_day": 34.1,
       "like_rate": 2.14,
       "traits": [],
       "days": 41.1
@@ -559,7 +559,7 @@
       "views_per_day": 35.5,
       "like_rate": 2.04,
       "traits": [],
-      "days": 44.2
+      "days": 44.3
     },
     {
       "id": "OFKHaOL-rAs",
@@ -608,7 +608,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 22.1,
+      "views_per_day": 22.0,
       "like_rate": 2.77,
       "traits": [],
       "days": 49.1
@@ -621,10 +621,10 @@
       "views": 1168,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 23.3,
+      "views_per_day": 23.2,
       "like_rate": 1.71,
       "traits": [],
-      "days": 50.2
+      "days": 50.3
     },
     {
       "id": "qP_lhWgu-iM",
@@ -634,10 +634,10 @@
       "views": 1279,
       "likes": 19,
       "comments": 0,
-      "views_per_day": 25.0,
+      "views_per_day": 24.9,
       "like_rate": 1.49,
       "traits": [],
-      "days": 51.2
+      "days": 51.3
     },
     {
       "id": "zoHJDaCMYr8",
@@ -665,9 +665,9 @@
       "traits": [
         "คำถาม"
       ],
-      "days": 53.1
+      "days": 53.2
     }
   ],
   "analytics": null,
-  "fetched_at": "2026-12-28T23:39:36+00:00"
+  "fetched_at": "2026-12-29T00:18:09+00:00"
 }

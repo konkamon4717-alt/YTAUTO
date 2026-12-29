@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-28T23:39:35+00:00",
+  "updated_at": "2026-12-29T00:18:08+00:00",
   "runs": [
+    {
+      "ok": false,
+      "error": "RuntimeError: หาภาพสำหรับ 'Kailasa temple Ellora overview' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
+      "seconds": 570,
+      "at": "2026-12-29T00:18:08+00:00"
+    },
     {
       "ok": true,
       "title": "วิเอลิชกา มหาวิหารใต้พิภพที่สลักจากเกลือทั้งหลัง",
@@ -359,19 +365,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-12-05T20:23:34+00:00"
-    },
-    {
-      "ok": true,
-      "title": "ภูเขาไฟโอลิมปัสบนดาวอังคาร ยักษ์ใหญ่ที่สูงกว่าเอเวอเรสต์ 3 เท่า",
-      "premise": "พาไปรู้จักภูเขาไฟโอลิมปัสบนดาวอังคาร ภูเขาไฟที่ใหญ่ที่สุดในระบบสุริยะ ซึ่งมีความสูงกว่ายอดเขาเอเวอเรสต์ถึง 3 เท่า และฐานกว้างจนขอบเขาจมหายไปกับความโค้งของดาว",
-      "video_id": "7lZHCZ8oL7E",
-      "seconds": 341,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-12-04T20:51:59+00:00"
     }
   ]
 }
