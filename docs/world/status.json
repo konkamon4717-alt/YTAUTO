@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-29T00:18:08+00:00",
+  "updated_at": "2026-12-29T20:11:56+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "จันด์ เบารี บ่อน้ำเขาวงกตสามพันขั้นในอินเดีย",
+      "premise": "พาชมจันด์ เบารี บ่อน้ำขั้นบันไดโบราณในอินเดียที่ลึกเท่าตึก 13 ชั้น พร้อมบันไดเรขาคณิตสามพันห้าร้อยขั้นเพื่อกักเก็บน้ำในทะเลทราย",
+      "subject_query": "Chand Baori stepwell",
+      "video_id": "KgO6ePzvL4o",
+      "seconds": 203,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-29T20:11:56+00:00"
+    },
     {
       "ok": false,
       "error": "RuntimeError: หาภาพสำหรับ 'Kailasa temple Ellora overview' ไม่ได้ — openverse: HTTPError; openverse: HTTPError; openverse: HTTPError; openverse: HTTPError",
@@ -352,19 +367,6 @@
       "backends": {},
       "voice": "edge-tts",
       "at": "2026-12-06T20:37:15+00:00"
-    },
-    {
-      "ok": true,
-      "title": "โอลดอยโยเลงไฮ ภูเขาไฟแห่งเดียวที่พ่นลาวาสีดำและกลายเป็นสีขาว",
-      "premise": "พาไปรู้จักภูเขาไฟโอลดอยโยเลงไฮในประเทศแทนซาเนีย ภูเขาไฟแห่งเดียวในโลกที่พ่นลาวาสีดำสนิท อุณหภูมิเย็นกว่าลาวาทั่วไปถึงครึ่งหนึ่ง และเปลี่ยนเป็นสีขาวโพลนทันทีที่เย็นตัวลง",
-      "video_id": "AgGvvsrsY1s",
-      "seconds": 109,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 6,
-      "backends": {},
-      "voice": "edge-tts",
-      "at": "2026-12-05T20:23:34+00:00"
     }
   ]
 }
