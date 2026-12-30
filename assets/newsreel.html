@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<style>
+/* ทุกอย่างคำนวณจากเวลา t ที่ส่งเข้า seek() ไม่มี CSS animation เลย
+   เพราะถ่ายทีละเฟรม ถ้าปล่อยให้เบราว์เซอร์เดินเวลาเอง ภาพจะกระตุกตามความเร็วเครื่อง */
+@font-face { font-family: "Thai"; src: url("fonts/NotoSansThai.ttf"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0b1420; }
+body { font-family: "Thai", sans-serif; }
+.scene { position: absolute; inset: 0; overflow: hidden; background: var(--bg); color: var(--fg); visibility: hidden; }
+.dark   { --bg: #0b1420; --fg: #ffffff; --accent: #ffd60a; --soft: rgba(255,255,255,.09); --line: rgba(255,255,255,.10); --on: #0b1420; }
+.yellow { --bg: #ffd60a; --fg: #0b1420; --accent: #0b1420; --soft: rgba(11,20,32,.10); --line: rgba(11,20,32,.12); --on: #ffd60a; }
+.blue   { --bg: #0a3d91; --fg: #ffffff; --accent: #ffd60a; --soft: rgba(255,255,255,.13); --line: rgba(255,255,255,.12); --on: #0a3d91; }
+.paper  { --bg: #f1efe8; --fg: #0b1420; --accent: #d7261e; --soft: rgba(11,20,32,.07); --line: rgba(11,20,32,.09); --on: #ffffff; }
+.grid { position: absolute; inset: -200px;
+  background-image: linear-gradient(var(--line) 2px, transparent 2px), linear-gradient(90deg, var(--line) 2px, transparent 2px);
+  background-size: 120px 120px; }
+.ghost { position: absolute; right: -170px; bottom: 60px; width: 900px; height: 900px; opacity: .08; }
+.ghost svg { width: 100%; height: 100%; }
+/* เนื้อหาอยู่ระหว่างแถบบนกับซับ และเว้นขวาให้ปุ่มของ Shorts */
+.body { position: absolute; left: 80px; right: 110px; top: 340px; height: 1010px;
+  display: flex; flex-direction: column; justify-content: center; gap: 52px; }
+.icon { width: 210px; height: 210px; border-radius: 48px; background: var(--accent); color: var(--on);
+  display: grid; place-items: center; flex: none; }
+.icon svg { width: 126px; height: 126px; }
+svg { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.h { font-weight: 800; line-height: 1.32; letter-spacing: -.5px; text-wrap: balance; }
+.h.xl { font-size: 124px; } .h.lg { font-size: 96px; } .h.md { font-size: 88px; }
+.bar { height: 14px; width: 260px; background: var(--accent); transform-origin: left; flex: none; }
+.value { font-weight: 900; font-size: 330px; line-height: 1.1; color: var(--accent); white-space: nowrap; }
+.list { display: flex; flex-direction: column; gap: 30px; }
+.row { display: flex; align-items: center; gap: 34px; background: var(--soft); border-radius: 30px; padding: 44px 38px; }
+.row b { flex: none; width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: var(--on);
+  display: grid; place-items: center; font-size: 50px; font-weight: 800; }
+.row span { font-size: 58px; font-weight: 700; line-height: 1.35; }
+.rail { position: relative; }
+.rail .row { background: none; padding: 18px 0; }
+.rail i { position: absolute; left: 39px; top: 60px; bottom: 60px; width: 6px; background: var(--accent); transform-origin: top; opacity: .45; }
+.rail .row b { position: relative; }
+.vs { display: flex; flex-direction: column; gap: 34px; }
+.side { border-radius: 36px; padding: 42px 46px; background: var(--soft); }
+.side.hot { background: var(--accent); color: var(--on); }
+.side em { font-style: normal; font-size: 48px; font-weight: 700; opacity: .8; display: block; margin-bottom: 10px; }
+.side p { font-size: 66px; font-weight: 800; line-height: 1.35; text-wrap: balance; }
+/* แถบบนอยู่เหนือทุกฉาก */
+#top { position: absolute; left: 60px; right: 60px; top: 120px; display: flex; align-items: center; gap: 22px; z-index: 50; }
+#tag { background: #d7261e; color: #fff; font-weight: 800; font-size: 42px; padding: 8px 26px; border-radius: 12px; }
+#name { font-weight: 700; font-size: 40px; }
+#prog { position: absolute; left: 60px; right: 60px; top: 84px; display: flex; gap: 10px; z-index: 50; }
+#prog div { flex: 1; height: 9px; border-radius: 9px; background: rgba(128,138,150,.45); overflow: hidden; }
+#prog i { display: block; height: 100%; width: 0; background: #d7261e; }
+#src { position: absolute; left: 80px; top: 214px; font-size: 34px; font-weight: 600; opacity: .72; z-index: 50; }
+</style>
+<body>
+<div id="stage"></div>
+<div id="prog"></div>
+<div id="top"><div id="tag">ข่าว AI</div><div id="name"></div></div>
+<div id="src"></div>
+<script>
+// ไอคอนเส้นวาดเอง ตาราง 24x24
+const ICONS = {
+  chip: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 6V2.5M15 6V2.5M9 21.5V18M15 21.5V18M6 9H2.5M6 15H2.5M21.5 9H18M21.5 15H18"/>',
+  robot: '<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 16.5h6M1.8 13v3M22.2 13v3"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="13" r=".9"/><circle cx="15" cy="13" r=".9"/>',
+  phone: '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/>',
+  lock: '<rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2.5"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  chart: '<path d="M3 3v18h18"/><path d="M7 15l4-5 3.500 3L20 6"/><path d="M15.500 6H20v4.500"/>',
+  money: '<circle cx="12" cy="12" r="9.500"/><path d="M15 9c-.5-1.200-1.600-1.800-3-1.800-1.700 0-3 .9-3 2.300 0 3.200 6.200 1.600 6.200 4.900 0 1.500-1.400 2.400-3.200 2.400-1.600 0-2.900-.7-3.300-2M12 5.500v13"/>',
+  people: '<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.800 3.500 5.500"/>',
+  globe: '<circle cx="12" cy="12" r="9.500"/><path d="M2.500 12h19M12 2.500c2.600 2.700 4 6 4 9.500s-1.400 6.800-4 9.500c-2.600-2.700-4-6-4-9.500s1.400-6.800 4-9.500z"/>',
+  warning: '<path d="M12 3L1.800 20.500h20.400z"/><path d="M12 10v4.500M12 17.500v.1"/>',
+  bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  code: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15"/>',
+  game: '<rect x="2" y="7" width="20" height="11" rx="5.500"/><path d="M7.500 10.500v4M5.500 12.500h4M15.500 11.500v.1M18 13.500v.1"/>',
+  health: '<path d="M12 21S3 15.500 3 9a4.800 4.800 0 0 1 9-2.300A4.800 4.800 0 0 1 21 9c0 6.500-9 12-9 12z"/><path d="M7 12h2.500l1.500-3 2 5 1.300-2H17"/>',
+  book: '<path d="M12 6c-2-1.600-5-2-9-2v14c4 0 7 .4 9 2 2-1.600 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/>',
+  question: '<circle cx="12" cy="12" r="9.500"/><path d="M9.200 9.300c.2-1.600 1.300-2.500 2.900-2.500s2.900 1 2.900 2.500c0 2.200-3 2.300-3 4.500M12 17v.1"/>',
+};
+const LOOKS = { headline: ["dark", "blue"], stat: ["yellow"], points: ["paper", "dark"],
+  steps: ["blue", "paper"], versus: ["dark", "blue"], takeaway: ["yellow"] };
+const WIPES = ["up", "left", "circle"];
+
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const out = (x) => 1 - Math.pow(1 - clamp(x), 4);
+const back = (x) => { x = clamp(x); return 1 + 2.2 * Math.pow(x - 1, 3) + 1.2 * Math.pow(x - 1, 2); };
+const esc = (s) => { const d = document.createElement("div"); d.textContent = s ?? ""; return d.innerHTML; };
+const svg = (name) => `<svg viewBox="0 0 24 24">${ICONS[name] || ICONS.chip}</svg>`;
+let scenes = [];
+
+function markup(s) {
+  const icon = `<div class="icon" data-in="pop" data-d="0">${svg(s.icon)}</div>`;
+  const h = (size, d) => `<div class="h ${size}" data-in="rise" data-d="${d}">${esc(s.heading)}</div>`;
+  const bar = `<div class="bar" data-in="grow" data-d=".25"></div>`;
+  const rows = (s.items || []).map((x, i, all) =>
+    // ข้อย่อยทยอยขึ้นตามเวลาที่พูดถึง ไม่โผล่มาพร้อมกันหมด
+    `<div class="row" data-in="side" data-d="${(0.35 + i * (s.length * 0.62) / all.length).toFixed(2)}"><b>${i + 1}</b><span>${esc(x)}</span></div>`).join("");
+  switch (s.kind) {
+    case "stat": return `<div class="value" data-in="count" data-d=".05">${esc(s.value)}</div>${bar}${h("lg", .3)}`;
+    case "points": return `${icon}${h("md", .1)}<div class="list">${rows}</div>`;
+    case "steps": return `${h("md", 0)}<div class="list rail"><i data-in="drop" data-d=".4"></i>${rows}</div>`;
+    case "versus": return `${h("md", 0)}<div class="vs">
+      <div class="side" data-in="side" data-d=".3"><em>${esc(s.left.title)}</em><p>${esc(s.left.text)}</p></div>
+      <div class="side hot" data-in="side" data-d="${(s.length * .45).toFixed(2)}"><em>${esc(s.right.title)}</em><p>${esc(s.right.text)}</p></div></div>`;
+    case "takeaway": return `${icon}${h("xl", .12)}${bar}`;
+    default: return `${icon}${h("xl", .08)}${bar}`;
+  }
+}
+
+function setup(data) {
+  document.getElementById("name").textContent = data.channel;
+  document.getElementById("src").textContent = "ที่มา: " + data.source;
+  const used = {};
+  let previous = "";
+  data.scenes.forEach((s, i) => {
+    const looks = LOOKS[s.kind] || ["dark"];
+    used[s.kind] = (used[s.kind] || 0) + 1;
+    let look = looks[(used[s.kind] - 1) % looks.length];
+    if (look === previous) look = looks.find((x) => x !== previous) || "dark";
+    previous = look;
+    const el = document.createElement("div");
+    el.className = "scene " + look;
+    el.style.zIndex = i + 1;
+    el.innerHTML = `<div class="grid"></div><div class="ghost">${svg(s.icon)}</div><div class="body">${markup(s)}</div>`;
+    document.getElementById("stage").append(el);
+    document.getElementById("prog").insertAdjacentHTML("beforeend", "<div><i></i></div>");
+    // ข้อความยาวกว่าที่ออกแบบไว้ย่อลงจนพอดี ดีกว่าล้นไปทับซับ
+    const body = el.querySelector(".body");
+    const fits = () => body.scrollHeight <= body.clientHeight + 1 && body.scrollWidth <= body.clientWidth + 1;
+    const texts = [...body.querySelectorAll(".h, .value, .row span, .side p")];
+    for (let n = 0; n < 24 && !fits(); n++)
+      texts.forEach((t) => { t.style.fontSize = parseFloat(getComputedStyle(t).fontSize) * 0.95 + "px"; });
+    const parts = [...el.querySelectorAll("[data-in]")].map((node) => ({
+      node, how: node.dataset.in, d: +node.dataset.d, text: node.textContent }));
+    const strokes = [...el.querySelectorAll(".icon svg *")].map((node) => ({ node, len: node.getTotalLength() }));
+    scenes.push({ ...s, el, parts, strokes, look, fits: fits(), wipe: WIPES[i % WIPES.length],
+      grid: el.querySelector(".grid"), ghost: el.querySelector(".ghost") });
+  });
+  return scenes.filter((s) => !s.fits).map((s) => s.heading);
+}
+
+function part(p, lt) {
+  const x = lt - p.d, st = p.node.style;
+  if (p.how === "pop") { st.opacity = clamp(x / .15); st.transform = `scale(${.4 + .6 * back(x / .5)}) rotate(${(1 - out(x / .6)) * -14}deg)`; }
+  else if (p.how === "rise") { st.opacity = clamp(x / .22); st.transform = `translateY(${(1 - out(x / .55)) * 90}px)`; }
+  else if (p.how === "side") { st.opacity = clamp(x / .2); st.transform = `translateX(${(1 - out(x / .5)) * 160}px)`; }
+  else if (p.how === "grow") st.transform = `scaleX(${out(x / .6)})`;
+  else if (p.how === "drop") st.transform = `scaleY(${out(x / 1.2)})`;
+  else if (p.how === "count") {
+    st.opacity = clamp(x / .12);
+    st.transform = `scale(${.7 + .3 * back(x / .55)})`; st.transformOrigin = "left center";
+    // นับเลขขึ้นจนถึงค่าจริง แล้วใส่ข้อความเดิมกลับทั้งก้อน เลขสุดท้ายจึงตรงกับบทเสมอ
+    const k = out(x / .9);
+    p.node.textContent = k >= .995 ? p.text : p.text.replace(/\d[\d,]*(\.\d+)?/, (n) => {
+      const digits = (n.split(".")[1] || "").length;
+      const v = (parseFloat(n.replace(/,/g, "")) * k).toFixed(digits);
+      return n.includes(",") ? (+v).toLocaleString("en-US") : v;
+    });
+  }
+}
+
+const WIPE = .38;
+function seek(t) {
+  let top = scenes[0];
+  scenes.forEach((s, i) => {
+    const lt = t - s.start, next = scenes[i + 1];
+    // ฉากเก่าค้างไว้ข้างหลังจนฉากใหม่กวาดทับเสร็จ ไม่มีเฟรมว่างคั่น
+    const live = lt >= 0 && (!next || t < next.start + WIPE);
+    s.el.style.visibility = live ? "visible" : "hidden";
+    document.querySelectorAll("#prog i")[i].style.width = clamp(lt / s.length) * 100 + "%";
+    if (!live) return;
+    if (lt >= WIPE / 2) top = s;
+    const w = i === 0 ? 1 : out(lt / WIPE);
+    s.el.style.clipPath = w >= 1 ? "none" : s.wipe === "up" ? `inset(${(1 - w) * 100}% 0 0 0)`
+      : s.wipe === "left" ? `inset(0 0 0 ${(1 - w) * 100}%)` : `circle(${w * 115}% at 50% 45%)`;
+    // พื้นหลังไหลตลอด ฉากที่คำขึ้นครบแล้วจะได้ไม่นิ่งเป็นสไลด์
+    s.grid.style.transform = `translate(${(t * 26) % 120}px, ${(t * 40) % 120}px)`;
+    s.ghost.style.transform = `translateY(${-lt * 14}px) rotate(${-8 + lt * 2.4}deg)`;
+    s.el.querySelector(".body").style.transform = `scale(${1 + .012 * lt})`;
+    s.parts.forEach((p) => part(p, lt));
+    s.strokes.forEach((k) => { k.node.style.strokeDasharray = k.len; k.node.style.strokeDashoffset = k.len * (1 - out((lt - .15) / .8)); });
+  });
+  const light = top.look === "paper" || top.look === "yellow";
+  document.getElementById("name").style.color = document.getElementById("src").style.color = light ? "#0b1420" : "#fff";
+}
+</script>
+</body>
+</html>

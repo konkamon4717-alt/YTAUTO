@@ -71,10 +71,40 @@ def _clean(text: str) -> str:
 
 # ---------- คลังภาพแต่ละแห่ง ----------
 
+BUSY_WAITS = (3, 8, 20)
+_overloaded: set[str] = set()
+
+
+def _wiki_query(site: str, params: dict) -> dict:
+    """เรียก API ของ Wikimedia โดยรอแล้วลองใหม่เมื่อระบบค้นหายุ่ง
+
+    ตอนยุ่งมันตอบ 200 พร้อม error ข้างใน ไม่ใช่รหัส 5xx ของเดิมจึงอ่านว่า "ไม่มีภาพ"
+    แล้วทิ้งทั้งคลิป ทั้งที่เรื่องนั้นมีภาพเป็นร้อย
+    """
+    # เคยรอจนครบแล้วยังยุ่ง แปลว่าล่มยาว รอบถัดไปถามครั้งเดียวพอ ไม่งั้นรวมทุกคำค้นแล้ว
+    # รอเป็นสิบนาทีจนชนเวลาจำกัดของ GitHub
+    for wait in ((None,) if site in _overloaded else (*BUSY_WAITS, None)):
+        r = requests.get(f"https://{site}/w/api.php", timeout=TIMEOUT,
+                         headers={"User-Agent": UA},
+                         params={"action": "query", "format": "json", **params})
+        busy = r.status_code in (429, 503)
+        if not busy:
+            r.raise_for_status()
+            data = r.json()
+            code = (data.get("error") or {}).get("code", "")
+            if not code:
+                _overloaded.discard(site)
+                return data
+            if "busy" not in code and code not in ("ratelimited", "maxlag"):
+                raise RuntimeError(f"{site}: {code}")
+        if wait is None:
+            _overloaded.add(site)
+            raise RuntimeError(f"{site}: ยุ่งเกินไป")
+        time.sleep(wait)
+
+
 def _wikimedia(query: str) -> list[dict]:
-    r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=TIMEOUT,
-                     headers={"User-Agent": UA}, params={
-        "action": "query", "format": "json",
+    data = _wiki_query("commons.wikimedia.org", {
         "generator": "search",
         # filetype:bitmap กัน svg และไฟล์เสียงที่หลุดมาในผลค้นหา
         # ปฏิเสธตั้งแต่ต้นทางได้ผลกว่ามากองกรองชื่อไฟล์ทีหลัง เพราะ Commons
@@ -82,13 +112,40 @@ def _wikimedia(query: str) -> list[dict]:
         "gsrsearch": (f"{query} filetype:bitmap "
                       "-map -diagram -chart -painting -engraving -drawing "
                       "-lithograph -poster -stamp -manuscript -logo"),
-        "gsrnamespace": 6, "gsrlimit": 12,
+        "gsrnamespace": 6, "gsrlimit": 40,
         "prop": "imageinfo",
         "iiprop": "url|size|extmetadata",
         "iiurlwidth": 1600,
     })
-    r.raise_for_status()
-    pages = (r.json().get("query") or {}).get("pages") or {}
+    return _wiki_hits(data)
+
+
+def _wikipedia(query: str) -> list[dict]:
+    """ภาพในบทความวิกิพีเดียและหมวดหมู่ Commons ของเรื่องนั้น ไม่ผ่านระบบค้นหาที่ยุ่งบ่อย
+
+    ได้ผลเฉพาะคำที่ตรงกับชื่อบทความ ซึ่งคำค้นหัวเรื่องหลักมักตรงพอดี
+    """
+    info = {"prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1600}
+    hits = _wiki_hits(_wiki_query("en.wikipedia.org", {
+        "titles": query, "redirects": 1, "generator": "images", "gimlimit": 40, **info}))
+
+    pages = _wiki_query("en.wikipedia.org", {
+        "titles": query, "redirects": 1, "prop": "pageprops"})["query"]["pages"]
+    item = next(iter(pages.values())).get("pageprops", {}).get("wikibase_item")
+    if not item:
+        return hits
+    claims = _wiki_query("www.wikidata.org", {
+        "action": "wbgetclaims", "entity": item, "property": "P373"}).get("claims") or {}
+    if claims.get("P373"):
+        category = claims["P373"][0]["mainsnak"]["datavalue"]["value"]
+        hits += _wiki_hits(_wiki_query("commons.wikimedia.org", {
+            "generator": "categorymembers", "gcmtitle": f"Category:{category}",
+            "gcmtype": "file", "gcmlimit": 50, **info}))
+    return hits
+
+
+def _wiki_hits(data: dict) -> list[dict]:
+    pages = (data.get("query") or {}).get("pages") or {}
 
     out = []
     for page in pages.values():
@@ -96,13 +153,21 @@ def _wikimedia(query: str) -> list[dict]:
         meta = info.get("extmetadata") or {}
         if info.get("width", 0) < MIN_WIDTH:
             continue
+        # บทความวิกิพีเดียอาจมีภาพที่ไม่ใช่สัญญาอนุญาตเสรี ซึ่งเอามาใช้ต่อไม่ได้
+        if meta.get("NonFree", {}).get("value") == "true":
+            continue
+        # ลิงก์มีพารามิเตอร์ติดตามต่อท้ายซึ่งต่างกันตามเว็บที่ถาม ต้องตัดออก
+        # ไม่งั้นภาพเดียวกันจากสองคลังจะดูเป็นคนละภาพแล้วถูกใช้ซ้ำ
+        url = (info.get("thumburl") or info.get("url") or "").split("?")[0]
+        if not (info.get("url") or "").split("?")[0].lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff")):
+            continue
         author = _clean(meta.get("Artist", {}).get("value", "")) or "Wikimedia Commons"
         licence = _clean(meta.get("LicenseShortName", {}).get("value", "")) or "ดูที่ต้นทาง"
         out.append({
-            "url": info.get("thumburl") or info.get("url"),
+            "url": url,
             # Commons ใช้ขนาดภาพย่อมาตรฐานชุดหนึ่ง เปลี่ยนตัวเลขในลิงก์เป็น 500 ได้ภาพเล็กพอให้ AI ดู
             # เดิมแทนเฉพาะ "1600px" แต่ลิงก์จริงใช้ขนาดอื่น เลยได้ไฟล์เต็มขนาดหลาย MB มาแทน
-            "thumb": re.sub(r"/\d+px-", "/500px-", info.get("thumburl") or "") or None,
+            "thumb": re.sub(r"/\d+px-", "/500px-", url) or None,
             "title": page.get("title", "").replace("File:", ""),
             "author": author[:80],
             "license": licence,
@@ -160,12 +225,29 @@ def _nasa(query: str) -> list[dict]:
     return out
 
 
-# เรียงตามโอกาสได้ "ภาพถ่ายที่ดูดีบนคลิปสั้น" ไม่ใช่ตามขนาดคลัง
-# Commons ใหญ่กว่ามากแต่เก็บทุกอย่างปนกัน ค้นคำว่า ocean current แล้วได้
-# แผนผังลูกศรกับแผนที่ปี 1943 มาก่อนภาพทะเลจริง ซึ่งคนเลื่อนผ่านทันที
-# Openverse รวมภาพถ่ายจาก Flickr และพิพิธภัณฑ์ไว้ จึงได้ภาพถ่ายจริงบ่อยกว่า
-# (ทดสอบแล้วยิงติดกันแปดครั้งไม่โดนจำกัดอัตรา)
-SOURCES = (("openverse", _openverse), ("wikimedia", _wikimedia), ("nasa", _nasa))
+# Openverse ได้ภาพถ่ายสวยกว่าแต่ค้นแบบไม่ล็อกอินได้แค่สิบครั้งต่อวัน (ดูจาก header ของมันเอง)
+# ตอนเป็นคลังแรก โควตาหมดตั้งแต่ครึ่งคลิป ฉากที่เหลือได้ error แล้วทั้งคลิปล้ม
+# จึงเป็นตัวสำรอง เรียกเฉพาะตอนคลังอื่นได้ภาพใหม่ไม่พอ
+SOURCES = (("wikipedia", _wikipedia), ("wikimedia", _wikimedia), ("nasa", _nasa),
+           ("openverse", _openverse))
+LIMITED = {"openverse"}
+ENOUGH = 3             # มีตัวเลือกใหม่เท่านี้แล้วไม่ต้องเปลืองโควตาของคลังที่จำกัด
+
+_cache: dict[tuple[str, str], list[dict]] = {}
+_exhausted: set[str] = set()
+
+
+def _search(name: str, search, term: str) -> list[dict]:
+    """ค้นแบบจำผลไว้ คำเดียวกันถูกค้นซ้ำหลายฉากในคลิปเดียว"""
+    key = (name, term.lower())
+    if key not in _cache:
+        try:
+            _cache[key] = [h for h in search(term) if h["url"]]
+        except requests.HTTPError as exc:
+            if exc.response is not None and exc.response.status_code in (401, 403, 429):
+                _exhausted.add(name)   # โควตาหมด ยิงต่อก็ได้คำตอบเดิม
+            raise
+    return _cache[key]
 
 
 # ---------- จัดภาพให้เป็นจอตั้ง ----------
@@ -401,10 +483,14 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
         # รวมผลจากทุกคลังก่อนแล้วค่อยให้ AI เลือก ไม่หยุดที่คลังแรกที่เจออะไรก็ได้
         pool = []
         for name, search in SOURCES:
-            if name not in allowed:
+            if name not in allowed or name in _exhausted:
+                continue
+            if name in LIMITED and len(pool) >= ENOUGH:
                 continue
             try:
-                hits = [h for h in search(term) if h["url"]]
+                # ตัดภาพที่ใช้แล้วออกก่อนหยิบสี่ใบแรก ไม่งั้นพอผ่านไปสี่ฉาก
+                # สี่ใบแรกจะเป็นภาพเก่าทั้งหมดแล้วเข้าใจผิดว่าคลังไม่มีภาพเหลือ
+                hits = [h for h in _search(name, search, term) if h["url"] not in used]
             except Exception as exc:  # noqa: BLE001 - คลังล่มไม่ควรทำให้ทั้งคลิปพัง
                 problems.append(f"{name}: {type(exc).__name__}")
                 continue
@@ -460,7 +546,7 @@ def fetch(query: str, out_path, cfg: dict, used: set[str] | None = None,
         problems.append(f"'{term}': ไม่มีภาพที่ตรงเรื่อง")
 
     # คนเรียกอยากลองวิดีโอทั่วไปก่อนใช้ภาพซ้ำ คืน None ให้ไปลองเอง แล้วค่อยมาเรียก fallback
-    if not reuse and vision_answered:
+    if not reuse and (vision_answered or not first_unchecked):
         return None
     return fallback(query, out_path, cfg, approved, vision_answered, first_unchecked, problems)
 
@@ -505,7 +591,11 @@ def fallback(query: str, out_path, cfg: dict, approved: list[dict],
         print(f"      เตือน: ตรวจภาพไม่ได้ ใช้ภาพจากคะแนนคำค้นสำหรับ '{query}'")
         return first_unchecked
 
-    raise RuntimeError(f"หาภาพสำหรับ '{query}' ไม่ได้ — {'; '.join(problems[:4])}")
+    # เดิมหยุดทั้งคลิปตรงนี้ ฉากเดียวหาภาพไม่ได้ก็ไม่มีคลิปทั้งวัน
+    # คืนฉากเรียบแทน แล้วให้คนเรียกตัดสินว่าฉากเรียบเยอะจนควรเปลี่ยนเรื่องไหม
+    print(f"      หาภาพสำหรับ '{query}' ไม่ได้ — {'; '.join(problems[:4])}")
+    _plain_card(out_path, width, height)
+    return {"url": "", "title": "", "author": "", "license": "", "source": "", "via": "card"}
 
 
 def _plain_card(out_path, width: int, height: int) -> None:

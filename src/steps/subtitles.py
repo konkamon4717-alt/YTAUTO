@@ -9,7 +9,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main,{font},{size},{primary},{outline_colour},&H64000000,1,0,1,{outline},2,{align},80,80,{margin_v},1
+Style: Main,{font},{size},{primary},{outline_colour},&H64000000,1,0,{border},{outline},{shadow},{align},80,80,{margin_v},1
 Style: Hook,{font},{hook_size},&H0000E5FF,&H00000000,&H64000000,1,0,1,{outline},3,8,70,70,330,1
 Style: Mark,{font},44,&H00FFFFFF,&H00000000,&H64000000,1,0,1,3,0,7,60,60,90,1
 
@@ -34,6 +34,8 @@ def _as_line(words: list[dict]) -> dict:
         "start": words[0]["start"],
         "end": words[-1]["end"],
         "text": "".join(w["text"] for w in words).strip(),
+        # เวลาของแต่ละคำนับจากต้นบรรทัด คนเรียกเลื่อนทั้งบรรทัดได้โดยไม่ต้องแก้ทีละคำ
+        "words": [(w["text"], w["start"] - words[0]["start"]) for w in words],
     }
 
 
@@ -188,13 +190,39 @@ def from_phrases(segments: list[dict], max_chars: int) -> list[dict]:
         at = seg["start"]
         for piece in pieces:
             width = span * len(piece) / total
-            lines.append({"text": piece, "start": at, "end": at + width})
+            # เกลี่ยเวลารายคำแบบเดียวกัน ซับจะได้เปลี่ยนสีตามเสียงแม้ใช้ตัวพากย์สำรอง
+            words, done = [], 0
+            for word in _words(piece):
+                words.append((word, width * done / len(piece)))
+                done += len(word)
+            lines.append({"text": piece, "start": at, "end": at + width, "words": words})
             at += width
     return [line for line in lines if line["text"]]
 
 
 # ตัวหนังสือโตจาก 70% เป็นเต็มขนาดใน 0.11 วินาที ดูเหมือนคำเด้งขึ้นตามเสียง
 POP = r"{\fscx70\fscy70\t(0,110,\fscx100\fscy100)}"
+
+
+SPOKEN = r"{\1c&H0AD6FF&}"     # เหลืองของช่อง (ASS เรียงสีเป็น BGR)
+UNSPOKEN = r"{\1c&HFFFFFF&}"
+
+
+def _word_events(line: dict, end: float) -> list[tuple[float, float, str]]:
+    """แตกบรรทัดเป็นช่วงตามคำที่กำลังพูด คำนั้นเป็นสีเหลือง สายตาจะตามเสียงโดยไม่ต้องอ่านเอง"""
+    words = line.get("words") or []
+    if len(words) < 2:
+        return [(line["start"], end, POP + line["text"])]
+    marks = [line["start"] + at for _, at in words] + [end]
+    marks[0] = line["start"]
+    out = []
+    for i in range(len(words)):
+        if marks[i + 1] - marks[i] < 0.02:
+            continue
+        text = "".join((SPOKEN if j == i else UNSPOKEN) + word for j, (word, _) in enumerate(words))
+        # เด้งเฉพาะตอนบรรทัดขึ้นใหม่ ถ้าเด้งทุกคำทั้งบรรทัดจะสั่น
+        out.append((marks[i], marks[i + 1], (POP if not out else "") + text))
+    return out
 
 
 def write_ass(lines: list[dict], out_path, cfg: dict, hook: str = "") -> None:
@@ -207,7 +235,7 @@ def write_ass(lines: list[dict], out_path, cfg: dict, hook: str = "") -> None:
     sub = cfg["subtitles"]
     pop = sub.get("style") == "pop"
     body = HEADER.format(
-        align=5 if pop else 2,
+        align=5 if pop and sub.get("position") != "lower" else 2,
         hook_size=round(sub["font_size"] * 1.15),
         width=cfg["video"]["width"],
         height=cfg["video"]["height"],
@@ -216,6 +244,9 @@ def write_ass(lines: list[dict], out_path, cfg: dict, hook: str = "") -> None:
         primary=sub["primary_color"],
         outline_colour=sub["outline_color"],
         outline=sub["outline"],
+        # 3 = แถบทึบรองหลังตัวหนังสือ โดย outline กลายเป็นระยะขอบของแถบ
+        border=3 if sub.get("box") else 1,
+        shadow=0 if sub.get("box") else 2,
         margin_v=sub["margin_v"],
     )
 
@@ -229,11 +260,9 @@ def write_ass(lines: list[dict], out_path, cfg: dict, hook: str = "") -> None:
         text = line["text"].replace("\n", " ")
         # ลำดับ field ต้องตรงกับ Format: Layer,Start,End,Style,Name,MarginL,MarginR,Effect,Text
         # ใส่เกินมาหนึ่งช่องเมื่อไหร่ ค่าที่เกินจะไหลไปโผล่เป็นตัวอักษรหน้าซับ
-        if pop:
-            text = POP + text
-        events.append(
-            f"Dialogue: 0,{_timestamp(line['start'])},{_timestamp(end)},Main,,0,0,,{text}"
-        )
+        pieces = _word_events(line, end) if pop else [(line["start"], end, text)]
+        events += [f"Dialogue: 0,{_timestamp(a)},{_timestamp(b)},Main,,0,0,,{piece}"
+                   for a, b, piece in pieces]
 
     if hook and sub.get("hook"):
         # อยู่บนสุดของจอ ไม่ชนซับกลางจอ และหายไปก่อนเนื้อเรื่องจริงจังเริ่ม

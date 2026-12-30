@@ -208,6 +208,11 @@ def join_with_transitions(paths: list[Path], out_path: Path, cfg: dict) -> list[
     return cuts
 
 
+def still(video: Path, at: float, out_path: Path) -> None:
+    _run(["ffmpeg", "-y", "-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1",
+          "-q:v", "2", str(out_path)])
+
+
 def whoosh_track(cuts: list[float], total: float, out_path: Path) -> None:
     """เสียงลมวูบสั้น ๆ ตรงทุกจุดเปลี่ยนช็อต สังเคราะห์เองจากเสียงรบกวน ไม่ต้องมีไฟล์เสียง"""
     parts = [f"anullsrc=r=44100:cl=stereo,atrim=0:{total:.3f}[base]"]

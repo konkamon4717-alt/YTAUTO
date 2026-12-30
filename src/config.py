@@ -90,7 +90,7 @@ def local_path() -> Path:
     return channel_dir() / "config.local.yaml"
 
 
-def load() -> dict:
+def load(fmt: str | None = None) -> dict:
     """อ่าน config.yaml ของช่อง แล้วทับด้วย config.local.yaml ถ้ามี
 
     แยกเป็นสองไฟล์เพราะห้องควบคุมต้องเขียนค่ากลับได้ แต่ PyYAML เขียนกลับแล้ว
@@ -105,6 +105,11 @@ def load() -> dict:
     if local.exists():
         with open(local, encoding="utf-8") as fh:
             cfg = _merge(cfg, yaml.safe_load(fh) or {})
+
+    # รูปแบบคลิปพิเศษของช่อง เช่น ข่าว AI เก็บเฉพาะค่าที่ต่างจากปกติ
+    if fmt:
+        with open(channel_dir() / "formats" / f"{fmt}.yaml", encoding="utf-8") as fh:
+            cfg = _merge(cfg, yaml.safe_load(fh))
 
     cfg["_channel"] = _current
     return cfg

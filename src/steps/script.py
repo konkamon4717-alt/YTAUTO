@@ -19,6 +19,7 @@ SCHEMA = {
         "character_sheet": {"type": "string"},
         "thumbnail_text": {"type": "string"},
         "subject_query": {"type": "string"},
+        "category": {"type": "string"},
         "scenes": {
             "type": "array",
             "items": {
@@ -129,7 +130,12 @@ def _post(url: str, *, headers: dict, payload: dict, timeout: int) -> dict:
     raise RuntimeError(last)
 
 
-def _gemini(prompt: str, cfg: dict) -> dict:
+def ask(prompt: str, schema: dict, cfg: dict, temperature: float) -> dict:
+    """ถาม Gemini ด้วยโครงคำตอบที่กำหนดเอง ใช้กับงานที่ไม่ใช่การเขียนบทแบบปกติ"""
+    return _gemini(prompt, cfg, schema, temperature)
+
+
+def _gemini(prompt: str, cfg: dict, schema: dict = SCHEMA, temperature: float = 1.1) -> dict:
     """ลองทีละรุ่นจนกว่าจะได้
 
     รุ่นเรือธงติด 503 "high demand" บ่อยมาก เจอมาแล้วหลายครั้งรวมถึงตอนที่
@@ -139,14 +145,14 @@ def _gemini(prompt: str, cfg: dict) -> dict:
     errors = []
     for model in cfg["llm"]["models"]:
         try:
-            return _gemini_once(prompt, model)
+            return _gemini_once(prompt, model, schema, temperature)
         except Exception as exc:  # noqa: BLE001 - ลองรุ่นถัดไป
             errors.append(f"{model}: {str(exc)[:90]}")
             print(f"      gemini/{model} ไม่ได้ — ลองรุ่นถัดไป")
     raise RuntimeError("ทุกรุ่นของ Gemini ใช้ไม่ได้: " + " | ".join(errors))
 
 
-def _gemini_once(prompt: str, model: str) -> dict:
+def _gemini_once(prompt: str, model: str, schema: dict, temperature: float) -> dict:
     payload = _post(
         ENDPOINT.format(model=model),
         # ส่งคีย์ทาง header ไม่ใช่ ?key= เพราะค่าใน URL จะติดไปกับข้อความ error และ log
@@ -154,9 +160,9 @@ def _gemini_once(prompt: str, model: str) -> dict:
         payload={
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 1.1,
+                "temperature": temperature,
                 "responseMimeType": "application/json",
-                "responseSchema": SCHEMA,
+                "responseSchema": schema,
             },
         },
         timeout=180,
@@ -393,6 +399,7 @@ def generate(cfg: dict, avoid: list[str]) -> dict:
     scenes = cfg["images"]["scenes"]
     chars = max(40, round(cfg["video"]["target_seconds"] * 10 / scenes))
 
+    category = _next_category(cfg)
     prompt = _brief(cfg).format(
         chars=chars,
         target=cfg["video"]["target_seconds"],
@@ -401,6 +408,7 @@ def generate(cfg: dict, avoid: list[str]) -> dict:
         locales=", ".join(cfg["upload"]["localizations"]),
         avoid=avoid_text,
         winners=_top_titles(),
+        category=category,
     )
 
     titles, subjects = past_topics()
@@ -409,12 +417,27 @@ def generate(cfg: dict, avoid: list[str]) -> dict:
         story = _write(prompt + _banned_block(banned), cfg)
         same = duplicate_of(story, titles, subjects)
         if not same:
+            story["category"] = category
             return story
         print(f"      เรื่อง '{story['title']}' ซ้ำกับ '{same}' — เขียนใหม่")
         banned.append(f"{story['title']} (ซ้ำกับ {same})")
     # ซ้ำสามรอบติดแปลว่าโจทย์ตันจริง ๆ ยอมลงดีกว่าไม่มีคลิปเลย แต่บอกไว้ให้เห็นใน log
     print("      เตือน: เขียนใหม่สามรอบยังซ้ำ ใช้เรื่องล่าสุด")
     return story
+
+
+def _next_category(cfg: dict) -> str:
+    """หมวดที่ไม่ได้ลงมานานที่สุด
+
+    ปล่อยให้ AI เลือกเองได้แต่สถานที่แปลกทุกวัน เพราะมันดูจากชื่อคลิปที่วิวดี
+    ซึ่งเป็นสถานที่แปลกทั้งหมดอยู่แล้ว วนอยู่ที่เดิมจนไม่รู้ว่าหมวดอื่นดีกว่าไหม
+    """
+    choices = cfg.get("categories") or []
+    if not choices:
+        return ""
+    from .. import state
+    past = [p.get("category") for p in state.load()["published"]]
+    return min(choices, key=lambda c: len(past) - past[::-1].index(c) if c in past else 0)
 
 
 def _banned_block(banned: list[str]) -> str:

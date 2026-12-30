@@ -79,7 +79,7 @@ def fetch(query: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict
     for term in terms:
         try:
             hits = [h for h in _search(term)
-                    if h["url"] not in used and h["duration"] >= min(seconds, 4) and h["thumb"]]
+                    if h["url"] not in used and h["duration"] >= seconds and h["thumb"]]
         except Exception as exc:  # noqa: BLE001
             print(f"      ค้นวิดีโอไม่ได้: {str(exc)[:60]}")
             return None
@@ -94,6 +94,8 @@ def fetch(query: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict
         hit = hits[pick]
         try:
             _render(hit["url"], seconds, out_clip, out_still, cfg)
+            if _brightness(out_still) < MIN_BRIGHTNESS:
+                raise RuntimeError("วิดีโอมืดเกินไป บนมือถือจะเห็นเป็นจอดำ")
         except Exception as exc:  # noqa: BLE001
             print(f"      ใช้วิดีโอไม่ได้: {str(exc)[:80]}")
             continue
@@ -101,6 +103,15 @@ def fetch(query: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict
         print(f"      ได้วิดีโอ: {hit['title'][:50]}")
         return hit
     return None
+
+
+MIN_BRIGHTNESS = 35     # จาก 255
+
+
+def _brightness(image: Path) -> int:
+    """ความสว่างเฉลี่ยของภาพ ย่อเหลือพิกเซลเดียวแล้วอ่านค่า"""
+    return subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(image), "-vf", "scale=1:1:flags=area,format=gray",
+                           "-f", "rawvideo", "-"], capture_output=True, check=True).stdout[0]
 
 
 def _render(url: str, seconds: float, out_clip: Path, out_still: Path, cfg: dict) -> None:

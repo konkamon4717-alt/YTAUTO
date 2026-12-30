@@ -5,7 +5,7 @@ import shutil
 import sys
 import time
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import config, state, status
@@ -85,7 +85,12 @@ class TooLong(RuntimeError):
 def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, dict, dict]:
     work.mkdir(parents=True, exist_ok=True)
 
-    if story is None:
+    is_news = cfg.get("format") == "ainews"
+    if story is None and is_news:
+        from .steps import news
+        print("[1/6] หาข่าว AI ล่าสุด...")
+        story = news.generate(cfg)
+    elif story is None:
         print("[1/6] ให้ Gemini คิดเรื่อง...")
         story = script.generate(cfg, state.recent_premises() + cfg.get("_avoid_extra", []))
     else:
@@ -146,6 +151,9 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
         raise TooLong(
             f"ยาวเกิน ({total:.1f}s > {cfg['video']['hard_max_seconds']}s)", total)
 
+    if is_news:
+        return _finish_news(story, scene_durations, voice_parts, scene_lines, voice_backend, cfg, work)
+
     scenes = story["scenes"]
 
     # ช่องที่เล่าเรื่องจริงใช้ภาพที่ AI วาดไม่ได้ เพราะเป็นการสร้างภาพปลอม
@@ -162,6 +170,12 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
     weak = 0   # ฉากที่ต้องใช้ภาพซ้ำหรือพื้นเรียบ
     from .steps import stockvideo
     use_video = from_stock and cfg["images"].get("video", False) and stockvideo.available()
+    allowed_weak = len(scenes) * cfg["images"].get("max_weak_ratio", 1.0)
+
+    # ช่องที่ห้ามภาพซ้ำ ฉากปิดใช้ภาพของฉากสุดท้ายซ้ำไม่ได้ จึงยืดฉากสุดท้ายให้ยาวถึงจบคลิปแทน
+    hold_last = bool(closing) and from_stock and not cfg["images"].get("allow_reuse", True)
+    if hold_last:
+        scene_durations = [*scene_durations[:-1], scene_durations[-1] + outro_seconds]
 
     for index, scene in enumerate(scenes):
         image_path = work / f"scene_{index:02d}.jpg"
@@ -213,9 +227,9 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
             images.fetch(prompt, image_path, cfg, seed=seed + index)
         stills.append(image_path)
         print(f"      ภาพ {index + 1}/{len(scenes)}")
-
-    if from_stock and weak > len(scenes) * cfg["images"].get("max_weak_ratio", 1.0):
-        raise PoorTopic(f"เรื่อง '{story['title']}' หาภาพไม่พอ ({weak}/{len(scenes)} ฉากใช้ภาพซ้ำหรือว่าง)")
+        # รู้ทันทีว่าไม่ผ่านก็เปลี่ยนเรื่องเลย หาภาพฉากที่เหลือต่อไปก็ทิ้งอยู่ดี
+        if from_stock and weak > allowed_weak:
+            raise PoorTopic(f"เรื่อง '{story['title']}' หาภาพไม่พอ (ติดที่ฉาก {index + 1}/{len(scenes)})")
 
     if credits:
         from .steps import stock
@@ -240,10 +254,11 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
                                 "start": line["start"] + offset,
                                 "end": line["end"] + offset})
 
-        outro_clip = work / f"clip_{len(scenes):02d}.mp4"
-        # ใช้ภาพฉากสุดท้ายซ้ำ ซูมออกช้า ๆ ให้รู้สึกว่าเรื่องจบลง
-        render.ken_burns(stills[-1], outro_seconds, outro_clip, cfg, move="out")
-        clips.append(outro_clip)
+        if not hold_last:
+            outro_clip = work / f"clip_{len(scenes):02d}.mp4"
+            # ใช้ภาพฉากสุดท้ายซ้ำ ซูมออกช้า ๆ ให้รู้สึกว่าเรื่องจบลง
+            render.ken_burns(stills[-1], outro_seconds, outro_clip, cfg, move="out")
+            clips.append(outro_clip)
         voice_parts.append(outro_path)
         print(f"      ต่อฉากปิดของช่อง ({outro_seconds:.1f} วินาที)")
 
@@ -284,6 +299,33 @@ def make_video(cfg: dict, work: Path, story: dict | None = None) -> tuple[Path, 
     return final, story, anim_stats
 
 
+def _finish_news(story: dict, durations: list[float], voice_parts: list[Path],
+                 lines: list[dict], voice_backend: str, cfg: dict,
+                 work: Path) -> tuple[Path, dict, dict]:
+    """ครึ่งหลังของคลิปข่าว วาดกราฟิกเองทั้งคลิปแทนการหาภาพ"""
+    from .steps import newsreel
+
+    print("[3/6] วาดกราฟิกข่าว...")
+    silent = work / "silent.mp4"
+    cuts = newsreel.render(story, durations, silent, cfg, work)
+
+    print("[5/6] ตัดต่อ...")
+    subs_path, voice_track, sfx = work / "subs.ass", work / "voice.m4a", work / "sfx.wav"
+    subtitles.write_ass(lines, subs_path, cfg)
+    render.concat(voice_parts, voice_track, work, reencode=True)
+    render.whoosh_track(cuts, render.duration_of(silent), sfx)
+    final = work / "final.mp4"
+    render.finalize(silent, voice_track, subs_path, final, cfg, sfx=sfx)
+    print(f"      ได้ไฟล์ {final.name} ({final.stat().st_size / 1_000_000:.1f} MB)")
+
+    if cfg["upload"].get("thumbnail"):
+        # ฉากแรกเป็นพาดหัวใหญ่อยู่แล้ว ใช้เป็นปกได้เลยไม่ต้องซ้อนข้อความอีกชั้น
+        cover = work / "cover.jpg"
+        render.still(silent, min(1.6, durations[0] * 0.8), cover)
+        cfg["_thumbnail"] = str(cover)
+    return final, story, {"format": "ainews", "scenes": len(durations), "voice": voice_backend}
+
+
 def run_once(cfg: dict, upload_enabled: bool, story: dict | None = None) -> dict:
     work = config.work_dir() / _slug()
     started = time.time()
@@ -311,11 +353,14 @@ def run_once(cfg: dict, upload_enabled: bool, story: dict | None = None) -> dict
                 if attempt == LENGTH_RETRIES - 1 or story is not None:
                     raise
                 shrink = cfg["video"]["hard_max_seconds"] / exc.seconds * 0.85
-                attempt_cfg = {**cfg, "video": {
+                attempt_cfg = {**attempt_cfg, "video": {
                     **cfg["video"],
                     "target_seconds": max(20, round(
                         attempt_cfg["video"]["target_seconds"] * shrink)),
                 }}
+                if cfg.get("news"):
+                    attempt_cfg["news"] = {**attempt_cfg["news"], "max_chars": round(
+                        attempt_cfg["news"]["max_chars"] * shrink)}
                 print(f"      {exc} — ขอใหม่ให้สั้นลงเหลือเป้า "
                       f"{attempt_cfg['video']['target_seconds']} วินาที")
 
@@ -333,6 +378,8 @@ def run_once(cfg: dict, upload_enabled: bool, story: dict | None = None) -> dict
             "title": story["title"],
             "premise": story["premise"],
             "subject_query": story.get("subject_query", ""),
+            "category": story.get("category", ""),
+            "source_urls": story.get("source_urls", []),
             "video_id": video_id,
             "seconds": round(time.time() - started),
             "writer": story.get("_writer"),
@@ -397,7 +444,16 @@ def _published_today() -> bool:
 
 # ขอบทใหม่ได้สามครั้งก่อนยอมแพ้ แต่ละครั้งใช้เวลาไม่กี่สิบวินาที
 # ถูกกว่าการเสียคลิปทั้งวันไปมาก
-LENGTH_RETRIES = 3
+LENGTH_RETRIES = 4
+
+
+def _format_today(cfg: dict) -> str | None:
+    """วันนี้เป็นวันของรูปแบบพิเศษไหม นับวันตามเวลาไทย (0 = จันทร์)"""
+    today = datetime.now(timezone(timedelta(hours=7))).weekday()
+    for name, days in (cfg["run"].get("formats") or {}).items():
+        if today in (days or []):
+            return name
+    return None
 
 
 def _keep_work() -> bool:
@@ -413,6 +469,7 @@ def main() -> int:
     parser.add_argument("--keep", action="store_true", help="ไม่ลบไฟล์ระหว่างทาง")
     parser.add_argument("--once-per-day", action="store_true",
                         help="ข้ามถ้าวันนี้อัปสำเร็จไปแล้ว ไว้ใช้กับตัวตั้งเวลา")
+    parser.add_argument("--format", help="รูปแบบคลิปพิเศษของช่อง เช่น ainews (ไม่ใส่ = ตามวันที่ตั้งไว้)")
     parser.add_argument("--story", type=Path,
                         help="ใช้ไฟล์ JSON ที่มีอยู่แทนการเรียก Gemini (ไว้เทสต์หรือเรนเดอร์ซ้ำ)")
     args = parser.parse_args()
@@ -424,6 +481,10 @@ def main() -> int:
         os.environ["KEEP_WORK"] = "1"
 
     cfg = config.load()
+    fmt = args.format or _format_today(cfg)
+    if fmt:
+        print(f"รูปแบบ: {fmt}")
+        cfg = config.load(fmt)
 
     # cron ของ GitHub เป็นแบบ best-effort บางรอบถูกข้าม บางรอบมาช้าเป็นชั่วโมง
     # การมีตัวกระตุ้นหลายตัวจึงปลอดภัยกว่า แต่ต้องกันไม่ให้ได้คลิปเกินโควตาวันละรอบ
@@ -440,6 +501,10 @@ def main() -> int:
     for n in range(args.count):
         print(f"\n===== คลิปที่ {n + 1}/{args.count} =====")
         result = run_once(cfg, upload_enabled=not args.no_upload, story=canned)
+        if not result["ok"] and fmt and not args.format:
+            # วันข่าวแต่ไม่มีข่าวที่ผ่านการตรวจ ลงเรื่องปกติแทน ดีกว่าวันนั้นไม่มีคลิป
+            print("      ทำคลิปข่าวไม่ได้ เปลี่ยนไปทำเรื่องปกติแทน")
+            result = run_once(config.load(), upload_enabled=not args.no_upload)
         results.append(result)
         status.record_run(result)
 

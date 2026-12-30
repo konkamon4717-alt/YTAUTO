@@ -1,0 +1,26 @@
+# ค่าที่ต่างจาก config.yaml ของช่อง ใช้เฉพาะคลิปข่าว AI
+format: ainews
+
+news:
+  max_age_days: 4        # เก่ากว่านี้ไม่ใช่ข่าวแล้ว
+  # นิววัฒน์อ่านราวสิบสองตัวอักษรต่อวินาที ได้คลิปราวสี่สิบวินาที
+  max_chars: 470
+
+images:
+  scenes: 8
+
+brand:
+  closing_line: ""       # ฉากสุดท้ายเป็นคำถามปิดอยู่แล้ว
+
+subtitles:
+  position: lower        # กลางจอเป็นที่ของกราฟิก
+  margin_v: 400          # พ้นชื่อคลิปและปุ่มของ Shorts
+  max_chars_per_line: 18
+  font_size: 94
+  outline: 16
+  box: true              # แถบดำรองหลัง คำสีเหลืองจะได้ไม่จมบนฉากเหลือง
+  hook: false
+  watermark: ""          # กราฟิกมีชื่อช่องอยู่แล้ว
+
+upload:
+  category_id: 28        # Science & Technology
