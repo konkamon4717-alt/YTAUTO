@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T19:43:33+00:00",
+  "updated_at": "2026-12-31T00:43:33+00:00",
   "runs": [
+    {
+      "ok": true,
+      "title": "ซิงกี ป่าหินแหลมคมแห่งมาดากัสการ์ที่ยอดหินคมกริบราวใบมีด",
+      "premise": "ป่าหินปูนแหลมคมซิงกีแห่งมาดากัสการ์ที่เกิดจากการกัดเซาะของน้ำจนมียอดแหลมคมราวใบมีด",
+      "subject_query": "Tsingy de Bemaraha",
+      "category": "สถานที่แปลกบนโลก",
+      "source_urls": [],
+      "video_id": "QFhyiWCfBm0",
+      "seconds": 366,
+      "writer": "gemini",
+      "animated": 0,
+      "scenes": 10,
+      "backends": {},
+      "video_shots": 0,
+      "voice": "edge-tts",
+      "at": "2026-12-31T00:43:33+00:00"
+    },
     {
       "ok": true,
       "title": "กบไม้ สัตว์ขั้วโลกที่หัวใจหยุดเต้นแล้วฟื้นได้",
@@ -356,21 +373,6 @@
       "video_shots": 0,
       "voice": "edge-tts",
       "at": "2026-12-09T00:30:06+00:00"
-    },
-    {
-      "ok": true,
-      "title": "แอ่งดัลลอล ดินแดนน้ำกรดสีเขียวที่ไร้สิ่งมีชีวิต",
-      "premise": "แอ่งดัลลอลในประเทศเอธิโอเปีย สถานที่อันสุดโต่งที่มีบ่อน้ำพุร้อนเป็นกรดสีสันฉูดฉาดและสภาพแวดล้อมที่โหดร้ายจนไม่มีสิ่งมีชีวิตใดอาศัยอยู่ได้",
-      "subject_query": "Dallol hydrothermal field",
-      "video_id": "zTji5UPdcN4",
-      "seconds": 1467,
-      "writer": "gemini",
-      "animated": 0,
-      "scenes": 10,
-      "backends": {},
-      "video_shots": 0,
-      "voice": "edge-tts",
-      "at": "2026-12-08T02:17:41+00:00"
     }
   ]
 }
