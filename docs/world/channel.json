@@ -4,19 +4,32 @@
     "id": "UCOrCC0r3v5cTYmUmxO6JdXA",
     "subscribers": 191,
     "views": 96498,
-    "videos": 79
+    "videos": 80
   },
   "videos": [
+    {
+      "id": "q-r1sYEoaYQ",
+      "title": "กลไกแอนติคีเธียรา คอมพิวเตอร์โบราณอายุสองพันปี",
+      "published": "2027-01-01T19:54:24Z",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "views_per_day": 16.0,
+      "like_rate": 0.0,
+      "traits": [],
+      "days": 0.2
+    },
     {
       "id": "QFhyiWCfBm0",
       "title": "ซิงกี ป่าหินแหลมคมแห่งมาดากัสการ์ที่ยอดหินคมกริบราวใบมีด",
       "published": "2026-12-31T00:43:45Z",
       "privacy": "public",
-      "views": 1494,
+      "views": 1513,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 830.6,
-      "like_rate": 1.0,
+      "views_per_day": 819.3,
+      "like_rate": 0.99,
       "traits": [],
       "days": 1.8
     },
@@ -25,24 +38,24 @@
       "title": "กบไม้ สัตว์ขั้วโลกที่หัวใจหยุดเต้นแล้วฟื้นได้",
       "published": "2026-12-30T19:43:47Z",
       "privacy": "public",
-      "views": 1226,
+      "views": 1228,
       "likes": 15,
       "comments": 0,
-      "views_per_day": 610.8,
+      "views_per_day": 597.6,
       "like_rate": 1.22,
       "traits": [],
-      "days": 2.0
+      "days": 2.1
     },
     {
       "id": "KgO6ePzvL4o",
       "title": "จันด์ เบารี บ่อน้ำเขาวงกตสามพันขั้นในอินเดีย",
       "published": "2026-12-29T20:12:10Z",
       "privacy": "public",
-      "views": 1231,
+      "views": 1232,
       "likes": 37,
       "comments": 0,
-      "views_per_day": 412.1,
-      "like_rate": 3.01,
+      "views_per_day": 405.9,
+      "like_rate": 3.0,
       "traits": [],
       "days": 3.0
     },
@@ -54,20 +67,20 @@
       "views": 958,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 249.3,
+      "views_per_day": 246.2,
       "like_rate": 1.15,
       "traits": [],
-      "days": 3.8
+      "days": 3.9
     },
     {
       "id": "wnEm9kvdN7s",
       "title": "เมทีโอรา อารามบนยอดเสาหินที่เคยขึ้นได้แค่ใช้ตาข่าย",
       "published": "2026-12-27T18:15:52Z",
       "privacy": "public",
-      "views": 1481,
+      "views": 1482,
       "likes": 27,
       "comments": 1,
-      "views_per_day": 292.2,
+      "views_per_day": 289.7,
       "like_rate": 1.82,
       "traits": [],
       "days": 5.1
@@ -77,23 +90,23 @@
       "title": "ปารีกูติน ภูเขาไฟที่ผุดขึ้นกลางไร่ข้าวโพดจนกลืนทั้งหมู่บ้าน",
       "published": "2026-12-26T18:42:39Z",
       "privacy": "public",
-      "views": 1086,
+      "views": 1087,
       "likes": 23,
       "comments": 0,
-      "views_per_day": 179.5,
+      "views_per_day": 178.3,
       "like_rate": 2.12,
       "traits": [],
-      "days": 6.0
+      "days": 6.1
     },
     {
       "id": "yBwIZ3YQjyE",
       "title": "ทะเลอารัล ทะเลสาบยักษ์ที่แห้งกลายเป็นทะเลทรายซากเรือ",
       "published": "2026-12-25T19:55:45Z",
       "privacy": "public",
-      "views": 1270,
+      "views": 1271,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 181.5,
+      "views_per_day": 180.4,
       "like_rate": 1.97,
       "traits": [],
       "days": 7.0
@@ -106,10 +119,10 @@
       "views": 1049,
       "likes": 10,
       "comments": 0,
-      "views_per_day": 130.4,
+      "views_per_day": 129.6,
       "like_rate": 0.95,
       "traits": [],
-      "days": 8.0
+      "days": 8.1
     },
     {
       "id": "Oef2ZWxCX8s",
@@ -119,10 +132,10 @@
       "views": 1393,
       "likes": 17,
       "comments": 0,
-      "views_per_day": 154.4,
+      "views_per_day": 153.6,
       "like_rate": 1.22,
       "traits": [],
-      "days": 9.0
+      "days": 9.1
     },
     {
       "id": "rw1EYIXXVnY",
@@ -132,48 +145,48 @@
       "views": 1349,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 123.4,
+      "views_per_day": 122.9,
       "like_rate": 2.37,
       "traits": [
         "ความถี่"
       ],
-      "days": 10.9
+      "days": 11.0
     },
     {
       "id": "hmlj9DuwwOQ",
       "title": "ซอลต์สเตราเมน กระแสน้ำวนที่แรงที่สุดในโลก",
       "published": "2026-12-20T17:20:27Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 1,
       "comments": 0,
-      "views_per_day": 1.4,
-      "like_rate": 5.88,
+      "views_per_day": 1.5,
+      "like_rate": 5.56,
       "traits": [],
-      "days": 12.1
+      "days": 12.2
     },
     {
       "id": "pYMDzc4lElw",
       "title": "แม่น้ำคองโก แม่น้ำที่ลึกจนจมตึกได้ทั้งหลัง",
       "published": "2026-12-19T17:04:51Z",
       "privacy": "public",
-      "views": 1442,
+      "views": 1443,
       "likes": 16,
       "comments": 0,
-      "views_per_day": 109.9,
+      "views_per_day": 109.6,
       "like_rate": 1.11,
       "traits": [],
-      "days": 13.1
+      "days": 13.2
     },
     {
       "id": "xNdzP1NZGG4",
       "title": "ทะเลสาบซูพีเรีย กับปริมาณน้ำที่ท่วมอเมริกาได้ทั้งทวีป",
       "published": "2026-12-18T17:52:02Z",
       "privacy": "public",
-      "views": 1131,
+      "views": 1132,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 80.3,
+      "views_per_day": 80.1,
       "like_rate": 1.59,
       "traits": [],
       "days": 14.1
@@ -186,7 +199,7 @@
       "views": 1401,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 93.4,
+      "views_per_day": 93.1,
       "like_rate": 1.28,
       "traits": [],
       "days": 15.0
@@ -199,7 +212,7 @@
       "views": 1345,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 81.1,
+      "views_per_day": 80.9,
       "like_rate": 1.34,
       "traits": [],
       "days": 16.6
@@ -212,7 +225,7 @@
       "views": 1032,
       "likes": 11,
       "comments": 0,
-      "views_per_day": 59.3,
+      "views_per_day": 59.2,
       "like_rate": 1.07,
       "traits": [],
       "days": 17.4
@@ -225,7 +238,7 @@
       "views": 948,
       "likes": 13,
       "comments": 0,
-      "views_per_day": 50.8,
+      "views_per_day": 50.6,
       "like_rate": 1.37,
       "traits": [],
       "days": 18.7
@@ -238,10 +251,10 @@
       "views": 1079,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 54.9,
+      "views_per_day": 54.8,
       "like_rate": 1.67,
       "traits": [],
-      "days": 19.6
+      "days": 19.7
     },
     {
       "id": "Oq5twR2AmJc",
@@ -251,7 +264,7 @@
       "views": 1210,
       "likes": 13,
       "comments": 1,
-      "views_per_day": 58.8,
+      "views_per_day": 58.6,
       "like_rate": 1.07,
       "traits": [],
       "days": 20.6
@@ -264,7 +277,7 @@
       "views": 1035,
       "likes": 9,
       "comments": 0,
-      "views_per_day": 48.0,
+      "views_per_day": 47.8,
       "like_rate": 0.87,
       "traits": [],
       "days": 21.6
@@ -280,7 +293,7 @@
       "views_per_day": 0.6,
       "like_rate": 7.14,
       "traits": [],
-      "days": 22.7
+      "days": 22.8
     },
     {
       "id": "dXl3nunmbCQ",
@@ -290,12 +303,12 @@
       "views": 1296,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 54.4,
+      "views_per_day": 54.3,
       "like_rate": 2.01,
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 23.8
+      "days": 23.9
     },
     {
       "id": "zTji5UPdcN4",
@@ -305,10 +318,10 @@
       "views": 1286,
       "likes": 25,
       "comments": 0,
-      "views_per_day": 52.0,
+      "views_per_day": 51.9,
       "like_rate": 1.94,
       "traits": [],
-      "days": 24.7
+      "days": 24.8
     },
     {
       "id": "C5RXJZ-JSeA",
@@ -331,23 +344,10 @@
       "views": 1193,
       "likes": 26,
       "comments": 0,
-      "views_per_day": 44.2,
+      "views_per_day": 44.1,
       "like_rate": 2.18,
       "traits": [],
       "days": 27.0
-    },
-    {
-      "id": "q-r1sYEoaYQ",
-      "title": "กลไกแอนติคีเธียรา คอมพิวเตอร์โบราณอายุสองพันปี",
-      "published": "2027-01-01T19:53:53Z",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "views_per_day": 0.0,
-      "like_rate": 0.0,
-      "traits": [],
-      "days": 0.2
     },
     {
       "id": "7lZHCZ8oL7E",
@@ -383,7 +383,7 @@
       "views": 1038,
       "likes": 20,
       "comments": 0,
-      "views_per_day": 34.2,
+      "views_per_day": 34.1,
       "like_rate": 1.93,
       "traits": [],
       "days": 30.4
@@ -399,7 +399,7 @@
       "views_per_day": 31.4,
       "like_rate": 2.51,
       "traits": [],
-      "days": 31.7
+      "days": 31.8
     },
     {
       "id": "NOBvOzaRXWs",
@@ -409,7 +409,7 @@
       "views": 1317,
       "likes": 36,
       "comments": 0,
-      "views_per_day": 40.0,
+      "views_per_day": 39.9,
       "like_rate": 2.73,
       "traits": [],
       "days": 33.0
@@ -438,7 +438,7 @@
       "views_per_day": 35.1,
       "like_rate": 2.2,
       "traits": [],
-      "days": 34.9
+      "days": 35.0
     },
     {
       "id": "6bR2DPCphM8",
@@ -451,7 +451,7 @@
       "views_per_day": 32.6,
       "like_rate": 2.48,
       "traits": [],
-      "days": 35.9
+      "days": 36.0
     },
     {
       "id": "I0a_8HYmrmU",
@@ -466,7 +466,7 @@
       "traits": [
         "ความขัดแย้ง"
       ],
-      "days": 36.9
+      "days": 37.0
     },
     {
       "id": "mM-u8caBg-w",
@@ -476,7 +476,7 @@
       "views": 1007,
       "likes": 18,
       "comments": 0,
-      "views_per_day": 26.0,
+      "views_per_day": 25.9,
       "like_rate": 1.79,
       "traits": [
         "ความลับ"
@@ -494,7 +494,7 @@
       "views_per_day": 0.7,
       "like_rate": 3.57,
       "traits": [],
-      "days": 38.8
+      "days": 38.9
     },
     {
       "id": "-G2EPNav7uE",
@@ -507,7 +507,7 @@
       "views_per_day": 30.6,
       "like_rate": 1.31,
       "traits": [],
-      "days": 40.0
+      "days": 40.1
     },
     {
       "id": "qiewdCW-igI",
@@ -520,7 +520,7 @@
       "views_per_day": 28.8,
       "like_rate": 2.03,
       "traits": [],
-      "days": 41.0
+      "days": 41.1
     },
     {
       "id": "eFmog7Vu0eQ",
@@ -530,7 +530,7 @@
       "views": 1292,
       "likes": 22,
       "comments": 0,
-      "views_per_day": 30.8,
+      "views_per_day": 30.7,
       "like_rate": 1.7,
       "traits": [],
       "days": 42.0
@@ -572,7 +572,7 @@
       "views_per_day": 31.2,
       "like_rate": 2.14,
       "traits": [],
-      "days": 44.9
+      "days": 45.0
     },
     {
       "id": "Df9-Za8p2B4",
@@ -585,7 +585,7 @@
       "views_per_day": 26.6,
       "like_rate": 2.21,
       "traits": [],
-      "days": 45.9
+      "days": 46.0
     },
     {
       "id": "F9ESJd9cHdI",
@@ -598,7 +598,7 @@
       "views_per_day": 28.4,
       "like_rate": 1.94,
       "traits": [],
-      "days": 47.0
+      "days": 47.1
     },
     {
       "id": "iQhPpY7czOE",
@@ -608,7 +608,7 @@
       "views": 1570,
       "likes": 32,
       "comments": 0,
-      "views_per_day": 32.7,
+      "views_per_day": 32.6,
       "like_rate": 2.04,
       "traits": [],
       "days": 48.1
@@ -624,7 +624,7 @@
       "views_per_day": 27.0,
       "like_rate": 1.97,
       "traits": [],
-      "days": 49.0
+      "days": 49.1
     },
     {
       "id": "0HXAAEmnefU",
@@ -647,7 +647,7 @@
       "views": 1194,
       "likes": 26,
       "comments": 3,
-      "views_per_day": 23.0,
+      "views_per_day": 22.9,
       "like_rate": 2.18,
       "traits": [],
       "days": 52.0
@@ -660,12 +660,12 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "views_per_day": 20.5,
+      "views_per_day": 20.4,
       "like_rate": 2.77,
       "traits": [],
       "days": 52.9
     }
   ],
   "analytics": null,
-  "fetched_at": "2027-01-01T19:53:59+00:00"
+  "fetched_at": "2027-01-01T21:02:51+00:00"
 }
